@@ -1,4 +1,5 @@
 import { chart, el, exactInteger, heading, link, message, number, panel, price, select, table, time, unknown } from "./ui.js";
+import { releaseCataloguePanel } from "./focus.js?v=2";
 
 const logBands = [0.01, 0.1, 1, 5, 20];
 const bandLabels = ["0", "(0, 0.01]", "(0.01, 0.1]", "(0.1, 1]", "(1, 5]", "(5, 20]", ">20"];
@@ -71,6 +72,28 @@ export function marketView(ctx) {
     (!state.marketModel || x.id === state.marketModel));
   const observedModel = app.models.find(x => x.id === state.marketModel);
   const compatible = app.models.filter(x => !state.marketCompany || x.company_id === state.marketCompany);
+  const releaseModels = state.marketCompany === app.focus.company_id ? app.focus.models : [];
+  const releaseKey = model => `release:${model.name}`;
+  const selectedRelease = releaseModels.find(model => releaseKey(model) === state.marketModel);
+  const modelFilters = [
+    companySelect("筛选厂商", "market-company", state.marketCompany, value => {
+      state.marketCompany = value;
+      state.marketModel = "";
+      render();
+    }, true),
+    select("筛选模型", "market-model", [["", "全部模型"],
+      ...releaseModels.map(model => [releaseKey(model), model.name]),
+      ...compatible.map(model => [model.id, model.name])], state.marketModel,
+    value => { state.marketModel = value; render(); }),
+  ];
+  if (selectedRelease || (releaseModels.length && !compatible.length)) {
+    const rows = selectedRelease ? [selectedRelease] : releaseModels;
+    return [
+      heading("市场洞察", `${companyLabel(state.marketCompany)} · 已核实的公开模型与试用入口。`),
+      el("div", { class: "controls" }, modelFilters),
+      releaseCataloguePanel(app.focus, rows, "当前模型暂无可展示的 OpenRouter 目录或用量记录。"),
+    ];
+  }
   const slugModels = new Map();
   for (const item of app.models) {
     if (item.permaslug && (!slugModels.has(item.permaslug) || item.id === item.permaslug)) slugModels.set(item.permaslug, item);
@@ -89,13 +112,7 @@ export function marketView(ctx) {
       && x.author.toLowerCase() === observedModel.author?.toLowerCase())));
   const leaderboard = scoped(mode === "api" ? officialRows : publicRows);
   const controls = el("div", { class: "controls" },
-    companySelect("筛选厂商", "market-company", state.marketCompany, value => {
-      state.marketCompany = value;
-      state.marketModel = "";
-      render();
-    }, true),
-    select("筛选模型", "market-model", [["", "全部模型"], ...compatible.map(x => [x.id, x.name])], state.marketModel,
-      value => { state.marketModel = value; render(); }),
+    modelFilters,
     select("榜单来源", "usage-mode", [["public", "公开 24 小时榜单"], ...(api.length ? [["api", "官方逐日 API"]] : [])], mode,
       value => { state.usageMode = value; render(); }),
     mode === "api" ? select("UTC 日期", "usage-date", dates.toReversed().map(d => [d, d]), apiDate,
@@ -125,7 +142,9 @@ export function marketView(ctx) {
     observedModel ? priceHistory(ctx, observedModel) : message("选择一个模型以查看价格采集历史。"));
   return [
     heading("市场洞察", "观察 OpenRouter 用量、模型目录与报价。"),
-    controls, stats, statusNotice("models"),
+    controls,
+    releaseModels.length && !state.marketModel ? releaseCataloguePanel(app.focus) : null,
+    stats, statusNotice("models"),
     el("div", { class: "grid" }, rankPanel(leaderboard, mode, apiDate, companyLabel, statusNotice(mode === "api" ? "usage_api" : "usage_public")), distribution(filteredModels)),
     usageTrend, priceTrend,
   ];

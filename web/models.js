@@ -1,4 +1,5 @@
 import { el, heading, link, message, number, panel, price, select, table, tags, time, unknown } from "./ui.js";
+import { releaseCataloguePanel } from "./focus.js?v=2";
 
 function dataList(values) {
   return values?.length ? tags(values) : values == null ? unknown : "无列出项";
@@ -40,6 +41,8 @@ export function modelsView(ctx) {
   const hfById = new Map(app.ecosystem.map(row => [row.id, row]));
   const modelsById = new Map(app.models.map(row => [row.id, row]));
   const results = el("div", { id: "model-results", "aria-live": "polite" });
+  const releaseResults = el("div", { "aria-live": "polite" });
+  const showReleases = state.modelsCompany === app.focus.company_id;
   const search = el("input", { id: "model-query", type: "search", value: state.modelQuery,
     placeholder: "名称、模型 ID 或能力", oninput: event => {
       state.modelQuery = event.target.value;
@@ -54,6 +57,11 @@ export function modelsView(ctx) {
   const compare = el("div", {}, comparePanel(ctx, modelsById, hfById));
   function fill() {
     const needle = state.modelQuery.trim().toLowerCase();
+    if (showReleases) {
+      const matchingReleases = app.focus.models.filter(model =>
+        [model.name, model.spec, model.position, model.access].some(text => text.toLowerCase().includes(needle)));
+      releaseResults.replaceChildren(releaseCataloguePanel(app.focus, matchingReleases));
+    }
     const models = app.models.filter(m => (!state.modelsCompany || state.modelsCompany === m.company_id) &&
       (!needle || [m.id, m.name, ...m.supported_parameters ?? [], ...m.input_modalities ?? [], ...m.output_modalities ?? []]
         .some(text => text.toLowerCase().includes(needle))));
@@ -101,6 +109,7 @@ export function modelsView(ctx) {
   return [
     heading("模型竞争力", "比较公开目录报价、上下文、模态与开发生态。"),
     controls,
+    showReleases ? releaseResults : null,
     panel("OpenRouter 模型目录", el("p", { class: "small" }, "价格为 USD / 百万 Token，上下文单位为 Token。条目包含模型变体。"),
       statusNotice("models"), results),
     compare,

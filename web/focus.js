@@ -21,9 +21,18 @@ function notes(focus, tracked, dataStatus) {
   ].join("\n");
 }
 
+export function releaseCataloguePanel(focus, rows = focus.models, note = null) {
+  return panel("模型与发布入口",
+    el("p", { class: "small" }, `公开发布资料核验于 ${focus.verified_on}（北京时间）。MaaS 价格为当时展示的促销报价。`),
+    rows.length ? table(["模型", "定位", "官方规格", "怎么试用", "原始来源"], rows.map(item =>
+      [el("strong", {}, item.name), item.position, item.spec, item.access, sources(item.links)]), "模型与发布入口")
+      : message("当前搜索未匹配到已核实的发布模型。"),
+    note ? el("p", { class: "small" }, note) : null);
+}
+
 export function focusView({ app }) {
   const { focus, status } = app;
-  const { title, primary_question, verified_on, models, comparisons, signals, tracked_model_ids, experiment } = focus;
+  const { title, primary_question, comparisons, signals, tracked_model_ids, experiment } = focus;
   const company = app.companies.find(item => item.id === focus.company_id);
   const tracked = tracked_model_ids.map(id => app.ecosystem.find(row => row.id === id && row.company_id === focus.company_id)).filter(Boolean);
   const hfScopes = Object.values(status.sources).filter(item => item.source === "huggingface" && item.company_id === focus.company_id);
@@ -36,11 +45,7 @@ export function focusView({ app }) {
     heading(title, primary_question, el("button", { class: "primary", type: "button",
       onclick: () => download(`research-${focus.company_id}.md`, notes(focus, tracked, dataStatus), "text/markdown;charset=utf-8"),
     }, "导出研究简报")),
-    panel("模型与发布入口",
-      el("p", { class: "small" }, `官方资料核验于 ${verified_on}（北京时间）。MaaS 价格为当时页面展示的促销报价。`),
-      table(["模型", "定位", "官方规格", "怎么试用", "原始来源"], models.map(item =>
-        [el("strong", {}, item.name), item.position, item.spec, item.access, sources(item.links)]), "模型与发布入口"),
-      knownOpenrouter ? null : el("p", { class: "small" }, "OpenRouter 模型映射待核实。已核实的发布与试用入口见上表。")),
+    releaseCataloguePanel(focus, focus.models, knownOpenrouter ? null : "OpenRouter 模型映射待核实。"),
     panel("开发者关注什么",
       el("p", { class: "small" }, "人工核验的公开样本。Issue 反馈和 Reddit 帖子可用来提出复现问题。"),
       table(["主题", "样本类型", "公开观察", "原帖"], signals.map(item =>

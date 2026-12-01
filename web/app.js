@@ -1,8 +1,8 @@
 import { csv, download, el, heading, json, link, message, mountCharts, number, panel, select, table, time } from "./ui.js";
-import { marketView } from "./market.js";
-import { modelsView } from "./models.js";
+import { marketView } from "./market.js?v=2";
+import { modelsView } from "./models.js?v=2";
 import { communityView, researchView } from "./research.js";
-import { focusView } from "./focus.js";
+import { focusView } from "./focus.js?v=2";
 
 const labels = {
   models: "OpenRouter 模型目录",
