@@ -1,4 +1,4 @@
-import { download, el, exactInteger, heading, link, list, message, number, panel, price, select, table, tags, time, unknown } from "./ui.js";
+import { download, el, heading, link, list, message, number, panel, price, select, table, tags, time, unknown } from "./ui.js";
 
 const TOPICS = {
   pricing: { label: "价格与计费", action: "用固定输入输出和目标负载构造成本示例", hypothesis: "更透明的成本预估会提高试用启动率", measure: "用同流量 A/B 测量预估完成率和首个成功调用率" },
@@ -115,8 +115,18 @@ function researchData(ctx, company) {
   });
   const primary = summaries[0];
   const groups = topicGroups(primary.communities);
-  const hypotheses = groups.filter(group => group.rows.length >= 2).slice(0, 3);
-  return { latestDay, summaries, groups, hypotheses };
+  const repos = app.events.filter(row => row.company_id === company.id && row.kind === "repo");
+  const openIssues = app.events.filter(row => row.company_id === company.id && row.kind === "issue" && row.state === "open");
+  const hypotheses = groups.filter(group => group.rows.length >= 2).slice(0, 3)
+    .map(group => ({ ...group, evidence: group.rows.slice(0, 3) }));
+  if (hypotheses.length < 3 && repos.length && openIssues.length >= 2) {
+    hypotheses.push({ label: "GitHub Issue 分诊",
+      hypothesis: "为可复现的公开 Issue 提供明确的处理入口会缩短开发者等待时间",
+      action: "抽样核实当前开放 Issue，记录可复现性、所属模块和已有解决入口",
+      measure: "比较试点期间的首次有效响应时间及重复报告率",
+      evidence: [repos[0], ...openIssues.slice(0, 2)] });
+  }
+  return { latestDay, summaries, groups, repos, openIssues, hypotheses };
 }
 
 function mdText(value) {
@@ -148,17 +158,19 @@ function markdown(ctx, company, report) {
     if (daily.length) lines.push(daily[0].attribution, "");
   }
   lines.push("## 研究者推论", "");
+  if (report.repos.length) lines.push(`配置仓库样本包含 ${report.openIssues.length} 条开放 Issue。需阅读原帖判断具体接入问题。`,
+    ...report.repos.map(evidenceLine), "");
   if (!report.groups.length) lines.push("暂无可归类的公开讨论主题。", "");
   for (const group of report.groups) {
     lines.push(`- ${group.label} · ${group.rows.length} 条标题命中。关键词信号需要阅读原帖复核。`,
       ...group.rows.slice(0, 3).map(evidenceLine), "");
   }
   lines.push("## 待验证增长假设", "");
-  if (!report.hypotheses.length) lines.push("没有达到同一主题至少两条讨论的候选假设。", "");
+  if (!report.hypotheses.length) lines.push("当前样本不足以形成有引用依据的候选假设。", "");
   for (const group of report.hypotheses) {
     lines.push(`### ${group.label}`, "",
       `- 待验证假设 · ${group.hypothesis}`, `- 行动 · ${group.action}`, `- 验证 · ${group.measure}`,
-      ...group.rows.slice(0, 3).map(evidenceLine), "");
+      ...group.evidence.map(evidenceLine), "");
   }
   lines.push("## 未知信息", "", missingEvidence,
     "", "## 供研究模型继续分析", "",
@@ -201,14 +213,18 @@ export function researchView(ctx) {
       table(["厂商", "目录条目", "输入价中位数", "输出价中位数", "24 小时最高排名 / Token", "官方日榜入榜模型", "HF 下载样本", "HN 样本", "同步状态"],
         rows, "厂商市场与竞争力对照"),
       el("p", { class: "small" }, link("OpenRouter 公开榜单与口径", "https://openrouter.ai/rankings"))),
-    panel("开发者需求与机会", el("p", {}, "研究者推论。标题命中为人工复核提供线索。"),
+    panel("开发者需求与机会", el("p", {}, "研究者推论。标题命中和开放 Issue 为人工复核提供线索。"),
       report.groups.length ? list(report.groups.map(group => el("div", {}, `${group.label} · ${group.rows.length} 条。`,
         group.rows.slice(0, 3).map(row => el("span", {}, " ", link(`HN #${row.id}`, row.source_url)))))) :
-        message("本厂商样本暂无可归类的讨论主题。"), message(`未知信息 · ${missingEvidence}`)),
+        message("本厂商样本暂无可归类的 HN 讨论主题。"),
+      report.repos.length ? el("p", {}, `配置仓库样本有 ${report.openIssues.length} 条开放 Issue。阅读原帖核实具体问题。 `,
+        report.repos.map(row => el("span", {}, " ", link(row.repo, row.source_url)))) : null,
+      message(`未知信息 · ${missingEvidence}`)),
     panel("增长假设与行动",
       report.hypotheses.length ? list(report.hypotheses.map(group => el("div", {}, el("h3", {}, `待验证 · ${group.hypothesis}`),
         el("p", {}, `${group.action}。`), el("p", {}, `验证方式 · ${group.measure}。`),
-        el("p", { class: "small" }, "待复核原帖 ", group.rows.slice(0, 3).map(row => el("span", {}, link(`HN #${row.id}`, row.source_url), " "))))))
-        : message("同一主题至少需要两条公开讨论才生成候选假设。")),
+        el("p", { class: "small" }, "待复核证据 ", group.evidence.map(row => el("span", {},
+          link(row.kind === "hn_story" ? `HN #${row.id}` : row.kind === "issue" ? `Issue #${row.number}` : row.repo, row.source_url), " "))))))
+        : message("当前样本不足以形成有引用依据的候选假设。")),
   ];
 }

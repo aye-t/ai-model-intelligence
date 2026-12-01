@@ -103,8 +103,8 @@ details summary { cursor: pointer; color: var(--accent-dark); font-weight: 650; 
   .masthead { min-height: 59px; align-items: center; }
   .freshness { max-width: 120px; text-align: right; }
   .brand { font-size: 15px; gap: 6px; }
-  .nav { gap: 17px; }
-  .nav a { font-size: 13px; }
+  .nav { gap: 12px; }
+  .nav a { font-size: 12.5px; }
   main { padding-block: 22px 35px; }
   .heading { gap: 10px; margin-bottom: 16px; }
   .stats { gap: 6px; }

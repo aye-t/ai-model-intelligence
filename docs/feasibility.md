@@ -24,3 +24,7 @@
 - [GitHub Repositories](https://docs.github.com/en/rest/repos/repos)
 - [GitHub Issues](https://docs.github.com/en/rest/issues/issues#list-repository-issues)
 - [GitHub Releases](https://docs.github.com/en/rest/releases/releases#list-releases)
+
+## 云端复验
+
+GitHub Actions 匿名直连 Hugging Face 官方接口，5 个已核实账号均返回成功。DeepSeek 40 条、Qwen 40 条、MiniMax 24 条、OpenAI 39 条、Anthropic 0 条，共 143 条公开模型记录。科大讯飞的 Hugging Face 账号归属尚未核实，配置保持空。 [首次成功的采集与部署](https://github.com/aye-t/ai-model-intelligence/actions/runs/46578272748)
