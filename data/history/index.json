@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "days": [
+    {
+      "date": "2026-12-01",
+      "files": [
+        "history/2026-12-01/github-0b19e5cbca8e2a68.json",
+        "history/2026-12-01/github-0db227a9368266b6.json",
+        "history/2026-12-01/github-1bdc5d2b626d650e.json",
+        "history/2026-12-01/github-40809f030228f331.json",
+        "history/2026-12-01/github-520ad9a3bfd6f9b1.json",
+        "history/2026-12-01/github-5f16ef61449e12d1.json",
+        "history/2026-12-01/github-76b5ac7570640b5b.json",
+        "history/2026-12-01/github-7abfed33341f8d8c.json",
+        "history/2026-12-01/github-823a6b60d9ca3f0a.json",
+        "history/2026-12-01/github-839ea53327dc8cd0.json",
+        "history/2026-12-01/github-98b0aef53a289763.json",
+        "history/2026-12-01/github-9d8e35f6498f42f2.json",
+        "history/2026-12-01/github-aef9e527861a2593.json",
+        "history/2026-12-01/github-b9ef40a63c392c71.json",
+        "history/2026-12-01/github-c74f1a8ccec0efa5.json",
+        "history/2026-12-01/github-c7e2122e5d51904b.json",
+        "history/2026-12-01/github-d406aff47acb1af3.json",
+        "history/2026-12-01/github-f76aea94140c7550.json",
+        "history/2026-12-01/hackernews-0b4324e2cefec718.json",
+        "history/2026-12-01/hackernews-1822ff60c2c3446a.json",
+        "history/2026-12-01/hackernews-2c28462a89db1694.json",
+        "history/2026-12-01/hackernews-616a521fb4b0c524.json",
+        "history/2026-12-01/hackernews-63c9b977be9e5c78.json",
+        "history/2026-12-01/hackernews-6e233ec4b7028dc2.json",
+        "history/2026-12-01/hackernews-8fa16db1246b6257.json",
+        "history/2026-12-01/hackernews-9172d6b8782c9fa9.json",
+        "history/2026-12-01/hackernews-b8187041925ada37.json",
+        "history/2026-12-01/hackernews-c3cc172078c16767.json",
+        "history/2026-12-01/hackernews-c597dd68ea353660.json",
+        "history/2026-12-01/hackernews-c752ee6aab042720.json",
+        "history/2026-12-01/hackernews-e8172ffc942a2891.json",
+        "history/2026-12-01/hackernews-f6aedb9954618a55.json",
+        "history/2026-12-01/models.json",
+        "history/2026-12-01/usage_public.json"
+      ],
+      "price_path": "history/2026-12-01/models.json"
+    }
+  ]
+}

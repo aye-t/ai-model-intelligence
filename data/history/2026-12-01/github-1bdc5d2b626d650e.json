@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-01",
+  "source": "github",
+  "scope": "github:openai/openai/gpt-oss/issues",
+  "collected_at": "2026-12-01T04:31:06Z",
+  "status": {
+    "source": "github",
+    "platform": "GitHub",
+    "dataset": "events",
+    "scope": "openai/openai/gpt-oss/issues",
+    "company_id": "openai",
+    "source_url": "https://api.github.com/repos/openai/gpt-oss/issues",
+    "attempted_at": "2026-12-01T04:31:06Z",
+    "last_success_at": "2026-12-01T04:31:06Z",
+    "status": "ok",
+    "count": 2,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "issue:openai/gpt-oss:339",
+      "kind": "issue",
+      "number": 339,
+      "published_at": "2026-11-18T17:05:22Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "openai",
+      "repo": "openai/gpt-oss",
+      "platform": "GitHub",
+      "source_url": "https://github.com/openai/gpt-oss/issues/339",
+      "api_url": "https://api.github.com/repos/openai/gpt-oss/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-01T04:31:06Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:openai/openai/gpt-oss/issues"
+      ]
+    },
+    {
+      "id": "issue:openai/gpt-oss:341",
+      "kind": "issue",
+      "number": 341,
+      "published_at": "2026-11-18T17:14:00Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "openai",
+      "repo": "openai/gpt-oss",
+      "platform": "GitHub",
+      "source_url": "https://github.com/openai/gpt-oss/issues/341",
+      "api_url": "https://api.github.com/repos/openai/gpt-oss/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-01T04:31:06Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:openai/openai/gpt-oss/issues"
+      ]
+    }
+  ]
+}

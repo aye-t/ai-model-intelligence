@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-01",
+  "source": "github",
+  "scope": "github:openai/openai/gpt-oss/releases",
+  "collected_at": "2026-12-01T04:31:07Z",
+  "status": {
+    "source": "github",
+    "platform": "GitHub",
+    "dataset": "events",
+    "scope": "openai/openai/gpt-oss/releases",
+    "company_id": "openai",
+    "source_url": "https://api.github.com/repos/openai/gpt-oss/releases",
+    "attempted_at": "2026-12-01T04:31:07Z",
+    "last_success_at": "2026-12-01T04:31:07Z",
+    "status": "ok",
+    "count": 6,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "release:openai/gpt-oss:240479103",
+      "kind": "release",
+      "tag": "v0.0.4",
+      "published_at": "2025-08-18T01:03:14Z",
+      "prerelease": false,
+      "company_id": "openai",
+      "repo": "openai/gpt-oss",
+      "platform": "GitHub",
+      "source_url": "https://github.com/openai/gpt-oss/releases/tag/v0.0.4",
+      "api_url": "https://api.github.com/repos/openai/gpt-oss/releases?per_page=20",
+      "collected_at": "2026-12-01T04:31:07Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:openai/openai/gpt-oss/releases"
+      ]
+    },
+    {
+      "id": "release:openai/gpt-oss:243281336",
+      "kind": "release",
+      "tag": "v0.0.5",
+      "published_at": "2025-08-28T19:04:43Z",
+      "prerelease": false,
+      "company_id": "openai",
+      "repo": "openai/gpt-oss",
+      "platform": "GitHub",
+      "source_url": "https://github.com/openai/gpt-oss/releases/tag/v0.0.5",
+      "api_url": "https://api.github.com/repos/openai/gpt-oss/releases?per_page=20",
+      "collected_at": "2026-12-01T04:31:07Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:openai/openai/gpt-oss/releases"
+      ]
+    },
+    {
+      "id": "release:openai/gpt-oss:244599319",
+      "kind": "release",
+      "tag": "v0.0.6",
+      "published_at": "2025-09-03T22:37:52Z",
+      "prerelease": false,
+      "company_id": "openai",
+      "repo": "openai/gpt-oss",
+      "platform": "GitHub",
+      "source_url": "https://github.com/openai/gpt-oss/releases/tag/v0.0.6",
+      "api_url": "https://api.github.com/repos/openai/gpt-oss/releases?per_page=20",
+      "collected_at": "2026-12-01T04:31:07Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:openai/openai/gpt-oss/releases"
+      ]
+    },
+    {
+      "id": "release:openai/gpt-oss:247415266",
+      "kind": "release",
+      "tag": "v0.0.7",
+      "published_at": "2025-09-15T19:30:44Z",
+      "prerelease": false,
+      "company_id": "openai",
+      "repo": "openai/gpt-oss",
+      "platform": "GitHub",
+      "source_url": "https://github.com/openai/gpt-oss/releases/tag/v0.0.7",
+      "api_url": "https://api.github.com/repos/openai/gpt-oss/releases?per_page=20",
+      "collected_at": "2026-12-01T04:31:07Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:openai/openai/gpt-oss/releases"
+      ]
+    },
+    {
+      "id": "release:openai/gpt-oss:250655633",
+      "kind": "release",
+      "tag": "v0.0.8",
+      "published_at": "2025-09-29T02:58:19Z",
+      "prerelease": false,
+      "company_id": "openai",
+      "repo": "openai/gpt-oss",
+      "platform": "GitHub",
+      "source_url": "https://github.com/openai/gpt-oss/releases/tag/v0.0.8",
+      "api_url": "https://api.github.com/repos/openai/gpt-oss/releases?per_page=20",
+      "collected_at": "2026-12-01T04:31:07Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:openai/openai/gpt-oss/releases"
+      ]
+    },
+    {
+      "id": "release:openai/gpt-oss:276487084",
+      "kind": "release",
+      "tag": "v0.0.9",
+      "published_at": "2026-01-13T19:03:30Z",
+      "prerelease": false,
+      "company_id": "openai",
+      "repo": "openai/gpt-oss",
+      "platform": "GitHub",
+      "source_url": "https://github.com/openai/gpt-oss/releases/tag/v0.0.9",
+      "api_url": "https://api.github.com/repos/openai/gpt-oss/releases?per_page=20",
+      "collected_at": "2026-12-01T04:31:07Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:openai/openai/gpt-oss/releases"
+      ]
+    }
+  ]
+}

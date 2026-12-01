@@ -1,0 +1,72 @@
+name: Sync and deploy research workbench
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 0 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/pages.yml'
+      - 'config/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'web/**'
+
+concurrency:
+  group: research-pages-${{ github.repository }}
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Collect read-only public data
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          GITHUB_API_TOKEN: ${{ secrets.GITHUB_API_TOKEN }}
+        run: python3 scripts/collect.py all
+      - name: Validate data and run regression tests
+        run: |
+          python3 scripts/validate.py
+          python3 -m unittest discover -s tests -v
+      - name: Persist daily snapshots
+        run: |
+          python3 scripts/snapshot.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- data
+          if ! git diff --cached --quiet; then
+            git commit -m "Update public research data"
+            git push origin HEAD:main
+          fi
+      - name: Build allowlisted site
+        run: python3 scripts/build.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

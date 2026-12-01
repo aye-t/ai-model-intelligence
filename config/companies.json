@@ -1,0 +1,233 @@
+{
+  "default_company_id": "iflytek",
+  "companies": [
+    {
+      "id": "iflytek",
+      "name_zh": "科大讯飞",
+      "name_en": "iFLYTEK",
+      "aliases": [
+        "讯飞",
+        "讯飞星火",
+        "iFlytek Spark"
+      ],
+      "openrouter_author": null,
+      "openrouter_model_ids": [],
+      "huggingface_accounts": [],
+      "github_repos": [
+        "iflytek/spark-ai-python"
+      ],
+      "keywords": [
+        "iFlytek",
+        "SparkDesk",
+        "讯飞星火"
+      ],
+      "competitors": [
+        "deepseek",
+        "qwen",
+        "minimax"
+      ],
+      "mapping_sources": {
+        "official": "https://iflytekresearch.iflytek.com/models",
+        "openrouter": null,
+        "huggingface": [],
+        "github": [
+          "https://github.com/iflytek/spark-ai-python"
+        ]
+      }
+    },
+    {
+      "id": "deepseek",
+      "name_zh": "深度求索",
+      "name_en": "DeepSeek",
+      "aliases": [
+        "深度求索"
+      ],
+      "openrouter_author": "deepseek",
+      "openrouter_model_ids": [
+        "deepseek/deepseek-v3.2",
+        "deepseek/deepseek-chat"
+      ],
+      "huggingface_accounts": [
+        "deepseek-ai"
+      ],
+      "github_repos": [
+        "deepseek-ai/DeepSeek-V3"
+      ],
+      "keywords": [
+        "DeepSeek"
+      ],
+      "competitors": [
+        "qwen",
+        "minimax",
+        "openai"
+      ],
+      "mapping_sources": {
+        "official": "https://www.deepseek.com/",
+        "openrouter": "https://openrouter.ai/deepseek",
+        "huggingface": [
+          "https://huggingface.co/deepseek-ai"
+        ],
+        "github": [
+          "https://github.com/deepseek-ai/DeepSeek-V3"
+        ]
+      }
+    },
+    {
+      "id": "qwen",
+      "name_zh": "通义千问",
+      "name_en": "Qwen",
+      "aliases": [
+        "通义千问",
+        "Alibaba Qwen"
+      ],
+      "openrouter_author": "qwen",
+      "openrouter_model_ids": [
+        "qwen/qwen3-coder-next",
+        "qwen/qwen3-32b"
+      ],
+      "huggingface_accounts": [
+        "Qwen"
+      ],
+      "github_repos": [
+        "QwenLM/Qwen3"
+      ],
+      "keywords": [
+        "Qwen",
+        "通义千问"
+      ],
+      "competitors": [
+        "deepseek",
+        "minimax",
+        "openai"
+      ],
+      "mapping_sources": {
+        "official": "https://qwen.ai/",
+        "openrouter": "https://openrouter.ai/qwen",
+        "huggingface": [
+          "https://huggingface.co/Qwen"
+        ],
+        "github": [
+          "https://github.com/QwenLM/Qwen3"
+        ]
+      }
+    },
+    {
+      "id": "minimax",
+      "name_zh": "稀宇科技",
+      "name_en": "MiniMax",
+      "aliases": [
+        "MiniMax AI",
+        "海螺 AI"
+      ],
+      "openrouter_author": "minimax",
+      "openrouter_model_ids": [
+        "minimax/minimax-m2.7",
+        "minimax/minimax-m2.5"
+      ],
+      "huggingface_accounts": [
+        "MiniMaxAI"
+      ],
+      "github_repos": [
+        "MiniMax-AI/MiniMax-M2"
+      ],
+      "keywords": [
+        "MiniMax AI",
+        "MiniMax M2",
+        "MiniMax M3"
+      ],
+      "competitors": [
+        "deepseek",
+        "qwen",
+        "anthropic"
+      ],
+      "mapping_sources": {
+        "official": "https://www.minimax.io/",
+        "openrouter": "https://openrouter.ai/minimax",
+        "huggingface": [
+          "https://huggingface.co/MiniMaxAI"
+        ],
+        "github": [
+          "https://github.com/MiniMax-AI/MiniMax-M2"
+        ]
+      }
+    },
+    {
+      "id": "openai",
+      "name_zh": "OpenAI",
+      "name_en": "OpenAI",
+      "aliases": [
+        "ChatGPT",
+        "GPT"
+      ],
+      "openrouter_author": "openai",
+      "openrouter_model_ids": [
+        "openai/gpt-oss-120b",
+        "openai/gpt-oss-20b"
+      ],
+      "huggingface_accounts": [
+        "openai"
+      ],
+      "github_repos": [
+        "openai/gpt-oss"
+      ],
+      "keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "GPT-OSS"
+      ],
+      "competitors": [
+        "anthropic",
+        "deepseek",
+        "qwen"
+      ],
+      "mapping_sources": {
+        "official": "https://openai.com/",
+        "openrouter": "https://openrouter.ai/openai",
+        "huggingface": [
+          "https://huggingface.co/openai"
+        ],
+        "github": [
+          "https://github.com/openai/gpt-oss"
+        ]
+      }
+    },
+    {
+      "id": "anthropic",
+      "name_zh": "Anthropic",
+      "name_en": "Anthropic",
+      "aliases": [
+        "Claude",
+        "Claude Code"
+      ],
+      "openrouter_author": "anthropic",
+      "openrouter_model_ids": [
+        "anthropic/claude-opus-5.5"
+      ],
+      "huggingface_accounts": [
+        "Anthropic"
+      ],
+      "github_repos": [
+        "anthropics/anthropic-sdk-python"
+      ],
+      "keywords": [
+        "Anthropic",
+        "Claude Code"
+      ],
+      "competitors": [
+        "openai",
+        "minimax",
+        "deepseek"
+      ],
+      "mapping_sources": {
+        "official": "https://www.anthropic.com/",
+        "openrouter": "https://openrouter.ai/anthropic",
+        "huggingface": [
+          "https://huggingface.co/Anthropic"
+        ],
+        "github": [
+          "https://github.com/anthropics/anthropic-sdk-python"
+        ]
+      }
+    }
+  ]
+}
