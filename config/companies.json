@@ -12,14 +12,22 @@
       ],
       "openrouter_author": null,
       "openrouter_model_ids": [],
-      "huggingface_accounts": [],
+      "huggingface_accounts": [
+        "XHToken"
+      ],
       "github_repos": [
-        "iflytek/spark-ai-python"
+        "iflytek/spark-ai-python",
+        "XHToken/Spark-X2.6",
+        "iflytek/astron-agent"
       ],
       "keywords": [
         "iFlytek",
         "SparkDesk",
-        "讯飞星火"
+        "讯飞星火",
+        "Spark-X2.5",
+        "Spark-X2.6",
+        "XHToken",
+        "Astron Agent"
       ],
       "competitors": [
         "deepseek",
@@ -29,9 +37,13 @@
       "mapping_sources": {
         "official": "https://iflytekresearch.iflytek.com/models",
         "openrouter": null,
-        "huggingface": [],
+        "huggingface": [
+          "https://huggingface.co/XHToken"
+        ],
         "github": [
-          "https://github.com/iflytek/spark-ai-python"
+          "https://github.com/iflytek/spark-ai-python",
+          "https://github.com/XHToken/Spark-X2.6",
+          "https://github.com/iflytek/astron-agent"
         ]
       }
     },

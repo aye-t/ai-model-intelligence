@@ -45,7 +45,7 @@ python3 -m unittest discover -s tests -v
 
 在 [companies.json](config/companies.json) 追加一个记录。名称、别名、竞争对手、关键词及可核实的平台映射均由配置驱动。OpenRouter 可以指定经核实的精确模型 ID 和官方作者命名空间。Hugging Face 使用官方账号。GitHub 使用组织或用户下已核实的公开仓库。未核实的单值填 `null`，列表填 `[]`。保存后重新采集和构建，研究筛选器会自动读取新增厂商。
 
-科大讯飞当前保留已确认的公开 SDK 仓库、研究院链接和 HN 关键词。OpenRouter 与 Hugging Face 映射留空。Anthropic 的 Hugging Face 账号已核实，首轮成功请求返回零个公开模型。
+科大讯飞的范围包括星火模型发布账号 XHToken、Spark SDK、Spark-X2.6 及 Astron Agent 的 GitHub 仓库。OpenRouter 模型映射继续核实。公开渠道覆盖表区分未配置、未同步、采集失败及成功但无匹配。内部调用质量、成本及留存分析依赖服务端事件或获授权的报表。 [科大讯飞开发者大赛](https://challenge.xfyun.cn/topic/info?type=Spark-X25) · [Hugging Face 发布账号](https://huggingface.co/XHToken) · [科大讯飞 GitHub](https://github.com/iflytek)
 
 ## 数据口径与发布
 

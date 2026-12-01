@@ -20,11 +20,23 @@ function topicGroups(rows) {
 }
 
 const missingEvidence = "当前证据无法确认发帖者身份、问题是否可复现、影响范围与付费意愿。";
+const internalMetrics = "实际调用量、成本、留存、错误率、延迟与渠道归因需要服务端事件或获授权的平台报表。";
+
+function coverage(app, source, companyId, expectedScopes, count, missingMapping = "未配置采集范围") {
+  if (!expectedScopes) return missingMapping;
+  const scopes = Object.values(app.status.sources).filter(status => status.source === source && status.company_id === companyId);
+  if (!scopes.length) return "待首次同步";
+  const complete = scopes.length >= expectedScopes && scopes.every(status => status.status === "ok");
+  if (count) return `${number(count)} 条${complete ? "" : " · 部分来源待同步或数据过期"}`;
+  if (complete) return "已同步 · 无匹配";
+  return scopes.some(status => status.status === "ok") ? "部分来源同步成功 · 暂无匹配" : "当前数据不可用";
+}
 
 export function communityView(ctx) {
   const { app, state, companySelect, render, statusNotice, titleState, fetchTitles } = ctx;
   const company = app.companies.find(item => item.id === state.communityCompany);
   const matches = communityFor(app, company.id);
+  const sampleStatus = coverage(app, "hackernews", company.id, company.keywords.length, matches.length);
   const groups = topicGroups(matches);
   const rows = matches.filter(row => !state.topic || row.topics.includes(state.topic)).sort(
     (a, b) => state.communitySort === "recent" ? (b.published_at ?? "").localeCompare(a.published_at ?? "") :
@@ -50,7 +62,8 @@ export function communityView(ctx) {
         state.topic, value => { state.topic = value; state.communityLimit = 12; titleState.autoload = true; render(); }),
       select("排序", "community-sort", [["points", "按积分"], ["recent", "按时间"]], state.communitySort,
         value => { state.communitySort = value; titleState.autoload = true; render(); })),
-    panel("Hacker News 讨论", el("p", { class: "small" }, `关键词 ${company.keywords.join("、") || "未配置"} · 最近 365 天 · 当前筛选 ${rows.length} 条。`),
+    panel("Hacker News 讨论", el("p", { class: "small" }, `关键词 ${company.keywords.join("、") || "未配置"} · 最近 365 天 · 要求标题完整词匹配。`),
+      el("p", { class: "small" }, `Hacker News 采集状态 · ${sampleStatus}。`),
       statusNotice("hackernews", company.id),
       el("p", { class: "small" }, "真实观测包含标题、发帖时间、采集时的积分、评论数及原帖链接。标题由浏览器从 Algolia 现查。"),
       current.length ? table(["标题 / 原帖", "发帖时间", "积分", "评论", "标题分类"], current.map(row => [
@@ -58,7 +71,8 @@ export function communityView(ctx) {
           el("small", {}, row.platform, " · 采集 ", time(row.collected_at))),
         time(row.published_at), number(row.points), number(row.comments),
         row.topics.length ? tags(row.topics.map(key => TOPICS[key]?.label ?? key)) : "待人工阅读",
-      ]), "Hacker News 讨论样本") : message("当前筛选没有已采集的讨论。"),
+      ]), "Hacker News 讨论样本") : message(matches.length ? "当前分类没有匹配讨论。" :
+        sampleStatus === "已同步 · 无匹配" ? "查询成功，近 365 天未找到标题符合这些关键词的 Hacker News 讨论。" : sampleStatus),
       remaining.length ? el("div", { class: "actions details" },
         el("button", { type: "button", disabled: titleState.running, onclick: () => fetchTitles(company.id, remaining) },
           titleState.running ? "正在获取标题…" : "获取讨论标题"),
@@ -102,14 +116,24 @@ function researchData(ctx, company) {
   const ids = [company.id, ...[...state.competitors].filter(id => id !== company.id)];
   const latestDay = app.usage.filter(row => row.kind === "usage_api").map(row => row.date).sort().at(-1);
   const summaries = ids.map(id => {
+    const item = lookup.get(id);
     const models = app.models.filter(row => row.company_id === id);
     const ecosystem = app.ecosystem.filter(row => row.company_id === id).sort((a, b) => (b.downloads_30d ?? -1) - (a.downloads_30d ?? -1));
     const topUsage = app.usage.filter(row => row.company_id === id && row.kind === "usage_public").sort((a, b) => a.rank - b.rank)[0];
     const daily = app.usage.filter(row => row.date === latestDay && row.company_id === id && row.kind === "usage_api");
     const communities = communityFor(app, id);
+    const github = app.events.filter(row => row.company_id === id);
+    const mapped = Boolean(item.openrouter_author || item.openrouter_model_ids.length);
+    const channelStatus = {
+      models: coverage(app, "models", null, Number(mapped), models.length, "模型映射待核实"),
+      ecosystem: coverage(app, "huggingface", id, item.huggingface_accounts.length, ecosystem.length, "发布账号映射待核实"),
+      community: coverage(app, "hackernews", id, item.keywords.length, communities.length),
+      github: coverage(app, "github", id, item.github_repos.length * 3, github.length),
+      daily: coverage(app, "usage_api", null, Number(mapped), daily.length, "模型映射待核实"),
+    };
     const statuses = Object.values(app.status.sources).filter(item => item.company_id === id && item.status !== "ok");
     return {
-      company: lookup.get(id), models, ecosystem, topUsage, daily, communities, statuses,
+      company: item, models, ecosystem, topUsage, daily, communities, github, channelStatus, statuses,
       input: median(models.map(row => row.input_usd_per_million)), output: median(models.map(row => row.output_usd_per_million)),
     };
   });
@@ -142,12 +166,12 @@ function markdown(ctx, company, report) {
   const lines = [`# ${mdText(company.name_zh)}｜专项增长研究`, "", `导出日期 ${day}（北京时间）`,
     "", "## 真实观测", "", "市场样本来自 OpenRouter。Hugging Face 下载统计衡量 Hub 下载事件。目录计数包含平台模型变体。", ""];
   for (const entry of report.summaries) {
-    const { company: item, models, ecosystem, topUsage, daily, communities, statuses, input, output } = entry;
+    const { company: item, models, ecosystem, topUsage, daily, communities, channelStatus, statuses, input, output } = entry;
     lines.push(`### ${mdText(item.name_zh)}`, "",
-      `- OpenRouter 目录匹配 ${models.length} 条。输入价中位数 ${price(input)}，输出价中位数 ${price(output)}（USD / 百万 Token）。`,
+      `- OpenRouter 目录 · ${channelStatus.models}。输入价中位数 ${price(input)}，输出价中位数 ${price(output)}（USD / 百万 Token）。`,
       `- 公开 24 小时榜单最高名次 ${topUsage ? `#${topUsage.rank}，${mdText(topUsage.display_tokens)} Token · ${topUsage.attribution}` : unknown}。`,
-      `- ${report.latestDay ?? "暂无官方日期"} UTC · 官方日榜入榜 ${daily.length || "未知"} 条。`,
-      `- Hugging Face 模型样本 ${ecosystem.length} 条。HN 讨论样本 ${communities.length} 条。`);
+      `- 官方日榜 · ${channelStatus.daily}（${report.latestDay ?? "暂无官方日期"} UTC）。`,
+      `- Hugging Face 模型样本 · ${channelStatus.ecosystem}。Hacker News 讨论 · ${channelStatus.community}。GitHub 样本 · ${channelStatus.github}。`);
     for (const status of statuses) lines.push(`- ${status.platform} · ${mdText(status.scope)} · ${status.status} · ${mdText(status.error)} · 上次成功 ${status.last_success_at ?? "暂无"}。`);
     for (const source of ["models", "usage_public", "usage_api"]) {
       const status = ctx.app.status.sources[`${source}:all`];
@@ -172,7 +196,7 @@ function markdown(ctx, company, report) {
       `- 待验证假设 · ${group.hypothesis}`, `- 行动 · ${group.action}`, `- 验证 · ${group.measure}`,
       ...group.evidence.map(evidenceLine), "");
   }
-  lines.push("## 未知信息", "", missingEvidence,
+  lines.push("## 未知信息", "", missingEvidence, "", internalMetrics,
     "", "## 供研究模型继续分析", "",
     "请沿用上述来源链接与采集时间。将观察、推论和缺失项显式标注。对候选假设给出可证伪的验证标准。说清平台覆盖范围和取样限制。", "");
   return lines.join("\n");
@@ -192,14 +216,24 @@ export function researchView(ctx) {
     }),
     el("button", { type: "button", class: "primary", onclick: () => download(
       `research-${company.id}.md`, markdown(ctx, company, report), "text/markdown;charset=utf-8") }, "导出 Markdown"));
-  const rows = report.summaries.map(({ company: item, models, ecosystem, topUsage, daily, communities, statuses, input, output }) => [
-    item.name_zh, number(models.length), price(input), price(output),
+  const rows = report.summaries.map(({ company: item, ecosystem, topUsage, daily, channelStatus, statuses, input, output }) => [
+    item.name_zh, channelStatus.models, price(input), price(output),
     topUsage ? link(`#${topUsage.rank} · ${topUsage.display_tokens}`, topUsage.source_url) : unknown,
-    daily.length ? el("div", {}, link(number(daily.length), daily[0].source_url), el("small", {}, daily[0].attribution)) : unknown,
-    ecosystem.length ? link(`${number(ecosystem.length)} 条 · 最高 ${number(ecosystem[0].downloads_30d)}`, ecosystem[0].source_url) : "无样本",
-    number(communities.length),
-    statuses.length ? el("a", { href: "#data" }, `${statuses.length} 项需关注`) : "查看全局状态",
+    daily.length ? el("div", {}, link(channelStatus.daily, daily[0].source_url), el("small", {}, daily[0].attribution)) : channelStatus.daily,
+    ecosystem.length ? link(`${channelStatus.ecosystem} · 最高 ${number(ecosystem[0].downloads_30d)}`, ecosystem[0].source_url) : channelStatus.ecosystem,
+    channelStatus.community,
+    statuses.length ? el("a", { href: "#data" }, `${statuses.length} 项需关注`) : el("a", { href: "#data" }, "查看同步状态"),
   ]);
+  const primary = report.summaries[0];
+  const sources = company.mapping_sources;
+  const coverageRows = [
+    ["OpenRouter 目录", primary.channelStatus.models, sources.openrouter ? link("厂商目录", sources.openrouter) : link("模型目录", "https://openrouter.ai/models")],
+    ["Hugging Face 发布", primary.channelStatus.ecosystem, sources.huggingface.map((url, i) =>
+      el("div", {}, link(company.huggingface_accounts[i], url)))],
+    ["GitHub 仓库、Issue 与 Release", primary.channelStatus.github, sources.github.map((url, i) =>
+      el("div", {}, link(company.github_repos[i], url)))],
+    ["Hacker News 讨论", primary.channelStatus.community, company.keywords.join("、") || "暂无关键词"],
+  ];
   return [
     heading("专项增长研究", `${company.name_zh} · 整合市场、模型与开发者讨论，导出带来源的研究材料。`, controls),
     panel("对照厂商", el("div", { class: "options" }, competitors.map(id => el("label", {},
@@ -207,6 +241,10 @@ export function researchView(ctx) {
         if (event.target.checked) state.competitors.add(id); else state.competitors.delete(id);
         render();
       } }), companyLabel(id))))),
+    panel("平台发布与数据覆盖", el("p", { class: "small" }, link("厂商官方资料", sources.official),
+      " · 公开来源用于观察发布、下载和开发者反馈。"),
+      table(["渠道", "观测范围", "发布入口 / 查询词"], coverageRows, "公开渠道覆盖"),
+      el("p", { class: "small" }, internalMetrics)),
     panel("市场表现与模型竞争力",
       el("p", { class: "small" }, `目录报价中位数为 USD / 百万 Token。HF 为配置账号样本及单仓库最高下载数。逐日入榜覆盖 ${report.latestDay ?? "未知"}（UTC）。`),
       statusNotice("usage_api"),

@@ -28,6 +28,6 @@ python3 scripts/build.py
 
 - OpenRouter 逐日 API 的认证成功路径需要有效的 `OPENROUTER_API_KEY`。解析、累计与署名逻辑已通过单元回归。实际折线等待真实官方数据。
 - 首次定时触发需要等到下一个 UTC 调度。仓库可手动触发同一工作流。
-- 科大讯飞的 OpenRouter 和 Hugging Face 官方映射尚未核实。其公开 SDK 仓库持续采集。
+- 科大讯飞的 OpenRouter 映射尚未核实。首发时 HF 映射为空，后续复核加入星火 HF 发布账号及两个 GitHub 仓库。
 
 [GitHub Actions 首次成功日志](https://github.com/aye-t/ai-model-intelligence/actions/runs/46578272748) · [在线工作台](https://aye-t.github.io/ai-model-intelligence/)

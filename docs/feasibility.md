@@ -27,4 +27,8 @@
 
 ## 云端复验
 
-GitHub Actions 匿名直连 Hugging Face 官方接口，5 个已核实账号均返回成功。DeepSeek 40 条、Qwen 40 条、MiniMax 24 条、OpenAI 39 条、Anthropic 0 条，共 143 条公开模型记录。科大讯飞的 Hugging Face 账号归属尚未核实，配置保持空。 [首次成功的采集与部署](https://github.com/aye-t/ai-model-intelligence/actions/runs/46578272748)
+GitHub Actions 匿名直连 Hugging Face 官方接口，5 个已核实账号均返回成功。DeepSeek 40 条、Qwen 40 条、MiniMax 24 条、OpenAI 39 条、Anthropic 0 条，共 143 条公开模型记录。首轮采集时科大讯飞的 Hugging Face 映射为空。 [首次成功的采集与部署](https://github.com/aye-t/ai-model-intelligence/actions/runs/46578272748)
+
+## 星火公开发布来源复核
+
+科大讯飞 2026 AI 开发者大赛的 Spark-X2.5 赛题给出 Hugging Face 的 XHToken 发布集合。该账号的 Spark-X2.6 集合与模型代码仓库相互链接。iFLYTEK 开源组织公开列出 Astron Agent。以上来源已加入配置。 [讯飞开发者大赛](https://challenge.xfyun.cn/topic/info?type=Spark-X25) · [Spark-X2.6 模型集合](https://huggingface.co/collections/XHToken/spark-x26) · [Spark-X2.6 代码仓库](https://github.com/XHToken/Spark-X2.6) · [iFLYTEK 开源组织](https://github.com/iflytek)

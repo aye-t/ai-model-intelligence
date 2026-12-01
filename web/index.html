@@ -28,6 +28,25 @@
   <main id="main" class="shell" tabindex="-1" aria-busy="true">
     <p class="message" role="status">正在读取研究数据…</p>
   </main>
+  <template id="file-entry-help">
+    <div class="heading"><div>
+      <h1>通过网址打开工作台</h1>
+      <p>你正在查看本地 HTML 源文件。浏览器需要通过 HTTP 或 HTTPS 读取模型与研究数据。</p>
+    </div></div>
+    <div class="actions">
+      <a href="https://aye-t.github.io/ai-model-intelligence/">打开在线工作台</a>
+      <a href="http://127.0.0.1:8769/">打开本地预览（服务启动时）</a>
+    </div>
+  </template>
+  <script>
+    if (location.protocol === "file:") {
+      const content = document.querySelector("#main");
+      content.replaceChildren(document.querySelector("#file-entry-help").content.cloneNode(true));
+      content.removeAttribute("aria-busy");
+      document.querySelector(".nav").remove();
+      document.querySelector("#freshness").hidden = true;
+    }
+  </script>
   <footer class="shell footer"><span>AI Model Intelligence</span><span>平台观测数据 · 每日同步 · 北京时间显示</span></footer>
   <noscript>请启用 JavaScript 以使用研究工作台。</noscript>
 </body>
