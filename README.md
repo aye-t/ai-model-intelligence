@@ -4,6 +4,10 @@
 
 [在线工作台](https://aye-t.github.io/ai-model-intelligence/) · [同步与部署记录](https://github.com/aye-t/ai-model-intelligence/actions/workflows/pages.yml)
 
+## 科大讯飞出海专项
+
+首页展示星火云端与端侧模型、试用入口、真实公开反馈，以及 Qwen、DeepSeek 和 Mistral 三个对照案例。资料与链接位于 [research-focus.json](config/research-focus.json)，按人工核验日期展示。Hugging Face 下载与 GitHub 公开事件继续每日同步。工作台可导出包含引用与待验证增长实验的 Markdown 简报。
+
 ## 定时追踪
 
 GitHub Actions 每日北京时间 08:23 发起采集，也可在 Actions 中选择 **Run workflow**。工作流执行采集、校验、持久化快照、构建和 Pages 发布。GitHub 调度时间可能延迟。首发时使用独立公开仓库，以便使用 GitHub Pages 的公开仓库免费方案。

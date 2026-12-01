@@ -1,0 +1,189 @@
+{
+  "company_id": "iflytek",
+  "title": "科大讯飞星火｜模型出海研究",
+  "verified_on": "2026-12-01",
+  "primary_question": "跟踪星火模型的发布入口、国际开发者试用路径和可复核反馈。",
+  "models": [
+    {
+      "name": "Spark-X2.6",
+      "position": "云端旗舰 · 文本",
+      "spec": "293B 总参数 / 30B 激活，MoE，官方标称 1M 上下文",
+      "access": "讯飞星辰 MaaS，模型 ID spark-x2.6，文档提供 OpenAI 兼容调用。公开促销价为输入 ¥0.9、输出 ¥3.6 / 百万 Token。",
+      "links": [
+        [
+          "讯飞星辰 MaaS",
+          "https://maas.xfyun.cn/modelSquare?ch=MaaS-jgkol-W2V9"
+        ],
+        [
+          "API 接入文档",
+          "https://maas.xfyun.cn/doc/"
+        ],
+        [
+          "讯飞研究院发布",
+          "https://iflytekresearch.iflytek.com/technology/model_lGHb2dUqb7X1a56leC"
+        ]
+      ]
+    },
+    {
+      "name": "Spark-X2.6-4B",
+      "position": "端侧主推 · 文本",
+      "spec": "4B 级 Dense，Apache 2.0，官方标称 1M 上下文",
+      "access": "Hugging Face 提供权重，Ollama 提供本地运行。Ollama 的 Q4_K_M 文件约 3.5 GB。",
+      "links": [
+        [
+          "Hugging Face 模型卡",
+          "https://huggingface.co/XHToken/Spark-X2.6-4B"
+        ],
+        [
+          "Ollama 版本",
+          "https://ollama.com/SparkLLM/Spark-X2.6-4B/tags"
+        ],
+        [
+          "GitHub 接入指南",
+          "https://github.com/XHToken/Spark-X2.6"
+        ]
+      ]
+    },
+    {
+      "name": "Spark-X2.6-1.7B",
+      "position": "更小的端侧版本 · 文本",
+      "spec": "1.7B 级 Dense，Apache 2.0，官方标称 1M 上下文",
+      "access": "Hugging Face 系列集合提供权重与量化版本，Ollama 可本地运行。",
+      "links": [
+        [
+          "Hugging Face 系列集合",
+          "https://huggingface.co/collections/XHToken/spark-x26"
+        ],
+        [
+          "Ollama",
+          "https://ollama.com/SparkLLM/Spark-X2.6-1.7B"
+        ],
+        [
+          "讯飞星辰 MaaS",
+          "https://maas.xfyun.cn/modelSquare?ch=maas-lm-G9n9"
+        ]
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "name": "Qwen3.5-4B",
+      "angle": "同尺寸端侧",
+      "question": "同一设备与量化档下，对比本地安装耗时、工具调用通过率，并记录千问的图像输入能力差异。",
+      "links": [
+        [
+          "Qwen 模型卡",
+          "https://huggingface.co/Qwen/Qwen3.5-4B"
+        ],
+        [
+          "Ollama 试用入口",
+          "https://ollama.com/library/qwen3.5:4b"
+        ]
+      ]
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1017",
+      "angle": "云端 API 分发",
+      "question": "检查同一版本在官方 API、模型卡和 OpenRouter 上的命名、价格说明与接入入口是否一致。",
+      "links": [
+        [
+          "DeepSeek 官方更新",
+          "https://api-docs.deepseek.com/updates/"
+        ],
+        [
+          "OpenRouter 厂商页",
+          "https://openrouter.ai/provider/deepseek"
+        ]
+      ]
+    },
+    {
+      "name": "Mistral Ministral 3 3B",
+      "angle": "海外端侧发布",
+      "question": "参考英文发布如何解释端侧部署场景，清楚地区分 base、instruct 和 reasoning 版本。",
+      "links": [
+        [
+          "Mistral 官方发布",
+          "https://mistral.ai/news/mistral-3/"
+        ],
+        [
+          "Mistral 模型文档",
+          "https://docs.mistral.ai/models/ministral-3b-latest"
+        ]
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "title": "量化包和接入版本",
+      "type": "GitHub 公开 Issue",
+      "observation": "有 Issue 指出 Ollama 量化标签、工具能力标识和文档最低版本曾有差异。当前 Ollama 已展示 Q4_K_M 与 Q8_0，版本说明和工具能力仍适合做一次端到端核对。",
+      "links": [
+        [
+          "Issue #13",
+          "https://github.com/XHToken/Spark-X2.6/issues/13"
+        ],
+        [
+          "当前 Ollama 标签",
+          "https://ollama.com/SparkLLM/Spark-X2.6-4B/tags"
+        ]
+      ]
+    },
+    {
+      "title": "长上下文的复现条件",
+      "type": "GitHub 开发者报告",
+      "observation": "一名开发者报告 X2.5-1.7B 能接收长请求，但检索准确率未复现，随后维护者给出了思考开关和输出预算相关的复测说明。",
+      "links": [
+        [
+          "Issue #2",
+          "https://github.com/XHToken/Spark-X2.6/issues/2"
+        ],
+        [
+          "维护者 FAQ",
+          "https://github.com/XHToken/Spark-X2.6/wiki/FAQ/9d62407db4fd7b135c4ca34315ef557e14145821"
+        ]
+      ]
+    },
+    {
+      "title": "低配设备上的试用场景",
+      "type": "Reddit 单条讨论",
+      "observation": "一条社区讨论交流了在低配设备上的量化选择、运行体验和对不同本地模型的主观比较。可作为开发者访谈线索。",
+      "links": [
+        [
+          "r/LowEndLocalAI 原帖",
+          "https://www.reddit.com/r/LowEndLocalAI/comments/1xyftyd/4b_on_par_with_qwen_36_35ba3b_spark_x26_4b/"
+        ]
+      ]
+    },
+    {
+      "title": "开发者活动收集实测案例",
+      "type": "GitHub 公开活动",
+      "observation": "HER Hack-Astron 的端侧 Agent 挑战用公开 Issue 收集部署、工具调用和应用案例，提供了可跟进的反馈入口。",
+      "links": [
+        [
+          "Hack-Astron 公开活动",
+          "https://github.com/XHToken/Spark-X2.6/issues/3"
+        ]
+      ]
+    }
+  ],
+  "tracked_model_ids": [
+    "XHToken/Spark-X2.6-4B-GGUF",
+    "XHToken/Spark-X2.6-4B"
+  ],
+  "experiment": {
+    "title": "验证英文端侧 Quickstart 是否降低首次使用门槛",
+    "hypothesis": "把推荐量化、运行时版本和工具调用示例放在同一份英文 Quickstart 中，会提高首次运行成功率。",
+    "method": "在同一台设备、同一量化与上下文预算下，邀请开发者分别按现有和改版文档完成首次启动及一次工具调用。",
+    "measure": "记录首次运行成功率、首次出结果耗时和失败步骤，明确样本量。",
+    "links": [
+      [
+        "GitHub 反馈",
+        "https://github.com/XHToken/Spark-X2.6/issues/13"
+      ],
+      [
+        "现有官方接入指南",
+        "https://github.com/XHToken/Spark-X2.6"
+      ]
+    ]
+  }
+}

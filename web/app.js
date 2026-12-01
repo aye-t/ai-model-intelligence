@@ -2,6 +2,7 @@ import { csv, download, el, heading, json, link, message, mountCharts, number, p
 import { marketView } from "./market.js";
 import { modelsView } from "./models.js";
 import { communityView, researchView } from "./research.js";
+import { focusView } from "./focus.js";
 
 const labels = {
   models: "OpenRouter 模型目录",
@@ -13,13 +14,13 @@ const labels = {
 };
 const stateLabels = { ok: "已同步", stale: "保留上次成功数据", unavailable: "不可用" };
 const exports = { models: "模型目录", usage: "Token 用量", ecosystem: "模型生态", community: "开发者讨论", events: "GitHub 事件", sync_status: "同步状态", history: "历史快照索引" };
-const pages = { market: marketView, models: modelsView, community: communityView, research: researchView, data: dataView };
+const pages = { research: focusView, community: communityView, data: dataView, market: marketView, models: modelsView, analysis: researchView };
 const main = document.querySelector("#main");
 let app;
 let state;
 const titleState = { running: false, autoload: true, error: null, values: new Map() };
 const priceFiles = new Map();
-const activePage = () => Object.hasOwn(pages, location.hash.slice(1)) ? location.hash.slice(1) : "market";
+const activePage = () => Object.hasOwn(pages, location.hash.slice(1)) ? location.hash.slice(1) : "research";
 
 function companyLabel(id) {
   const company = app.companies.find(item => item.id === id);
@@ -121,9 +122,11 @@ async function fetchTitles(company, rows) {
 }
 
 function dataView({ app, state, render }) {
-  const sources = Object.values(app.status.sources);
+  const sourceEntries = Object.entries(app.status.sources).filter(([, row]) => !row.company_id || row.company_id === app.focus.company_id);
+  const sources = sourceEntries.map(([, row]) => row);
   const selected = sources.filter(row => !state.sourceFilter || row.source === state.sourceFilter);
-  const payload = state.exportDataset === "sync_status" ? app.status : state.exportDataset === "history" ? app.history : app.datasets[state.exportDataset];
+  const scopedStatus = { ...app.status, sources: Object.fromEntries(sourceEntries) };
+  const payload = state.exportDataset === "sync_status" ? scopedStatus : state.exportDataset === "history" ? app.history : app.datasets[state.exportDataset];
   const rows = state.exportDataset === "sync_status" ? sources : state.exportDataset === "history" ? app.history.days : payload.records;
   const sourceRows = selected.map(row => [
     el("div", { class: "narrow-cell" }, link(labels[row.source], row.source_url), el("small", {}, row.scope === "all" ? "全部" : row.scope)),
@@ -131,7 +134,7 @@ function dataView({ app, state, render }) {
     time(row.attempted_at), time(row.last_success_at), number(row.count), row.error ?? "—",
   ]);
   return [
-    heading("数据管理", "查看接口状态、最近成功时间和采集范围，下载结构化证据。"),
+    heading("数据来源", "查看研究厂商和全局数据源的同步状态，下载原始采集记录。"),
     panel("同步状态", el("p", { class: "small" }, `最近同步 ${time(app.status.updated_at)}。记录数为保存的查询范围内样本。同一讨论可命中多个范围。`),
       el("div", { class: "controls details" }, select("数据源", "source-filter", [["", "全部数据源"], ...Object.entries(labels)],
         state.sourceFilter, value => { state.sourceFilter = value; render(); })),
@@ -153,18 +156,18 @@ function dataView({ app, state, render }) {
 async function start() {
   try {
     const keys = ["models", "usage", "ecosystem", "community", "events"];
-    const [config, status, history, ...payloads] = await Promise.all([
-      json("./config/companies.json"), json("./data/sync_status.json"), json("./data/history/index.json"),
+    const [config, focus, status, history, ...payloads] = await Promise.all([
+      json("./config/companies.json"), json("./config/research-focus.json"), json("./data/sync_status.json"), json("./data/history/index.json"),
       ...keys.map(key => json(`./data/${key}.json`)),
     ]);
     const datasets = Object.fromEntries(keys.map((key, i) => [key, payloads[i]]));
-    app = { ...config, status, history, datasets, ...Object.fromEntries(keys.map(key => [key, datasets[key].records])) };
+    app = { ...config, focus, status, history, datasets, ...Object.fromEntries(keys.map(key => [key, datasets[key].records])) };
     const defaultId = config.default_company_id;
     const initial = app.companies.find(item => item.id === defaultId);
     state = { marketCompany: "", marketModel: "", usageMode: app.usage.some(row => row.kind === "usage_public") ? "public" : "api",
       modelsCompany: "", modelQuery: "", modelPage: 0, modelSort: "name", compared: new Set(),
-      communityCompany: defaultId, communitySort: "points", communityLimit: 12, topic: "",
-      researchCompany: defaultId, competitors: new Set(initial.competitors), sourceFilter: "", exportDataset: "models" };
+      communityCompany: focus.company_id, communitySort: "points", communityLimit: 12, topic: "",
+      researchCompany: defaultId, competitors: new Set(initial.competitors), sourceFilter: "", exportDataset: "sync_status" };
     document.querySelector("#freshness").textContent = `最近同步 ${time(status.updated_at)}`;
     render();
   } catch (error) {

@@ -33,7 +33,7 @@ function coverage(app, source, companyId, expectedScopes, count, missingMapping 
 }
 
 export function communityView(ctx) {
-  const { app, state, companySelect, render, statusNotice, titleState, fetchTitles } = ctx;
+  const { app, state, render, statusNotice, titleState, fetchTitles } = ctx;
   const company = app.companies.find(item => item.id === state.communityCompany);
   const matches = communityFor(app, company.id);
   const sampleStatus = coverage(app, "hackernews", company.id, company.keywords.length, matches.length);
@@ -53,11 +53,8 @@ export function communityView(ctx) {
         link(`HN #${row.id}`, row.source_url), " "))]), "标题关键词分类")
     : message("采集样本暂无可归类的标题信号。");
   return [
-    heading("开发者洞察", "用厂商关键词追踪 Hacker News 讨论，复核公开仓库的 Issue 和 Release。"),
+    heading("开发者反馈", `${company.name_zh} · Hacker News 讨论与 GitHub Issue、Release 的自动采集明细。`),
     el("div", { class: "controls" },
-      companySelect("研究厂商", "community-company", company.id, value => {
-        state.communityCompany = value; state.topic = ""; state.communityLimit = 12; titleState.autoload = true; render();
-      }),
       select("反馈分类", "community-topic", [["", "全部讨论"], ...groups.map(group => [group.key, group.label])],
         state.topic, value => { state.topic = value; state.communityLimit = 12; titleState.autoload = true; render(); }),
       select("排序", "community-sort", [["points", "按积分"], ["recent", "按时间"]], state.communitySort,

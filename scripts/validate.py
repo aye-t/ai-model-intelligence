@@ -92,6 +92,41 @@ def validate_snapshot(path, date):
         require(row["platform"] == platform, "invalid snapshot record platform")
 
 
+def validate_focus(path, config_path=CONFIG):
+    focus = load(path)
+    groups = {
+        "models": {"name", "position", "spec", "access"},
+        "comparisons": {"name", "angle", "question"},
+        "signals": {"title", "type", "observation"},
+        "experiment": {"title", "hypothesis", "method", "measure"},
+    }
+    hosts = {
+        "maas.xfyun.cn", "iflytekresearch.iflytek.com", "huggingface.co", "ollama.com",
+        "github.com", "www.reddit.com", "api-docs.deepseek.com", "openrouter.ai",
+        "mistral.ai", "docs.mistral.ai",
+    }
+    require(set(focus) == set(groups) | {"company_id", "title", "verified_on", "primary_question", "tracked_model_ids"},
+            "invalid focus fields")
+    require(all(isinstance(focus[key], str) and focus[key].strip() for key in ("title", "primary_question")),
+            "missing research heading")
+    dt.date.fromisoformat(focus["verified_on"])
+    company = next((item for item in load(config_path)["companies"] if item["id"] == focus["company_id"]), None)
+    require(company is not None, "unknown research company")
+    for model in focus["tracked_model_ids"]:
+        require(model.split("/")[0] in company["huggingface_accounts"] and re.fullmatch(
+            r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", model), "unverified research model ID")
+    for group, fields in groups.items():
+        entries = [focus[group]] if group == "experiment" else focus[group]
+        require(isinstance(entries, list) and entries, f"missing research group: {group}")
+        for entry in entries:
+            require(set(entry) == fields | {"links"}, f"invalid research field: {group}")
+            require(all(isinstance(entry[key], str) and entry[key].strip() for key in fields), f"missing research text: {group}")
+            require(isinstance(entry["links"], list) and entry["links"], f"missing source: {group}")
+            for label, target in entry["links"]:
+                require(isinstance(label, str) and label.strip(), "missing research source label")
+                url(target, hosts)
+
+
 def validate(root=DATA, config_path=CONFIG):
     config = load(config_path)
     require(set(config) == {"default_company_id", "companies"}, "unexpected config fields")
