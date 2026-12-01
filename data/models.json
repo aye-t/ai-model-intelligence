@@ -32,7 +32,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/aion-labs/aion-2.0",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -69,7 +69,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/aion-labs/aion-3.0",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -106,7 +106,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/aion-labs/aion-3.0-mini",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -144,7 +144,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/aion-labs/aion-3.5",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -182,7 +182,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/aion-labs/aion-3.5-mini",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -214,7 +214,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/aion-labs/aion-rp-llama-3.1-8b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -255,7 +255,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/amazon/nova-2-lite-v1",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -291,7 +291,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/amazon/nova-lite-v1",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -326,7 +326,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/amazon/nova-micro-v1",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -362,7 +362,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/amazon/nova-premier-v1",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -398,7 +398,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/amazon/nova-pro-v1",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -443,7 +443,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthracite-org/magnum-v4-72b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -485,7 +485,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-fable-5",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -527,7 +527,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-fable-5.1",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -568,7 +568,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-fable-5.1:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -610,7 +610,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-fable-5.2",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -651,7 +651,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-fable-5.2:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -692,7 +692,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-fable-5:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -735,7 +735,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-haiku-4.5",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -777,7 +777,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-haiku-4.5:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -819,7 +819,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-haiku-5.5",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -860,7 +860,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-haiku-5.5:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -900,7 +900,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-opus-4.1",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -940,7 +940,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-opus-4.1:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -983,7 +983,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-opus-4.5",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -1024,7 +1024,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-opus-4.5:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -1069,7 +1069,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-opus-4.6",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -1112,7 +1112,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-opus-4.6:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -1154,7 +1154,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-opus-4.7",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -1195,7 +1195,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-opus-4.7:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -1237,7 +1237,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-opus-4.8",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -1278,7 +1278,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-opus-4.8:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -1320,7 +1320,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-opus-5",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -1362,7 +1362,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-opus-5.5",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -1403,7 +1403,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-opus-5.5:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -1444,7 +1444,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-opus-5:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -1486,7 +1486,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-sonnet-4.5",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -1531,7 +1531,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-sonnet-4.6",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -1574,7 +1574,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-sonnet-4.6:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -1616,7 +1616,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-sonnet-5",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -1658,7 +1658,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-sonnet-5.5",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -1699,7 +1699,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-sonnet-5.5:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -1740,7 +1740,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/anthropic/claude-sonnet-5:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -1779,7 +1779,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -1818,7 +1818,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/baidu/ernie-light-dt-1.0-intl",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -1860,7 +1860,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/bytedance-seed/seed-2-1-turbo",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -1903,7 +1903,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/bytedance-seed/seed-2.0-lite",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -1946,7 +1946,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/bytedance-seed/seed-2.0-mini",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -1989,7 +1989,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/bytedance/ui-tars-1.5-7b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -2026,7 +2026,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/cognitivecomputations/dolphin-mistral-24b-venice-edition",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -2067,7 +2067,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/cohere/command-a",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -2111,7 +2111,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/cohere/command-a-plus",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -2152,7 +2152,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/cohere/command-r-08-2024",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -2193,7 +2193,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/cohere/command-r-plus-08-2024",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -2234,7 +2234,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/cohere/command-r7b-12-2024",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -2278,7 +2278,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-chat",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -2321,7 +2321,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-chat-v3-0324",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -2369,7 +2369,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-chat-v3.1",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -2417,7 +2417,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-r1-0528",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -2457,7 +2457,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v3.1-terminus",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -2503,7 +2503,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v3.2",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -2543,7 +2543,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v3.2-exp",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -2594,7 +2594,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4-flash",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -2645,7 +2645,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4-flash-0731",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -2692,7 +2692,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4-flash-0731:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -2740,7 +2740,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4-flash-vision-exp",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -2790,7 +2790,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -2839,7 +2839,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -2891,7 +2891,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -2943,7 +2943,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -2993,7 +2993,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -3043,7 +3043,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -3092,7 +3092,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/elorian/glimpse",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -3140,7 +3140,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/fireworks/ember-1",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -3184,7 +3184,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-2.5-flash",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -3222,7 +3222,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-2.5-flash-image",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -3266,7 +3266,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-2.5-flash-lite",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -3309,7 +3309,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-2.5-pro",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -3352,7 +3352,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-2.5-pro-preview",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -3397,7 +3397,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-3-flash-preview",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -3442,7 +3442,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-3-flash-preview:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -3484,7 +3484,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-3-pro-image",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -3524,7 +3524,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-3-pro-image-preview",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -3564,7 +3564,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-3.1-flash-image",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -3604,7 +3604,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-3.1-flash-image-preview",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -3649,7 +3649,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-3.1-flash-lite",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -3688,7 +3688,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-3.1-flash-lite-image",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -3732,7 +3732,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-3.1-flash-lite-preview",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -3777,7 +3777,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-3.1-flash-lite:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -3822,7 +3822,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-3.1-pro-preview",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -3866,7 +3866,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-3.1-pro-preview-customtools",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -3911,7 +3911,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-3.1-pro-preview:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -3956,7 +3956,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-3.5-flash",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -4001,7 +4001,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-3.5-flash-lite",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -4044,7 +4044,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-3.5-flash-lite:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -4089,7 +4089,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-3.5-flash:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -4134,7 +4134,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-3.6-flash",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -4177,7 +4177,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-3.6-flash:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -4222,7 +4222,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-3.7-flash",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -4265,7 +4265,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-3.7-flash:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -4310,7 +4310,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-3.8-flash",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -4353,7 +4353,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-3.8-flash:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -4398,7 +4398,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-4-argon",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -4443,7 +4443,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-4-argon:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -4488,7 +4488,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-4-carbon",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -4533,7 +4533,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-4-carbon:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -4578,7 +4578,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-4-hydrogen",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -4623,7 +4623,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-4-hydrogen:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -4668,7 +4668,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-4-neon",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -4713,7 +4713,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-4-neon:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -4755,7 +4755,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-nano-banana-2.1",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -4794,7 +4794,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-omni-1.1-flash",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -4833,7 +4833,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemini-omni-1.2-flash",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -4872,7 +4872,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemma-2-27b-it",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -4917,7 +4917,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemma-3-12b-it",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -4964,7 +4964,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemma-3-27b-it",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -5009,7 +5009,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemma-3-4b-it",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -5025,8 +5025,8 @@
       "hf_model_id": "google/gemma-4-26B-A4B-it",
       "context_tokens": 262144,
       "max_output_tokens": 235929,
-      "input_usd_per_million": "0.0765000000",
-      "output_usd_per_million": "0.255000000",
+      "input_usd_per_million": "0.09000000",
+      "output_usd_per_million": "0.3000000",
       "input_modalities": [
         "image",
         "text",
@@ -5060,7 +5060,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -5100,7 +5100,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -5151,7 +5151,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemma-4-31b-it",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -5191,7 +5191,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/gemma-4-31b-it:free",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -5227,7 +5227,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/lyria-3-clip-preview",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -5263,7 +5263,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/google/lyria-3-pro-preview",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -5308,7 +5308,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/gryphe/mythomax-l2-13b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -5357,7 +5357,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/ibm-granite/granite-4.2-8b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -5405,7 +5405,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/inclusionai/ling-3.0-flash",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -5453,7 +5453,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/inclusionai/ling-3.0-flash-vl",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -5498,7 +5498,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/inclusionai/ling-3.1-flash",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -5542,7 +5542,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/inclusionai/ling-3.2-air",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -5586,7 +5586,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/inclusionai/ling-3.2-flash",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -5633,7 +5633,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/inclusionai/lingsante-3.1-air-vl",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -5675,7 +5675,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/inference-net/schematron-v2-small",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -5717,7 +5717,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/inference-net/schematron-v2-turbo",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -5761,7 +5761,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/kt/midm-k-3.0-pro",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -5809,7 +5809,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/liquid/lfm-2.5-24b-a2b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -5857,7 +5857,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/liquid/lfm-3-1.7b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -5905,7 +5905,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -5949,7 +5949,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/mancer/weaver",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -5985,7 +5985,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/meta-llama/llama-3.1-70b-instruct",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -6031,7 +6031,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -6073,7 +6073,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/meta-llama/llama-3.2-3b-instruct",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -6119,7 +6119,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/meta-llama/llama-3.3-70b-instruct",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -6165,7 +6165,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/meta-llama/llama-4-maverick",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -6210,7 +6210,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/meta-llama/llama-4-scout",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -6251,7 +6251,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/meta-llama/llama-guard-4-12b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -6297,7 +6297,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/meta/muse-ember",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -6347,7 +6347,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/meta/muse-glimmer-30b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -6395,7 +6395,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/meta/muse-glimmer-30b:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -6439,7 +6439,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/meta/muse-spark-1.1",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -6483,7 +6483,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/meta/muse-spark-1.2",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -6527,7 +6527,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/meta/muse-spark-1.2-contributor",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -6572,7 +6572,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/meta/muse-spark-1.3",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -6616,7 +6616,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/meta/muse-spark-1.3-contributor",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -6669,7 +6669,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/meta/muse-spark-open",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -6715,7 +6715,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/meta/muse-wonder",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -6757,7 +6757,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/microsoft/phi-4",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -6797,7 +6797,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/minimax/minimax-m2.5",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -6835,7 +6835,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/minimax/minimax-m2.7",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -6885,7 +6885,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/minimax/minimax-m3",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -6936,7 +6936,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -6983,7 +6983,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/minimax/minimax-m3:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -7025,7 +7025,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/mistralai/codestral-2508",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -7067,7 +7067,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/mistralai/codestral-2508:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -7108,7 +7108,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/mistralai/devstral-2512",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -7149,7 +7149,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/mistralai/ministral-14b-2512",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -7190,7 +7190,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/mistralai/ministral-3b-2512",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -7231,7 +7231,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/mistralai/ministral-8b-2512",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -7272,7 +7272,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/mistralai/ministral-8b-2512:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -7313,7 +7313,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/mistralai/mistral-large",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -7354,7 +7354,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/mistralai/mistral-large-2407",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -7396,7 +7396,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/mistralai/mistral-large-2512",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -7438,7 +7438,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/mistralai/mistral-large-2512:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -7484,7 +7484,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/mistralai/mistral-large-4-0",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -7529,7 +7529,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/mistralai/mistral-medium-3-5",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -7574,7 +7574,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/mistralai/mistral-medium-3-5:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -7620,7 +7620,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/mistralai/mistral-nemo",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -7661,7 +7661,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/mistralai/mistral-saba",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -7703,7 +7703,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/mistralai/mistral-small-24b-instruct-2501",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -7747,7 +7747,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/mistralai/mistral-small-2603",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -7791,7 +7791,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/mistralai/mistral-small-2603:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -7837,7 +7837,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/mistralai/mistral-small-3.1-24b-instruct",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -7884,7 +7884,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/mistralai/mistral-small-3.2-24b-instruct",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -7925,7 +7925,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/mistralai/mixtral-8x22b-instruct",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -7960,7 +7960,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/mistralai/pixtral-large-2502",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -8002,7 +8002,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/mistralai/voxtral-small-24b-2507",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -8046,7 +8046,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/moonshotai/kimi-k2-0905",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -8089,7 +8089,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/moonshotai/kimi-k2.5",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -8139,7 +8139,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/moonshotai/kimi-k2.6",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -8188,7 +8188,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/moonshotai/kimi-k2.7-code",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -8239,7 +8239,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/moonshotai/kimi-k3",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -8291,7 +8291,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -8340,7 +8340,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -8389,7 +8389,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/moonshotai/kimi-k3:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -8425,7 +8425,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/morph/morph-v3-fast",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -8457,7 +8457,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/morph/morph-v3-fast:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -8493,7 +8493,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/morph/morph-v3-large",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -8529,7 +8529,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/morph/morph-v3-large:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -8573,7 +8573,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/motif-technologies/motif-3",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -8618,7 +8618,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/nousresearch/hermes-4-405b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -8663,7 +8663,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/nvidia/nemotron-3-nano-30b-a3b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -8703,7 +8703,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -8750,7 +8750,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/nvidia/nemotron-3-super-120b-a12b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -8799,7 +8799,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -8837,7 +8837,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -8885,7 +8885,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -8922,7 +8922,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -8972,7 +8972,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -9013,7 +9013,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -9041,7 +9041,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/nvidia/switchyard",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -9084,7 +9084,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-3.5-turbo-0613",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -9127,7 +9127,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-3.5-turbo-16k",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -9169,7 +9169,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-4",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -9213,7 +9213,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-4-turbo:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -9253,7 +9253,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-4.1",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -9293,7 +9293,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-4.1-mini",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -9332,7 +9332,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-4.1-mini:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -9371,7 +9371,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-4.1-nano",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -9410,7 +9410,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-4.1-nano:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -9449,7 +9449,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-4.1:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -9497,7 +9497,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-4o",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -9543,7 +9543,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-4o-2024-05-13",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -9591,7 +9591,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-4o-2024-08-06",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -9638,7 +9638,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-4o-2024-11-20",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -9686,7 +9686,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-4o-mini",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -9733,7 +9733,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-4o-mini-2024-07-18",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -9780,7 +9780,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-4o-mini:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -9827,7 +9827,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-4o:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -9869,7 +9869,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -9912,7 +9912,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5-image",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -9955,7 +9955,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5-image-mini",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -9997,7 +9997,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5-mini",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -10038,7 +10038,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5-mini:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -10080,7 +10080,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5-nano",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -10121,7 +10121,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5-nano:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -10162,7 +10162,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5-pro",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -10203,7 +10203,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5-pro:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -10245,7 +10245,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.1",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -10285,7 +10285,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.1-codex",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -10325,7 +10325,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.1-codex-max",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -10365,7 +10365,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.1-codex-mini",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -10406,7 +10406,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.1:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -10448,7 +10448,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.2",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -10486,7 +10486,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.2-chat",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -10526,7 +10526,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.2-codex",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -10567,7 +10567,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.2-pro",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -10608,7 +10608,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.2-pro:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -10649,7 +10649,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.2:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -10691,7 +10691,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.3-codex",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -10733,7 +10733,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.4",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -10775,7 +10775,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.4-image-2",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -10817,7 +10817,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.4-mini",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -10858,7 +10858,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.4-mini:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -10900,7 +10900,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.4-nano",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -10941,7 +10941,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.4-nano:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -10983,7 +10983,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.4-pro",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -11024,7 +11024,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.4-pro:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -11065,7 +11065,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.4:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -11107,7 +11107,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.5",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -11148,7 +11148,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.5-pro",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -11189,7 +11189,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.5-pro:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -11230,7 +11230,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.5:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -11272,7 +11272,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.6-luna",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -11314,7 +11314,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.6-luna-pro",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -11355,7 +11355,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.6-luna-pro:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -11396,7 +11396,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.6-luna:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -11438,7 +11438,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.6-sol",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -11480,7 +11480,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.6-sol-pro",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -11521,7 +11521,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.6-sol-pro:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -11562,7 +11562,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.6-sol:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -11604,7 +11604,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.6-terra",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -11646,7 +11646,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.6-terra-pro",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -11687,7 +11687,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.6-terra-pro:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -11728,7 +11728,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.6-terra:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -11769,7 +11769,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-5:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -11811,7 +11811,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6-astra",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -11853,7 +11853,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6-astra-pro",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -11894,7 +11894,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6-astra-pro:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -11935,7 +11935,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6-astra:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -11977,7 +11977,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6-luna",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -12019,7 +12019,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6-luna-pro",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -12060,7 +12060,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6-luna-pro:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -12101,7 +12101,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6-luna:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -12143,7 +12143,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6-sol",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -12185,7 +12185,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6-sol-pro",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -12226,7 +12226,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6-sol-pro:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -12267,7 +12267,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6-sol:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -12309,7 +12309,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6.1-sol",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -12351,7 +12351,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6.1-sol-pro",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -12392,7 +12392,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6.1-sol-pro:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -12433,7 +12433,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6.1-sol:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -12475,7 +12475,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6.1-terra",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -12517,7 +12517,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6.1-terra-pro",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -12558,7 +12558,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6.1-terra-pro:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -12599,7 +12599,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6.1-terra:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -12641,7 +12641,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6.2-astra",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -12683,7 +12683,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6.2-astra-pro",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -12724,7 +12724,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6.2-astra-pro:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -12765,7 +12765,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6.2-astra:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -12807,7 +12807,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6.2-sol",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -12849,7 +12849,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6.2-sol-pro",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -12890,7 +12890,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6.2-sol-pro:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -12931,7 +12931,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-6.2-sol:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -12976,7 +12976,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-audio",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -13021,7 +13021,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-audio-mini",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -13058,7 +13058,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-chat-latest",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -13108,7 +13108,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-oss-120b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -13155,7 +13155,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-oss-120b:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -13204,7 +13204,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-oss-20b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -13251,7 +13251,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-oss-20b:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -13292,7 +13292,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/gpt-oss-safeguard-20b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -13331,7 +13331,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/o3",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -13369,7 +13369,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/o3-mini:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -13408,7 +13408,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/o3-pro",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -13447,7 +13447,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/o3:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -13486,7 +13486,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openai/o4-mini:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -13543,7 +13543,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openrouter/auto",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -13601,7 +13601,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openrouter/auto-beta",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -13659,7 +13659,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openrouter/auto-code",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -13687,7 +13687,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openrouter/bodybuilder",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -13737,7 +13737,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openrouter/free",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -13765,7 +13765,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openrouter/fusion",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -13818,7 +13818,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/openrouter/pareto-code",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -13867,7 +13867,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/particle-ai/particle-1",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -13916,7 +13916,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/particle-ai/particle-1:free",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -13956,7 +13956,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/perceptron/perceptron-mk1",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -14000,7 +14000,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/perceptron/perceptron-mk1.5",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -14037,7 +14037,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/perplexity/sonar",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -14075,7 +14075,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/perplexity/sonar-deep-research",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -14112,7 +14112,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/perplexity/sonar-pro",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -14152,7 +14152,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/perplexity/sonar-pro-search",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -14191,7 +14191,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/perplexity/sonar-reasoning-pro",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -14239,7 +14239,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/prism-ml/ternary-bonsai-2-27b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -14286,7 +14286,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/prism-ml/ternary-bonsai-2-9b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -14330,7 +14330,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen-2.5-72b-instruct",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -14371,7 +14371,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen-2.5-coder-32b-instruct",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -14414,7 +14414,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen-plus",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -14458,7 +14458,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen2.5-vl-72b-instruct",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -14506,7 +14506,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-14b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -14552,7 +14552,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-235b-a22b-2507",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -14598,7 +14598,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-30b-a3b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -14641,7 +14641,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -14690,7 +14690,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-32b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -14734,7 +14734,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-coder",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -14773,7 +14773,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -14815,7 +14815,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-coder-flash",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -14860,7 +14860,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-coder-next",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -14906,7 +14906,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-next-80b-a3b-instruct",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -14953,7 +14953,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-vl-235b-a22b-instruct",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -14998,7 +14998,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-vl-30b-a3b-instruct",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -15044,7 +15044,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-vl-8b-instruct",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -15091,7 +15091,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.5-122b-a10b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -15141,7 +15141,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.5-27b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -15191,7 +15191,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.5-35b-a3b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -15241,7 +15241,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.5-397b-a17b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -15292,7 +15292,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.5-9b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -15337,7 +15337,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.5-flash-02-23",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -15384,7 +15384,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.5-plus-02-15",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -15431,7 +15431,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.5-plus-20260420",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -15481,7 +15481,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.6-27b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -15532,7 +15532,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -15579,7 +15579,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.6-flash",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -15626,7 +15626,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.6-plus",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -15669,7 +15669,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.7-flash",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -15714,7 +15714,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.7-max",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -15760,7 +15760,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.7-plus",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -15806,7 +15806,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.7-plus:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -15854,7 +15854,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.8-2.4t-a95b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -15907,7 +15907,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.8-27b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -15956,7 +15956,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.8-27b:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -16005,7 +16005,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.8-flash",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -16053,7 +16053,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.8-max-0902",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -16101,7 +16101,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.8-max-0902:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -16149,7 +16149,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.8-max-prime",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -16197,7 +16197,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.8-omni-flash",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -16245,7 +16245,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/qwen/qwen4-max",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -16293,7 +16293,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/radixark/daisyrose-27b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -16333,7 +16333,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/recursive/flint-v1.0:free",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -16382,7 +16382,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/reflection/beam-1.0-501b-a23b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -16426,7 +16426,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/rekaai/reka-edge",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -16468,7 +16468,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/rekaai/reka-flash-3",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -16500,7 +16500,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/relace/relace-apply-3",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -16537,7 +16537,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/relace/relace-search",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -16585,7 +16585,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/ricursiveai/ripple-65b-preview",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -16623,7 +16623,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/sakana/fugu-max",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -16660,7 +16660,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/sakana/fugu-ultra",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -16698,7 +16698,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/sakana/fugu-ultra-v2",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -16736,7 +16736,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/sakana/sakana-namazu",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -16780,7 +16780,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/sao10k/l3-lunaris-8b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -16821,7 +16821,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/sao10k/l3.1-euryale-70b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -16853,7 +16853,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/scaledown/extract",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -16885,7 +16885,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/scaledown/summarize",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -16930,7 +16930,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/stepfun/step-3.7-flash",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -16974,7 +16974,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/stepfun/step-5",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -17022,7 +17022,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/stepfun/step-5-preview",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -17055,7 +17055,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/tencent/hy-mt2-1.8b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -17090,7 +17090,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/tencent/hy-mt2-30b-a3b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -17125,7 +17125,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/tencent/hy-mt2-7b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -17165,7 +17165,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/tencent/hy3",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -17216,7 +17216,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/tencent/hy4",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -17266,7 +17266,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/tencent/hy4-flash",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -17309,7 +17309,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/tencent/hy4-preview",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -17352,7 +17352,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/thedrummer/cydonia-24b-v4.1",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -17395,7 +17395,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/thedrummer/skyfall-36b-v2",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -17437,7 +17437,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/thedrummer/unslopnemo-12b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -17485,7 +17485,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/thinkingmachines/inkling",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -17536,7 +17536,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -17586,7 +17586,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/thinkingmachines/inkling-2-small",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -17633,7 +17633,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/thinkingmachines/inkling-small",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -17680,7 +17680,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/thinkingmachines/inkling-small:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -17723,7 +17723,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/tngtech/deepseek-r1t2-chimera",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -17780,7 +17780,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/typesafe/jev-router",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -17825,7 +17825,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/undi95/remm-slerp-l2-13b",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -17867,7 +17867,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/upstage/solar-mini-4-5",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -17909,7 +17909,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/upstage/solar-mini4",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -17951,7 +17951,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/upstage/solar-pro-4-contributor",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -17997,7 +17997,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/upstage/solar-pro4",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -18031,7 +18031,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/writer/palmyra-x5",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -18074,7 +18074,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/x-ai/grok-4.20",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -18116,7 +18116,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/x-ai/grok-4.20-multi-agent",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -18160,7 +18160,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/x-ai/grok-4.3",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -18204,7 +18204,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/x-ai/grok-4.3:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -18248,7 +18248,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/x-ai/grok-4.5",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -18294,7 +18294,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/x-ai/grok-4.6",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -18338,7 +18338,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/x-ai/grok-4.6:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -18384,7 +18384,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/x-ai/grok-4.7",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -18428,7 +18428,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/x-ai/grok-4.7:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -18480,7 +18480,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/xiaomi/mimo-v2.6-flash",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -18528,7 +18528,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -18579,7 +18579,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/xiaomi/mimo-v2.6-pro",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -18623,7 +18623,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/xiaomi/mimo-v2.6-pro-ultraspeed",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -18661,7 +18661,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/z-ai/glm-4.5",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -18699,7 +18699,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/z-ai/glm-4.5-air",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -18738,7 +18738,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/z-ai/glm-4.5v",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -18784,7 +18784,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/z-ai/glm-4.6",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -18823,7 +18823,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/z-ai/glm-4.6v",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -18870,7 +18870,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/z-ai/glm-4.7",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -18918,7 +18918,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/z-ai/glm-4.7-flash",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -18962,7 +18962,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/z-ai/glm-5",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -19000,7 +19000,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/z-ai/glm-5-turbo",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -19046,7 +19046,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/z-ai/glm-5.1",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -19095,7 +19095,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/z-ai/glm-5.2",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -19145,7 +19145,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/z-ai/glm-5.3",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -19197,7 +19197,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/z-ai/glm-5.3-flash",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -19248,7 +19248,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/z-ai/glm-5.3-flash:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -19290,7 +19290,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/z-ai/glm-5.3-flashx",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -19332,7 +19332,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/z-ai/glm-5.3-flashx-legal",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -19377,7 +19377,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/z-ai/glm-5.3-prime",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -19426,7 +19426,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/z-ai/glm-5.3:batch",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -19466,7 +19466,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/z-ai/glm-5v-turbo",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -19508,7 +19508,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/~anthropic/claude-fable-latest",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -19550,7 +19550,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/~anthropic/claude-haiku-latest",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -19592,7 +19592,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/~anthropic/claude-opus-latest",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -19634,7 +19634,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/~anthropic/claude-sonnet-latest",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -19686,7 +19686,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -19735,7 +19735,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -19786,7 +19786,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/~deepseek/deepseek-v4-flash-latest",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -19831,7 +19831,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/~google/gemini-carbon-latest",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -19876,7 +19876,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/~google/gemini-flash-latest",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -19921,7 +19921,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/~google/gemini-hydrogen-latest",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -19966,7 +19966,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/~google/gemini-neon-latest",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -20011,7 +20011,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/~google/gemini-pro-latest",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -20062,7 +20062,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/~moonshotai/kimi-latest",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -20114,7 +20114,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/~moonshotai/kimi-pro-latest",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -20156,7 +20156,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/~openai/gpt-astra-latest",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -20198,7 +20198,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/~openai/gpt-luna-latest",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -20240,7 +20240,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/~openai/gpt-mini-latest",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -20282,7 +20282,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/~openai/gpt-sol-latest",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -20324,7 +20324,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/~openai/gpt-terra-latest",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -20353,7 +20353,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/~unbiased/pareto-latest",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -20399,7 +20399,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/~x-ai/grok-latest",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -20451,7 +20451,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/~z-ai/glm-flash-latest",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
@@ -20501,7 +20501,7 @@
       "platform": "OpenRouter",
       "source_url": "https://openrouter.ai/~z-ai/glm-latest",
       "api_url": "https://openrouter.ai/api/v1/models",
-      "collected_at": "2026-12-01T05:17:31Z",
+      "collected_at": "2026-12-01T07:51:13Z",
       "methodology": "OpenRouter 目录的每 Token USD 报价换算为每百万 Token。上下文、模态和支持参数来自目录，价格可能随路由变化。",
       "scopes": [
         "models:all"
