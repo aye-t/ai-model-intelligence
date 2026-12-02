@@ -1,0 +1,502 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-02",
+  "source": "hackernews",
+  "scope": "hackernews:anthropic/Anthropic",
+  "collected_at": "2026-12-02T21:43:13Z",
+  "status": {
+    "source": "hackernews",
+    "platform": "Hacker News / Algolia",
+    "dataset": "community",
+    "scope": "anthropic/Anthropic",
+    "company_id": "anthropic",
+    "source_url": "https://hn.algolia.com/api/v1/search?query=Anthropic",
+    "attempted_at": "2026-12-02T21:43:13Z",
+    "last_success_at": "2026-12-02T21:43:13Z",
+    "status": "ok",
+    "count": 30,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "46549823",
+      "kind": "hn_story",
+      "published_at": "2026-01-09T03:44:35Z",
+      "points": 625,
+      "comments": 513,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=46549823",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "46700594",
+      "kind": "hn_story",
+      "published_at": "2026-01-21T02:54:32Z",
+      "points": 639,
+      "comments": 376,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=46700594",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "47069299",
+      "kind": "hn_story",
+      "published_at": "2026-02-19T02:52:26Z",
+      "points": 655,
+      "comments": 792,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47069299",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "47145963",
+      "kind": "hn_story",
+      "published_at": "2026-02-25T01:08:46Z",
+      "points": 723,
+      "comments": 686,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47145963",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "47186677",
+      "kind": "hn_story",
+      "published_at": "2026-02-27T22:31:18Z",
+      "points": 1362,
+      "comments": 1085,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47186677",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "47200420",
+      "kind": "hn_story",
+      "published_at": "2026-02-28T21:24:16Z",
+      "points": 832,
+      "comments": 448,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47200420",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "47273854",
+      "kind": "hn_story",
+      "published_at": "2026-03-06T11:53:18Z",
+      "points": 629,
+      "comments": 173,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47273854",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "47633396",
+      "kind": "hn_story",
+      "published_at": "2026-04-03T22:55:24Z",
+      "points": 1099,
+      "comments": 827,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47633396",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "47854477",
+      "kind": "hn_story",
+      "published_at": "2026-04-21T21:03:04Z",
+      "points": 683,
+      "comments": 642,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47854477",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "47892074",
+      "kind": "hn_story",
+      "published_at": "2026-04-24T16:04:41Z",
+      "points": 820,
+      "comments": 828,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47892074",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "48194352",
+      "kind": "hn_story",
+      "published_at": "2026-05-19T15:07:45Z",
+      "points": 1431,
+      "comments": 618,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48194352",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "48296794",
+      "kind": "hn_story",
+      "published_at": "2026-05-27T16:39:13Z",
+      "points": 1094,
+      "comments": 1245,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48296794",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "48364055",
+      "kind": "hn_story",
+      "published_at": "2026-06-01T23:45:46Z",
+      "points": 724,
+      "comments": 1273,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48364055",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "48421442",
+      "kind": "hn_story",
+      "published_at": "2026-06-06T04:38:36Z",
+      "points": 1484,
+      "comments": 502,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48421442",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "48519092",
+      "kind": "hn_story",
+      "published_at": "2026-06-13T16:57:49Z",
+      "points": 800,
+      "comments": 594,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48519092",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "48664814",
+      "kind": "hn_story",
+      "published_at": "2026-06-24T19:48:01Z",
+      "points": 813,
+      "comments": 1324,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48664814",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "48889637",
+      "kind": "hn_story",
+      "published_at": "2026-07-13T08:39:39Z",
+      "points": 1554,
+      "comments": 785,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48889637",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "49324087",
+      "kind": "hn_story",
+      "published_at": "2026-08-16T21:53:43Z",
+      "points": 825,
+      "comments": 731,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49324087",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "49411102",
+      "kind": "hn_story",
+      "published_at": "2026-08-23T18:16:37Z",
+      "points": 821,
+      "comments": 701,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49411102",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "49473522",
+      "kind": "hn_story",
+      "published_at": "2026-08-28T02:03:38Z",
+      "points": 650,
+      "comments": 437,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49473522",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "49619227",
+      "kind": "hn_story",
+      "published_at": "2026-09-09T00:40:40Z",
+      "points": 740,
+      "comments": 1017,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49619227",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "49704132",
+      "kind": "hn_story",
+      "published_at": "2026-09-14T21:15:01Z",
+      "points": 694,
+      "comments": 255,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49704132",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "49961057",
+      "kind": "hn_story",
+      "published_at": "2026-10-05T05:37:40Z",
+      "points": 840,
+      "comments": 680,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49961057",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "50073633",
+      "kind": "hn_story",
+      "published_at": "2026-10-13T15:49:56Z",
+      "points": 900,
+      "comments": 1014,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50073633",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "50242939",
+      "kind": "hn_story",
+      "published_at": "2026-10-26T13:04:50Z",
+      "points": 1710,
+      "comments": 1682,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50242939",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "50465829",
+      "kind": "hn_story",
+      "published_at": "2026-11-12T11:46:41Z",
+      "points": 1009,
+      "comments": 922,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50465829",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "50562754",
+      "kind": "hn_story",
+      "published_at": "2026-11-19T17:02:40Z",
+      "points": 1148,
+      "comments": 2347,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50562754",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "50597612",
+      "kind": "hn_story",
+      "published_at": "2026-11-22T08:57:34Z",
+      "points": 1044,
+      "comments": 1013,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50597612",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "50691466",
+      "kind": "hn_story",
+      "published_at": "2026-11-29T19:54:02Z",
+      "points": 648,
+      "comments": 635,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50691466",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "50707834",
+      "kind": "hn_story",
+      "published_at": "2026-11-30T22:55:32Z",
+      "points": 807,
+      "comments": 439,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50707834",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711793%2Ccreated_at_i%3C%3D1796247793",
+      "collected_at": "2026-12-02T21:43:13Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-02",
+  "source": "hackernews",
+  "scope": "hackernews:openai/GPT-OSS",
+  "collected_at": "2026-12-02T21:43:12Z",
+  "status": {
+    "source": "hackernews",
+    "platform": "Hacker News / Algolia",
+    "dataset": "community",
+    "scope": "openai/GPT-OSS",
+    "company_id": "openai",
+    "source_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS",
+    "attempted_at": "2026-12-02T21:43:12Z",
+    "last_success_at": "2026-12-02T21:43:12Z",
+    "status": "ok",
+    "count": 12,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "46305655",
+      "kind": "hn_story",
+      "published_at": "2025-12-17T21:20:37Z",
+      "points": 1,
+      "comments": 0,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=46305655",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711792%2Ccreated_at_i%3C%3D1796247792",
+      "collected_at": "2026-12-02T21:43:12Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/GPT-OSS"
+      ]
+    },
+    {
+      "id": "46700049",
+      "kind": "hn_story",
+      "published_at": "2026-01-21T01:23:45Z",
+      "points": 2,
+      "comments": 0,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=46700049",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711792%2Ccreated_at_i%3C%3D1796247792",
+      "collected_at": "2026-12-02T21:43:12Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/GPT-OSS"
+      ]
+    },
+    {
+      "id": "46782482",
+      "kind": "hn_story",
+      "published_at": "2026-01-27T16:45:48Z",
+      "points": 2,
+      "comments": 0,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=46782482",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711792%2Ccreated_at_i%3C%3D1796247792",
+      "collected_at": "2026-12-02T21:43:12Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/GPT-OSS"
+      ]
+    },
+    {
+      "id": "46971287",
+      "kind": "hn_story",
+      "published_at": "2026-02-11T05:40:20Z",
+      "points": 43,
+      "comments": 31,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=46971287",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711792%2Ccreated_at_i%3C%3D1796247792",
+      "collected_at": "2026-12-02T21:43:12Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/GPT-OSS"
+      ]
+    },
+    {
+      "id": "47080874",
+      "kind": "hn_story",
+      "published_at": "2026-02-19T22:54:33Z",
+      "points": 4,
+      "comments": 1,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47080874",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711792%2Ccreated_at_i%3C%3D1796247792",
+      "collected_at": "2026-12-02T21:43:12Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/GPT-OSS"
+      ]
+    },
+    {
+      "id": "47110508",
+      "kind": "hn_story",
+      "published_at": "2026-02-22T12:35:25Z",
+      "points": 1,
+      "comments": 0,
+      "topics": [
+        "performance"
+      ],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47110508",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711792%2Ccreated_at_i%3C%3D1796247792",
+      "collected_at": "2026-12-02T21:43:12Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/GPT-OSS"
+      ]
+    },
+    {
+      "id": "47147853",
+      "kind": "hn_story",
+      "published_at": "2026-02-25T05:56:21Z",
+      "points": 2,
+      "comments": 0,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47147853",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711792%2Ccreated_at_i%3C%3D1796247792",
+      "collected_at": "2026-12-02T21:43:12Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/GPT-OSS"
+      ]
+    },
+    {
+      "id": "49021044",
+      "kind": "hn_story",
+      "published_at": "2026-07-23T13:13:02Z",
+      "points": 3,
+      "comments": 0,
+      "topics": [
+        "integration"
+      ],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49021044",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711792%2Ccreated_at_i%3C%3D1796247792",
+      "collected_at": "2026-12-02T21:43:12Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/GPT-OSS"
+      ]
+    },
+    {
+      "id": "49113599",
+      "kind": "hn_story",
+      "published_at": "2026-07-30T18:13:06Z",
+      "points": 170,
+      "comments": 73,
+      "topics": [
+        "access"
+      ],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49113599",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711792%2Ccreated_at_i%3C%3D1796247792",
+      "collected_at": "2026-12-02T21:43:12Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/GPT-OSS"
+      ]
+    },
+    {
+      "id": "49226502",
+      "kind": "hn_story",
+      "published_at": "2026-08-08T22:28:33Z",
+      "points": 4,
+      "comments": 0,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49226502",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711792%2Ccreated_at_i%3C%3D1796247792",
+      "collected_at": "2026-12-02T21:43:12Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/GPT-OSS"
+      ]
+    },
+    {
+      "id": "49523381",
+      "kind": "hn_story",
+      "published_at": "2026-09-01T15:34:48Z",
+      "points": 2,
+      "comments": 0,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49523381",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711792%2Ccreated_at_i%3C%3D1796247792",
+      "collected_at": "2026-12-02T21:43:12Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/GPT-OSS"
+      ]
+    },
+    {
+      "id": "50041727",
+      "kind": "hn_story",
+      "published_at": "2026-10-11T10:42:55Z",
+      "points": 1,
+      "comments": 0,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50041727",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764711792%2Ccreated_at_i%3C%3D1796247792",
+      "collected_at": "2026-12-02T21:43:12Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/GPT-OSS"
+      ]
+    }
+  ]
+}
