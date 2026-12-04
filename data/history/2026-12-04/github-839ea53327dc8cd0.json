@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-04",
+  "source": "github",
+  "scope": "github:qwen/QwenLM/Qwen3/repo",
+  "collected_at": "2026-12-04T01:13:01Z",
+  "status": {
+    "source": "github",
+    "platform": "GitHub",
+    "dataset": "events",
+    "scope": "qwen/QwenLM/Qwen3/repo",
+    "company_id": "qwen",
+    "source_url": "https://api.github.com/repos/QwenLM/Qwen3",
+    "attempted_at": "2026-12-04T01:13:01Z",
+    "last_success_at": "2026-12-04T01:13:01Z",
+    "status": "ok",
+    "count": 1,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "repo:QwenLM/Qwen3",
+      "kind": "repo",
+      "company_id": "qwen",
+      "repo": "QwenLM/Qwen3",
+      "stars": 27799,
+      "forks": 2114,
+      "published_at": "2024-02-05T05:45:08Z",
+      "pushed_at": "2026-01-09T03:05:47Z",
+      "platform": "GitHub",
+      "source_url": "https://github.com/QwenLM/Qwen3",
+      "api_url": "https://api.github.com/repos/QwenLM/Qwen3",
+      "collected_at": "2026-12-04T01:13:01Z",
+      "methodology": "公开配置仓库的 Star、Fork 与最近推送时间。",
+      "scopes": [
+        "github:qwen/QwenLM/Qwen3/repo"
+      ]
+    }
+  ]
+}

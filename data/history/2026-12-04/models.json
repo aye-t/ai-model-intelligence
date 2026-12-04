@@ -1,0 +1,4702 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-04",
+  "source": "models",
+  "scope": "models:all",
+  "collected_at": "2026-12-04T01:12:52Z",
+  "status": {
+    "source": "models",
+    "platform": "OpenRouter",
+    "dataset": "models",
+    "scope": "all",
+    "company_id": null,
+    "source_url": "https://openrouter.ai/api/v1/models",
+    "attempted_at": "2026-12-04T01:12:52Z",
+    "last_success_at": "2026-12-04T01:12:52Z",
+    "status": "ok",
+    "count": 468,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "aion-labs/aion-2.0",
+      "input_usd_per_million": "0.8000000",
+      "output_usd_per_million": "1.6000000",
+      "source_url": "https://openrouter.ai/aion-labs/aion-2.0",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "aion-labs/aion-3.0",
+      "input_usd_per_million": "3.000000",
+      "output_usd_per_million": "6.000000",
+      "source_url": "https://openrouter.ai/aion-labs/aion-3.0",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "aion-labs/aion-3.0-mini",
+      "input_usd_per_million": "0.7000000",
+      "output_usd_per_million": "1.4000000",
+      "source_url": "https://openrouter.ai/aion-labs/aion-3.0-mini",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "aion-labs/aion-3.5",
+      "input_usd_per_million": "3.000000",
+      "output_usd_per_million": "6.000000",
+      "source_url": "https://openrouter.ai/aion-labs/aion-3.5",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "aion-labs/aion-3.5-mini",
+      "input_usd_per_million": "0.7000000",
+      "output_usd_per_million": "1.4000000",
+      "source_url": "https://openrouter.ai/aion-labs/aion-3.5-mini",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "aion-labs/aion-rp-llama-3.1-8b",
+      "input_usd_per_million": "0.8000000",
+      "output_usd_per_million": "1.6000000",
+      "source_url": "https://openrouter.ai/aion-labs/aion-rp-llama-3.1-8b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "amazon/ergo-1.0",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "3.000000",
+      "source_url": "https://openrouter.ai/amazon/ergo-1.0",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "amazon/nova-2-lite-v1",
+      "input_usd_per_million": "0.3000000",
+      "output_usd_per_million": "2.5000000",
+      "source_url": "https://openrouter.ai/amazon/nova-2-lite-v1",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "amazon/nova-lite-v1",
+      "input_usd_per_million": "0.06000000",
+      "output_usd_per_million": "0.24000000",
+      "source_url": "https://openrouter.ai/amazon/nova-lite-v1",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "amazon/nova-micro-v1",
+      "input_usd_per_million": "0.035000000",
+      "output_usd_per_million": "0.14000000",
+      "source_url": "https://openrouter.ai/amazon/nova-micro-v1",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "amazon/nova-premier-v1",
+      "input_usd_per_million": "2.5000000",
+      "output_usd_per_million": "12.5000000",
+      "source_url": "https://openrouter.ai/amazon/nova-premier-v1",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "amazon/nova-pro-v1",
+      "input_usd_per_million": "0.8000000",
+      "output_usd_per_million": "3.2000000",
+      "source_url": "https://openrouter.ai/amazon/nova-pro-v1",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthracite-org/magnum-v4-72b",
+      "input_usd_per_million": "2.5000000",
+      "output_usd_per_million": "5.000000",
+      "source_url": "https://openrouter.ai/anthracite-org/magnum-v4-72b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-fable-5",
+      "input_usd_per_million": "10.00000",
+      "output_usd_per_million": "50.00000",
+      "source_url": "https://openrouter.ai/anthropic/claude-fable-5",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-fable-5.1",
+      "input_usd_per_million": "10.00000",
+      "output_usd_per_million": "50.00000",
+      "source_url": "https://openrouter.ai/anthropic/claude-fable-5.1",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-fable-5.1:batch",
+      "input_usd_per_million": "5.000000",
+      "output_usd_per_million": "25.000000",
+      "source_url": "https://openrouter.ai/anthropic/claude-fable-5.1:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-fable-5.2",
+      "input_usd_per_million": "8.000000",
+      "output_usd_per_million": "40.00000",
+      "source_url": "https://openrouter.ai/anthropic/claude-fable-5.2",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-fable-5.2:batch",
+      "input_usd_per_million": "4.000000",
+      "output_usd_per_million": "20.00000",
+      "source_url": "https://openrouter.ai/anthropic/claude-fable-5.2:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-fable-5:batch",
+      "input_usd_per_million": "5.000000",
+      "output_usd_per_million": "25.000000",
+      "source_url": "https://openrouter.ai/anthropic/claude-fable-5:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-haiku-4.5",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "5.000000",
+      "source_url": "https://openrouter.ai/anthropic/claude-haiku-4.5",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-haiku-4.5:batch",
+      "input_usd_per_million": "0.5000000",
+      "output_usd_per_million": "2.5000000",
+      "source_url": "https://openrouter.ai/anthropic/claude-haiku-4.5:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-haiku-5.5",
+      "input_usd_per_million": "0.1000000",
+      "output_usd_per_million": "0.5000000",
+      "source_url": "https://openrouter.ai/anthropic/claude-haiku-5.5",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-haiku-5.5:batch",
+      "input_usd_per_million": "0.05000000",
+      "output_usd_per_million": "0.25000000",
+      "source_url": "https://openrouter.ai/anthropic/claude-haiku-5.5:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-opus-4.1",
+      "input_usd_per_million": "15.000000",
+      "output_usd_per_million": "75.000000",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-4.1",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-opus-4.1:batch",
+      "input_usd_per_million": "7.5000000",
+      "output_usd_per_million": "37.5000000",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-4.1:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-opus-4.5",
+      "input_usd_per_million": "5.000000",
+      "output_usd_per_million": "25.000000",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-4.5",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-opus-4.5:batch",
+      "input_usd_per_million": "2.5000000",
+      "output_usd_per_million": "12.5000000",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-4.5:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-opus-4.6",
+      "input_usd_per_million": "5.000000",
+      "output_usd_per_million": "25.000000",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-4.6",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-opus-4.6:batch",
+      "input_usd_per_million": "2.5000000",
+      "output_usd_per_million": "12.5000000",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-4.6:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-opus-4.7",
+      "input_usd_per_million": "5.000000",
+      "output_usd_per_million": "25.000000",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-4.7",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-opus-4.7:batch",
+      "input_usd_per_million": "2.5000000",
+      "output_usd_per_million": "12.5000000",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-4.7:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-opus-4.8",
+      "input_usd_per_million": "5.000000",
+      "output_usd_per_million": "25.000000",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-4.8",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-opus-4.8:batch",
+      "input_usd_per_million": "2.5000000",
+      "output_usd_per_million": "12.5000000",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-4.8:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-opus-5",
+      "input_usd_per_million": "5.000000",
+      "output_usd_per_million": "25.000000",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-5",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-opus-5.5",
+      "input_usd_per_million": "4.000000",
+      "output_usd_per_million": "20.00000",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-5.5",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-opus-5.5:batch",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "10.00000",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-5.5:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-opus-5:batch",
+      "input_usd_per_million": "2.5000000",
+      "output_usd_per_million": "12.5000000",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-5:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-sonnet-4.5",
+      "input_usd_per_million": "3.000000",
+      "output_usd_per_million": "15.000000",
+      "source_url": "https://openrouter.ai/anthropic/claude-sonnet-4.5",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-sonnet-4.6",
+      "input_usd_per_million": "3.000000",
+      "output_usd_per_million": "15.000000",
+      "source_url": "https://openrouter.ai/anthropic/claude-sonnet-4.6",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-sonnet-4.6:batch",
+      "input_usd_per_million": "1.5000000",
+      "output_usd_per_million": "7.5000000",
+      "source_url": "https://openrouter.ai/anthropic/claude-sonnet-4.6:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "10.00000",
+      "source_url": "https://openrouter.ai/anthropic/claude-sonnet-5",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.5",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "10.00000",
+      "source_url": "https://openrouter.ai/anthropic/claude-sonnet-5.5",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.5:batch",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "5.000000",
+      "source_url": "https://openrouter.ai/anthropic/claude-sonnet-5.5:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5:batch",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "5.000000",
+      "source_url": "https://openrouter.ai/anthropic/claude-sonnet-5:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "baidu/ernie-5.5-flash-preview:free",
+      "input_usd_per_million": "0",
+      "output_usd_per_million": "0",
+      "source_url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "baidu/ernie-light-dt-1.0-intl",
+      "input_usd_per_million": "1.13000000",
+      "output_usd_per_million": "3.94000000",
+      "source_url": "https://openrouter.ai/baidu/ernie-light-dt-1.0-intl",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "bytedance-seed/seed-2-1-turbo",
+      "input_usd_per_million": "0.5000000",
+      "output_usd_per_million": "2.5000000",
+      "source_url": "https://openrouter.ai/bytedance-seed/seed-2-1-turbo",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "bytedance-seed/seed-2.0-lite",
+      "input_usd_per_million": "0.25000000",
+      "output_usd_per_million": "2.000000",
+      "source_url": "https://openrouter.ai/bytedance-seed/seed-2.0-lite",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "bytedance-seed/seed-2.0-mini",
+      "input_usd_per_million": "0.1000000",
+      "output_usd_per_million": "0.4000000",
+      "source_url": "https://openrouter.ai/bytedance-seed/seed-2.0-mini",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "bytedance/ui-tars-1.5-7b",
+      "input_usd_per_million": "0.1000000",
+      "output_usd_per_million": "0.2000000",
+      "source_url": "https://openrouter.ai/bytedance/ui-tars-1.5-7b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+      "input_usd_per_million": "0.2000000",
+      "output_usd_per_million": "0.9000000",
+      "source_url": "https://openrouter.ai/cognitivecomputations/dolphin-mistral-24b-venice-edition",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "cohere/command-a",
+      "input_usd_per_million": "2.5000000",
+      "output_usd_per_million": "10.00000",
+      "source_url": "https://openrouter.ai/cohere/command-a",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "cohere/command-a-plus",
+      "input_usd_per_million": "0.3000000",
+      "output_usd_per_million": "1.5000000",
+      "source_url": "https://openrouter.ai/cohere/command-a-plus",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "cohere/command-r-08-2024",
+      "input_usd_per_million": "0.15000000",
+      "output_usd_per_million": "0.6000000",
+      "source_url": "https://openrouter.ai/cohere/command-r-08-2024",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "cohere/command-r-plus-08-2024",
+      "input_usd_per_million": "2.5000000",
+      "output_usd_per_million": "10.00000",
+      "source_url": "https://openrouter.ai/cohere/command-r-plus-08-2024",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "cohere/command-r7b-12-2024",
+      "input_usd_per_million": "0.0375000000",
+      "output_usd_per_million": "0.15000000",
+      "source_url": "https://openrouter.ai/cohere/command-r7b-12-2024",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "deepseek/deepseek-chat",
+      "input_usd_per_million": "0.2574000000",
+      "output_usd_per_million": "1.0287000000",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-chat",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "deepseek/deepseek-chat-v3-0324",
+      "input_usd_per_million": "0.25000000",
+      "output_usd_per_million": "1.000000",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-chat-v3-0324",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "deepseek/deepseek-chat-v3.1",
+      "input_usd_per_million": "0.25000000",
+      "output_usd_per_million": "0.95000000",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-chat-v3.1",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "deepseek/deepseek-r1-0528",
+      "input_usd_per_million": "0.5000000",
+      "output_usd_per_million": "2.15000000",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-r1-0528",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "deepseek/deepseek-v3.1-terminus",
+      "input_usd_per_million": "0.27000000",
+      "output_usd_per_million": "1.000000",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v3.1-terminus",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "deepseek/deepseek-v3.2",
+      "input_usd_per_million": "0.26000000",
+      "output_usd_per_million": "0.38000000",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v3.2",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "deepseek/deepseek-v3.2-exp",
+      "input_usd_per_million": "0.27000000",
+      "output_usd_per_million": "0.41000000",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v3.2-exp",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "deepseek/deepseek-v4-flash",
+      "input_usd_per_million": "0.09000000",
+      "output_usd_per_million": "0.18000000",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4-flash",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "deepseek/deepseek-v4-flash-0731",
+      "input_usd_per_million": "0.13000000",
+      "output_usd_per_million": "0.23000000",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4-flash-0731",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "deepseek/deepseek-v4-flash-0731:batch",
+      "input_usd_per_million": "0.048000000",
+      "output_usd_per_million": "0.144000000",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4-flash-0731:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "deepseek/deepseek-v4-flash-vision-exp",
+      "input_usd_per_million": "0.2156000000",
+      "output_usd_per_million": "0.6468000000",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4-flash-vision-exp",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro",
+      "input_usd_per_million": "0.89000000",
+      "output_usd_per_million": "1.5069000000",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "input_usd_per_million": "0.2991000000",
+      "output_usd_per_million": "4.4000000",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "input_usd_per_million": "0.0505000000",
+      "output_usd_per_million": "0.48000000",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "input_usd_per_million": "0.02000000",
+      "output_usd_per_million": "0.2000000",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017:batch",
+      "input_usd_per_million": "0.035000000",
+      "output_usd_per_million": "0.149000000",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+      "input_usd_per_million": "0.3000000",
+      "output_usd_per_million": "1.2000000",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:tee",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash:batch",
+      "input_usd_per_million": "0.05000000",
+      "output_usd_per_million": "0.15000000",
+      "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "elorian/glimpse",
+      "input_usd_per_million": "0.6000000",
+      "output_usd_per_million": "3.000000",
+      "source_url": "https://openrouter.ai/elorian/glimpse",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "fireworks/ember-1",
+      "input_usd_per_million": "3.000000",
+      "output_usd_per_million": "15.000000",
+      "source_url": "https://openrouter.ai/fireworks/ember-1",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-2.5-flash-image",
+      "input_usd_per_million": "0.3000000",
+      "output_usd_per_million": "2.5000000",
+      "source_url": "https://openrouter.ai/google/gemini-2.5-flash-image",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-2.5-flash-lite",
+      "input_usd_per_million": "0.1000000",
+      "output_usd_per_million": "0.4000000",
+      "source_url": "https://openrouter.ai/google/gemini-2.5-flash-lite",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-2.5-pro-preview",
+      "input_usd_per_million": "1.25000000",
+      "output_usd_per_million": "10.00000",
+      "source_url": "https://openrouter.ai/google/gemini-2.5-pro-preview",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-3-flash-preview",
+      "input_usd_per_million": "0.5000000",
+      "output_usd_per_million": "3.000000",
+      "source_url": "https://openrouter.ai/google/gemini-3-flash-preview",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-3-flash-preview:batch",
+      "input_usd_per_million": "0.25000000",
+      "output_usd_per_million": "1.5000000",
+      "source_url": "https://openrouter.ai/google/gemini-3-flash-preview:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-3-pro-image",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "12.000000",
+      "source_url": "https://openrouter.ai/google/gemini-3-pro-image",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-3-pro-image-preview",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "12.000000",
+      "source_url": "https://openrouter.ai/google/gemini-3-pro-image-preview",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-3.1-flash-image",
+      "input_usd_per_million": "0.5000000",
+      "output_usd_per_million": "3.000000",
+      "source_url": "https://openrouter.ai/google/gemini-3.1-flash-image",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-3.1-flash-image-preview",
+      "input_usd_per_million": "0.5000000",
+      "output_usd_per_million": "3.000000",
+      "source_url": "https://openrouter.ai/google/gemini-3.1-flash-image-preview",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-3.1-flash-lite",
+      "input_usd_per_million": "0.25000000",
+      "output_usd_per_million": "1.5000000",
+      "source_url": "https://openrouter.ai/google/gemini-3.1-flash-lite",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-3.1-flash-lite-image",
+      "input_usd_per_million": "0.25000000",
+      "output_usd_per_million": "1.5000000",
+      "source_url": "https://openrouter.ai/google/gemini-3.1-flash-lite-image",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-3.1-flash-lite-preview",
+      "input_usd_per_million": "0.25000000",
+      "output_usd_per_million": "1.5000000",
+      "source_url": "https://openrouter.ai/google/gemini-3.1-flash-lite-preview",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-3.1-flash-lite:batch",
+      "input_usd_per_million": "0.125000000",
+      "output_usd_per_million": "0.75000000",
+      "source_url": "https://openrouter.ai/google/gemini-3.1-flash-lite:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-3.1-pro-preview",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "12.000000",
+      "source_url": "https://openrouter.ai/google/gemini-3.1-pro-preview",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-3.1-pro-preview-customtools",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "12.000000",
+      "source_url": "https://openrouter.ai/google/gemini-3.1-pro-preview-customtools",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-3.1-pro-preview:batch",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "6.000000",
+      "source_url": "https://openrouter.ai/google/gemini-3.1-pro-preview:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-3.5-flash",
+      "input_usd_per_million": "1.5000000",
+      "output_usd_per_million": "9.000000",
+      "source_url": "https://openrouter.ai/google/gemini-3.5-flash",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-3.5-flash-lite",
+      "input_usd_per_million": "0.3000000",
+      "output_usd_per_million": "2.5000000",
+      "source_url": "https://openrouter.ai/google/gemini-3.5-flash-lite",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-3.5-flash-lite:batch",
+      "input_usd_per_million": "0.15000000",
+      "output_usd_per_million": "1.25000000",
+      "source_url": "https://openrouter.ai/google/gemini-3.5-flash-lite:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-3.5-flash:batch",
+      "input_usd_per_million": "0.75000000",
+      "output_usd_per_million": "4.5000000",
+      "source_url": "https://openrouter.ai/google/gemini-3.5-flash:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-3.6-flash",
+      "input_usd_per_million": "0.75000000",
+      "output_usd_per_million": "3.75000000",
+      "source_url": "https://openrouter.ai/google/gemini-3.6-flash",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-3.6-flash:batch",
+      "input_usd_per_million": "0.375000000",
+      "output_usd_per_million": "1.875000000",
+      "source_url": "https://openrouter.ai/google/gemini-3.6-flash:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-3.7-flash",
+      "input_usd_per_million": "0.75000000",
+      "output_usd_per_million": "3.75000000",
+      "source_url": "https://openrouter.ai/google/gemini-3.7-flash",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-3.7-flash:batch",
+      "input_usd_per_million": "0.375000000",
+      "output_usd_per_million": "1.875000000",
+      "source_url": "https://openrouter.ai/google/gemini-3.7-flash:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-3.8-flash",
+      "input_usd_per_million": "0.825000000",
+      "output_usd_per_million": "4.125000000",
+      "source_url": "https://openrouter.ai/google/gemini-3.8-flash",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-3.8-flash:batch",
+      "input_usd_per_million": "0.375000000",
+      "output_usd_per_million": "1.875000000",
+      "source_url": "https://openrouter.ai/google/gemini-3.8-flash:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-4-argon",
+      "input_usd_per_million": "4.000000",
+      "output_usd_per_million": "20.00000",
+      "source_url": "https://openrouter.ai/google/gemini-4-argon",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-4-argon:batch",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "10.00000",
+      "source_url": "https://openrouter.ai/google/gemini-4-argon:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-4-carbon",
+      "input_usd_per_million": "4.000000",
+      "output_usd_per_million": "20.00000",
+      "source_url": "https://openrouter.ai/google/gemini-4-carbon",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-4-carbon:batch",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "10.00000",
+      "source_url": "https://openrouter.ai/google/gemini-4-carbon:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-4-hydrogen",
+      "input_usd_per_million": "1.5000000",
+      "output_usd_per_million": "7.5000000",
+      "source_url": "https://openrouter.ai/google/gemini-4-hydrogen",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-4-hydrogen:batch",
+      "input_usd_per_million": "0.75000000",
+      "output_usd_per_million": "3.75000000",
+      "source_url": "https://openrouter.ai/google/gemini-4-hydrogen:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-4-neon",
+      "input_usd_per_million": "3.000000",
+      "output_usd_per_million": "15.000000",
+      "source_url": "https://openrouter.ai/google/gemini-4-neon",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-4-neon:batch",
+      "input_usd_per_million": "1.5000000",
+      "output_usd_per_million": "7.5000000",
+      "source_url": "https://openrouter.ai/google/gemini-4-neon:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-nano-banana-2.1",
+      "input_usd_per_million": "1.5000000",
+      "output_usd_per_million": "7.5000000",
+      "source_url": "https://openrouter.ai/google/gemini-nano-banana-2.1",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-omni-1.1-flash",
+      "input_usd_per_million": "1.5000000",
+      "output_usd_per_million": "9.000000",
+      "source_url": "https://openrouter.ai/google/gemini-omni-1.1-flash",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemini-omni-1.2-flash",
+      "input_usd_per_million": "1.5000000",
+      "output_usd_per_million": "9.000000",
+      "source_url": "https://openrouter.ai/google/gemini-omni-1.2-flash",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemma-2-27b-it",
+      "input_usd_per_million": "0.65000000",
+      "output_usd_per_million": "0.65000000",
+      "source_url": "https://openrouter.ai/google/gemma-2-27b-it",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemma-3-12b-it",
+      "input_usd_per_million": "0.05000000",
+      "output_usd_per_million": "0.15000000",
+      "source_url": "https://openrouter.ai/google/gemma-3-12b-it",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemma-3-27b-it",
+      "input_usd_per_million": "0.08000000",
+      "output_usd_per_million": "0.45000000",
+      "source_url": "https://openrouter.ai/google/gemma-3-27b-it",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemma-3-4b-it",
+      "input_usd_per_million": "0.05000000",
+      "output_usd_per_million": "0.1000000",
+      "source_url": "https://openrouter.ai/google/gemma-3-4b-it",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it",
+      "input_usd_per_million": "0.0765000000",
+      "output_usd_per_million": "0.255000000",
+      "source_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it:free",
+      "input_usd_per_million": "0",
+      "output_usd_per_million": "0",
+      "source_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemma-4-31b-it",
+      "input_usd_per_million": "0.2000000",
+      "output_usd_per_million": "0.4000000",
+      "source_url": "https://openrouter.ai/google/gemma-4-31b-it",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/gemma-4-31b-it:free",
+      "input_usd_per_million": "0",
+      "output_usd_per_million": "0",
+      "source_url": "https://openrouter.ai/google/gemma-4-31b-it:free",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/lyria-3-clip-preview",
+      "input_usd_per_million": "0",
+      "output_usd_per_million": "0",
+      "source_url": "https://openrouter.ai/google/lyria-3-clip-preview",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "google/lyria-3-pro-preview",
+      "input_usd_per_million": "0",
+      "output_usd_per_million": "0",
+      "source_url": "https://openrouter.ai/google/lyria-3-pro-preview",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "gryphe/mythomax-l2-13b",
+      "input_usd_per_million": "0.3000000",
+      "output_usd_per_million": "0.5000000",
+      "source_url": "https://openrouter.ai/gryphe/mythomax-l2-13b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "ibm-granite/granite-4.2-8b",
+      "input_usd_per_million": "0.06000000",
+      "output_usd_per_million": "0.15000000",
+      "source_url": "https://openrouter.ai/ibm-granite/granite-4.2-8b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "inclusionai/ling-3.0-flash",
+      "input_usd_per_million": "0.021000000",
+      "output_usd_per_million": "0.063000000",
+      "source_url": "https://openrouter.ai/inclusionai/ling-3.0-flash",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "inclusionai/ling-3.0-flash-vl",
+      "input_usd_per_million": "0.06000000",
+      "output_usd_per_million": "0.18000000",
+      "source_url": "https://openrouter.ai/inclusionai/ling-3.0-flash-vl",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "inclusionai/ling-3.1-flash",
+      "input_usd_per_million": "0.075000000",
+      "output_usd_per_million": "0.225000000",
+      "source_url": "https://openrouter.ai/inclusionai/ling-3.1-flash",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "inclusionai/ling-3.2-air",
+      "input_usd_per_million": "0.5000000",
+      "output_usd_per_million": "1.000000",
+      "source_url": "https://openrouter.ai/inclusionai/ling-3.2-air",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "inclusionai/lingsante-3.1-air-vl",
+      "input_usd_per_million": "0.06000000",
+      "output_usd_per_million": "0.18000000",
+      "source_url": "https://openrouter.ai/inclusionai/lingsante-3.1-air-vl",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "inference-net/schematron-v2-small",
+      "input_usd_per_million": "0.05000000",
+      "output_usd_per_million": "0.23000000",
+      "source_url": "https://openrouter.ai/inference-net/schematron-v2-small",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "inference-net/schematron-v2-turbo",
+      "input_usd_per_million": "0.03000000",
+      "output_usd_per_million": "0.15000000",
+      "source_url": "https://openrouter.ai/inference-net/schematron-v2-turbo",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "kt/midm-k-3.0-pro",
+      "input_usd_per_million": "0.2000000",
+      "output_usd_per_million": "0.8000000",
+      "source_url": "https://openrouter.ai/kt/midm-k-3.0-pro",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "liquid/lfm-2.5-24b-a2b",
+      "input_usd_per_million": "0.05000000",
+      "output_usd_per_million": "0.7000000",
+      "source_url": "https://openrouter.ai/liquid/lfm-2.5-24b-a2b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "liquid/lfm-3-1.7b",
+      "input_usd_per_million": "0.08000000",
+      "output_usd_per_million": "0.2000000",
+      "source_url": "https://openrouter.ai/liquid/lfm-3-1.7b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "liquid/lfm-3-1.7b:free",
+      "input_usd_per_million": "0",
+      "output_usd_per_million": "0",
+      "source_url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "mancer/weaver",
+      "input_usd_per_million": "0.3000000",
+      "output_usd_per_million": "0.5000000",
+      "source_url": "https://openrouter.ai/mancer/weaver",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "meta-llama/llama-3.1-70b-instruct",
+      "input_usd_per_million": "0.72000000",
+      "output_usd_per_million": "0.72000000",
+      "source_url": "https://openrouter.ai/meta-llama/llama-3.1-70b-instruct",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "meta-llama/llama-3.1-8b-instruct",
+      "input_usd_per_million": "0.05000000",
+      "output_usd_per_million": "0.08000000",
+      "source_url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "meta-llama/llama-3.2-3b-instruct",
+      "input_usd_per_million": "0.05000000",
+      "output_usd_per_million": "0.33000000",
+      "source_url": "https://openrouter.ai/meta-llama/llama-3.2-3b-instruct",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "meta-llama/llama-3.3-70b-instruct",
+      "input_usd_per_million": "0.59000000",
+      "output_usd_per_million": "0.79000000",
+      "source_url": "https://openrouter.ai/meta-llama/llama-3.3-70b-instruct",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "meta-llama/llama-4-maverick",
+      "input_usd_per_million": "0.35000000",
+      "output_usd_per_million": "1.000000",
+      "source_url": "https://openrouter.ai/meta-llama/llama-4-maverick",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "meta-llama/llama-4-scout",
+      "input_usd_per_million": "0.1000000",
+      "output_usd_per_million": "0.3000000",
+      "source_url": "https://openrouter.ai/meta-llama/llama-4-scout",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "meta-llama/llama-guard-4-12b",
+      "input_usd_per_million": "0.18000000",
+      "output_usd_per_million": "0.18000000",
+      "source_url": "https://openrouter.ai/meta-llama/llama-guard-4-12b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "meta/muse-ember",
+      "input_usd_per_million": "0.1000000",
+      "output_usd_per_million": "0.5000000",
+      "source_url": "https://openrouter.ai/meta/muse-ember",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "meta/muse-glimmer-30b",
+      "input_usd_per_million": "0.3000000",
+      "output_usd_per_million": "1.2000000",
+      "source_url": "https://openrouter.ai/meta/muse-glimmer-30b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "meta/muse-glimmer-30b:batch",
+      "input_usd_per_million": "0.24000000",
+      "output_usd_per_million": "0.96000000",
+      "source_url": "https://openrouter.ai/meta/muse-glimmer-30b:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "meta/muse-spark-1.1",
+      "input_usd_per_million": "1.25000000",
+      "output_usd_per_million": "4.25000000",
+      "source_url": "https://openrouter.ai/meta/muse-spark-1.1",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "meta/muse-spark-1.2",
+      "input_usd_per_million": "1.25000000",
+      "output_usd_per_million": "4.25000000",
+      "source_url": "https://openrouter.ai/meta/muse-spark-1.2",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "meta/muse-spark-1.2-contributor",
+      "input_usd_per_million": "0.1000000",
+      "output_usd_per_million": "0.2000000",
+      "source_url": "https://openrouter.ai/meta/muse-spark-1.2-contributor",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "meta/muse-spark-1.3",
+      "input_usd_per_million": "1.25000000",
+      "output_usd_per_million": "4.25000000",
+      "source_url": "https://openrouter.ai/meta/muse-spark-1.3",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "meta/muse-spark-1.3-contributor",
+      "input_usd_per_million": "0.1000000",
+      "output_usd_per_million": "0.2000000",
+      "source_url": "https://openrouter.ai/meta/muse-spark-1.3-contributor",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "meta/muse-spark-open",
+      "input_usd_per_million": "1.25000000",
+      "output_usd_per_million": "4.25000000",
+      "source_url": "https://openrouter.ai/meta/muse-spark-open",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "meta/muse-wonder",
+      "input_usd_per_million": "4.000000",
+      "output_usd_per_million": "20.00000",
+      "source_url": "https://openrouter.ai/meta/muse-wonder",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "microsoft/phi-4",
+      "input_usd_per_million": "0.07000000",
+      "output_usd_per_million": "0.14000000",
+      "source_url": "https://openrouter.ai/microsoft/phi-4",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "minimax/minimax-m2.5",
+      "input_usd_per_million": "0.3000000",
+      "output_usd_per_million": "1.2000000",
+      "source_url": "https://openrouter.ai/minimax/minimax-m2.5",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "minimax/minimax-m2.7",
+      "input_usd_per_million": "0.6000000",
+      "output_usd_per_million": "1.8000000",
+      "source_url": "https://openrouter.ai/minimax/minimax-m2.7",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "minimax/minimax-m3",
+      "input_usd_per_million": "0.3000000",
+      "output_usd_per_million": "1.2000000",
+      "source_url": "https://openrouter.ai/minimax/minimax-m3",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "input_usd_per_million": "0.15000000",
+      "output_usd_per_million": "0.6000000",
+      "source_url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "minimax/minimax-m3:batch",
+      "input_usd_per_million": "0.224000000",
+      "output_usd_per_million": "0.88000000",
+      "source_url": "https://openrouter.ai/minimax/minimax-m3:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "minimax/minimax-m4",
+      "input_usd_per_million": "0.8000000",
+      "output_usd_per_million": "3.1000000",
+      "source_url": "https://openrouter.ai/minimax/minimax-m4",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "mistralai/codestral-2508",
+      "input_usd_per_million": "0.3000000",
+      "output_usd_per_million": "0.9000000",
+      "source_url": "https://openrouter.ai/mistralai/codestral-2508",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "mistralai/codestral-2508:batch",
+      "input_usd_per_million": "0.15000000",
+      "output_usd_per_million": "0.45000000",
+      "source_url": "https://openrouter.ai/mistralai/codestral-2508:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "mistralai/devstral-2512",
+      "input_usd_per_million": "0.4000000",
+      "output_usd_per_million": "2.000000",
+      "source_url": "https://openrouter.ai/mistralai/devstral-2512",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "mistralai/ministral-14b-2512",
+      "input_usd_per_million": "0.2000000",
+      "output_usd_per_million": "0.2000000",
+      "source_url": "https://openrouter.ai/mistralai/ministral-14b-2512",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "mistralai/ministral-3b-2512",
+      "input_usd_per_million": "0.1000000",
+      "output_usd_per_million": "0.1000000",
+      "source_url": "https://openrouter.ai/mistralai/ministral-3b-2512",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "mistralai/ministral-8b-2512",
+      "input_usd_per_million": "0.15000000",
+      "output_usd_per_million": "0.15000000",
+      "source_url": "https://openrouter.ai/mistralai/ministral-8b-2512",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "mistralai/ministral-8b-2512:batch",
+      "input_usd_per_million": "0.075000000",
+      "output_usd_per_million": "0.075000000",
+      "source_url": "https://openrouter.ai/mistralai/ministral-8b-2512:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "mistralai/mistral-large",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "6.000000",
+      "source_url": "https://openrouter.ai/mistralai/mistral-large",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "mistralai/mistral-large-2407",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "6.000000",
+      "source_url": "https://openrouter.ai/mistralai/mistral-large-2407",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "mistralai/mistral-large-2512",
+      "input_usd_per_million": "0.5000000",
+      "output_usd_per_million": "1.5000000",
+      "source_url": "https://openrouter.ai/mistralai/mistral-large-2512",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "mistralai/mistral-large-2512:batch",
+      "input_usd_per_million": "0.25000000",
+      "output_usd_per_million": "0.75000000",
+      "source_url": "https://openrouter.ai/mistralai/mistral-large-2512:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "mistralai/mistral-large-4-0",
+      "input_usd_per_million": "0.7000000",
+      "output_usd_per_million": "2.1000000",
+      "source_url": "https://openrouter.ai/mistralai/mistral-large-4-0",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "mistralai/mistral-medium-3-5",
+      "input_usd_per_million": "1.5000000",
+      "output_usd_per_million": "7.5000000",
+      "source_url": "https://openrouter.ai/mistralai/mistral-medium-3-5",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "mistralai/mistral-medium-3-5:batch",
+      "input_usd_per_million": "0.75000000",
+      "output_usd_per_million": "3.75000000",
+      "source_url": "https://openrouter.ai/mistralai/mistral-medium-3-5:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "mistralai/mistral-nemo",
+      "input_usd_per_million": "0.029000000",
+      "output_usd_per_million": "0.03000000",
+      "source_url": "https://openrouter.ai/mistralai/mistral-nemo",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "mistralai/mistral-saba",
+      "input_usd_per_million": "0.2000000",
+      "output_usd_per_million": "0.6000000",
+      "source_url": "https://openrouter.ai/mistralai/mistral-saba",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "mistralai/mistral-small-24b-instruct-2501",
+      "input_usd_per_million": "0.05000000",
+      "output_usd_per_million": "0.08000000",
+      "source_url": "https://openrouter.ai/mistralai/mistral-small-24b-instruct-2501",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "mistralai/mistral-small-2603",
+      "input_usd_per_million": "0.15000000",
+      "output_usd_per_million": "0.6000000",
+      "source_url": "https://openrouter.ai/mistralai/mistral-small-2603",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "mistralai/mistral-small-2603:batch",
+      "input_usd_per_million": "0.075000000",
+      "output_usd_per_million": "0.3000000",
+      "source_url": "https://openrouter.ai/mistralai/mistral-small-2603:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "mistralai/mistral-small-3.1-24b-instruct",
+      "input_usd_per_million": "0.351000000",
+      "output_usd_per_million": "0.555000000",
+      "source_url": "https://openrouter.ai/mistralai/mistral-small-3.1-24b-instruct",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "mistralai/mistral-small-3.2-24b-instruct",
+      "input_usd_per_million": "0.075000000",
+      "output_usd_per_million": "0.2000000",
+      "source_url": "https://openrouter.ai/mistralai/mistral-small-3.2-24b-instruct",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "mistralai/mixtral-8x22b-instruct",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "6.000000",
+      "source_url": "https://openrouter.ai/mistralai/mixtral-8x22b-instruct",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "mistralai/pixtral-large-2502",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "6.000000",
+      "source_url": "https://openrouter.ai/mistralai/pixtral-large-2502",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "mistralai/voxtral-small-24b-2507",
+      "input_usd_per_million": "0.1000000",
+      "output_usd_per_million": "0.3000000",
+      "source_url": "https://openrouter.ai/mistralai/voxtral-small-24b-2507",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "moonshotai/kimi-k2.5",
+      "input_usd_per_million": "0.5000000",
+      "output_usd_per_million": "2.5000000",
+      "source_url": "https://openrouter.ai/moonshotai/kimi-k2.5",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "moonshotai/kimi-k2.6",
+      "input_usd_per_million": "0.65000000",
+      "output_usd_per_million": "3.41000000",
+      "source_url": "https://openrouter.ai/moonshotai/kimi-k2.6",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "moonshotai/kimi-k2.7-code",
+      "input_usd_per_million": "0.63000000",
+      "output_usd_per_million": "3.5000000",
+      "source_url": "https://openrouter.ai/moonshotai/kimi-k2.7-code",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "moonshotai/kimi-k3",
+      "input_usd_per_million": "0.192000000",
+      "output_usd_per_million": "16.000000",
+      "source_url": "https://openrouter.ai/moonshotai/kimi-k3",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "input_usd_per_million": "0.253000000",
+      "output_usd_per_million": "8.8000000",
+      "source_url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro:batch",
+      "input_usd_per_million": "0.372000000",
+      "output_usd_per_million": "5.583000000",
+      "source_url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "moonshotai/kimi-k3:batch",
+      "input_usd_per_million": "2.28000000",
+      "output_usd_per_million": "11.4000000",
+      "source_url": "https://openrouter.ai/moonshotai/kimi-k3:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "morph/morph-v3-fast",
+      "input_usd_per_million": "0.8000000",
+      "output_usd_per_million": "1.2000000",
+      "source_url": "https://openrouter.ai/morph/morph-v3-fast",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "morph/morph-v3-fast:batch",
+      "input_usd_per_million": "0.4000000",
+      "output_usd_per_million": "0.6000000",
+      "source_url": "https://openrouter.ai/morph/morph-v3-fast:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "morph/morph-v3-large",
+      "input_usd_per_million": "0.9000000",
+      "output_usd_per_million": "1.9000000",
+      "source_url": "https://openrouter.ai/morph/morph-v3-large",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "morph/morph-v3-large:batch",
+      "input_usd_per_million": "0.45000000",
+      "output_usd_per_million": "0.95000000",
+      "source_url": "https://openrouter.ai/morph/morph-v3-large:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "motif-technologies/motif-3",
+      "input_usd_per_million": "0.3000000",
+      "output_usd_per_million": "1.2000000",
+      "source_url": "https://openrouter.ai/motif-technologies/motif-3",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "nousresearch/hermes-4-405b",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "3.000000",
+      "source_url": "https://openrouter.ai/nousresearch/hermes-4-405b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "nvidia/nemotron-3-nano-30b-a3b",
+      "input_usd_per_million": "0.06000000",
+      "output_usd_per_million": "0.24000000",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3-nano-30b-a3b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "input_usd_per_million": "0",
+      "output_usd_per_million": "0",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "nvidia/nemotron-3-super-120b-a12b",
+      "input_usd_per_million": "0.075000000",
+      "output_usd_per_million": "0.4000000",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3-super-120b-a12b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "input_usd_per_million": "0.5000000",
+      "output_usd_per_million": "2.15000000",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "input_usd_per_million": "0",
+      "output_usd_per_million": "0",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "nvidia/nemotron-3.5-lightning",
+      "input_usd_per_million": "0.06000000",
+      "output_usd_per_million": "0.16000000",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "nvidia/nemotron-3.5-lightning:free",
+      "input_usd_per_million": "0",
+      "output_usd_per_million": "0",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "nvidia/nemotron-3.5-super-vl",
+      "input_usd_per_million": "0.15000000",
+      "output_usd_per_million": "0.47000000",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "nvidia/nemotron-3.5-super-vl:free",
+      "input_usd_per_million": "0",
+      "output_usd_per_million": "0",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "nvidia/switchyard",
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "source_url": "https://openrouter.ai/nvidia/switchyard",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-3.5-turbo-0613",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "2.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-3.5-turbo-0613",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-3.5-turbo-16k",
+      "input_usd_per_million": "3.000000",
+      "output_usd_per_million": "4.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-3.5-turbo-16k",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-4",
+      "input_usd_per_million": "30.00000",
+      "output_usd_per_million": "60.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-4",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-4.1",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "8.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-4.1",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-4.1-mini",
+      "input_usd_per_million": "0.4000000",
+      "output_usd_per_million": "1.6000000",
+      "source_url": "https://openrouter.ai/openai/gpt-4.1-mini",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-4.1-mini:batch",
+      "input_usd_per_million": "0.2000000",
+      "output_usd_per_million": "0.8000000",
+      "source_url": "https://openrouter.ai/openai/gpt-4.1-mini:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-4.1-nano",
+      "input_usd_per_million": "0.1000000",
+      "output_usd_per_million": "0.4000000",
+      "source_url": "https://openrouter.ai/openai/gpt-4.1-nano",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-4.1:batch",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "4.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-4.1:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-4o",
+      "input_usd_per_million": "2.5000000",
+      "output_usd_per_million": "10.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-4o",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-4o-2024-05-13",
+      "input_usd_per_million": "5.000000",
+      "output_usd_per_million": "15.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-4o-2024-05-13",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-4o-2024-08-06",
+      "input_usd_per_million": "2.5000000",
+      "output_usd_per_million": "10.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-4o-2024-08-06",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-4o-2024-11-20",
+      "input_usd_per_million": "2.5000000",
+      "output_usd_per_million": "10.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-4o-2024-11-20",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-4o-mini",
+      "input_usd_per_million": "0.15000000",
+      "output_usd_per_million": "0.6000000",
+      "source_url": "https://openrouter.ai/openai/gpt-4o-mini",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-4o-mini-2024-07-18",
+      "input_usd_per_million": "0.15000000",
+      "output_usd_per_million": "0.6000000",
+      "source_url": "https://openrouter.ai/openai/gpt-4o-mini-2024-07-18",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-4o-mini:batch",
+      "input_usd_per_million": "0.075000000",
+      "output_usd_per_million": "0.3000000",
+      "source_url": "https://openrouter.ai/openai/gpt-4o-mini:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-4o:batch",
+      "input_usd_per_million": "1.25000000",
+      "output_usd_per_million": "5.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-4o:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5",
+      "input_usd_per_million": "1.25000000",
+      "output_usd_per_million": "10.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-5",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5-image",
+      "input_usd_per_million": "10.00000",
+      "output_usd_per_million": "10.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-5-image",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5-mini",
+      "input_usd_per_million": "0.25000000",
+      "output_usd_per_million": "2.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5-mini",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5-mini:batch",
+      "input_usd_per_million": "0.125000000",
+      "output_usd_per_million": "1.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5-mini:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5-nano",
+      "input_usd_per_million": "0.05000000",
+      "output_usd_per_million": "0.4000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5-nano",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5-nano:batch",
+      "input_usd_per_million": "0.025000000",
+      "output_usd_per_million": "0.2000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5-nano:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5-pro",
+      "input_usd_per_million": "15.000000",
+      "output_usd_per_million": "120.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-5-pro",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5-pro:batch",
+      "input_usd_per_million": "7.5000000",
+      "output_usd_per_million": "60.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-5-pro:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.1",
+      "input_usd_per_million": "1.25000000",
+      "output_usd_per_million": "10.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.1",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.1-codex",
+      "input_usd_per_million": "1.25000000",
+      "output_usd_per_million": "10.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.1-codex",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.1-codex-max",
+      "input_usd_per_million": "1.25000000",
+      "output_usd_per_million": "10.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.1-codex-max",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.1-codex-mini",
+      "input_usd_per_million": "0.25000000",
+      "output_usd_per_million": "2.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.1-codex-mini",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.1:batch",
+      "input_usd_per_million": "0.625000000",
+      "output_usd_per_million": "5.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.1:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.2",
+      "input_usd_per_million": "1.75000000",
+      "output_usd_per_million": "14.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.2",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.2-chat",
+      "input_usd_per_million": "1.75000000",
+      "output_usd_per_million": "14.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.2-chat",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.2-codex",
+      "input_usd_per_million": "1.75000000",
+      "output_usd_per_million": "14.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.2-codex",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.2-pro",
+      "input_usd_per_million": "21.000000",
+      "output_usd_per_million": "168.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.2-pro",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.2-pro:batch",
+      "input_usd_per_million": "10.5000000",
+      "output_usd_per_million": "84.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.2-pro:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.2:batch",
+      "input_usd_per_million": "0.875000000",
+      "output_usd_per_million": "7.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.2:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.3-codex",
+      "input_usd_per_million": "1.75000000",
+      "output_usd_per_million": "14.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.3-codex",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.4",
+      "input_usd_per_million": "2.5000000",
+      "output_usd_per_million": "15.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.4",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.4-image-2",
+      "input_usd_per_million": "8.000000",
+      "output_usd_per_million": "15.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.4-image-2",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.4-mini",
+      "input_usd_per_million": "0.75000000",
+      "output_usd_per_million": "4.5000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.4-mini",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.4-mini:batch",
+      "input_usd_per_million": "0.375000000",
+      "output_usd_per_million": "2.25000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.4-mini:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.4-nano",
+      "input_usd_per_million": "0.2000000",
+      "output_usd_per_million": "1.25000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.4-nano",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.4-nano:batch",
+      "input_usd_per_million": "0.1000000",
+      "output_usd_per_million": "0.625000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.4-nano:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.4-pro",
+      "input_usd_per_million": "30.00000",
+      "output_usd_per_million": "180.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.4-pro",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.4-pro:batch",
+      "input_usd_per_million": "15.000000",
+      "output_usd_per_million": "90.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.4-pro:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.4:batch",
+      "input_usd_per_million": "1.25000000",
+      "output_usd_per_million": "7.5000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.4:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.5",
+      "input_usd_per_million": "5.000000",
+      "output_usd_per_million": "30.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.5",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.5-pro",
+      "input_usd_per_million": "30.00000",
+      "output_usd_per_million": "180.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.5-pro",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.5-pro:batch",
+      "input_usd_per_million": "15.000000",
+      "output_usd_per_million": "90.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.5-pro:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.5:batch",
+      "input_usd_per_million": "2.5000000",
+      "output_usd_per_million": "15.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.5:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.6-luna",
+      "input_usd_per_million": "0.2000000",
+      "output_usd_per_million": "1.2000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-luna",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.6-luna-pro",
+      "input_usd_per_million": "0.2000000",
+      "output_usd_per_million": "1.2000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-luna-pro",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.6-luna-pro:batch",
+      "input_usd_per_million": "0.1000000",
+      "output_usd_per_million": "0.6000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-luna-pro:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.6-luna:batch",
+      "input_usd_per_million": "0.1000000",
+      "output_usd_per_million": "0.6000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-luna:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.6-sol",
+      "input_usd_per_million": "5.000000",
+      "output_usd_per_million": "30.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-sol",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.6-sol-pro",
+      "input_usd_per_million": "5.000000",
+      "output_usd_per_million": "30.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-sol-pro",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.6-sol-pro:batch",
+      "input_usd_per_million": "2.5000000",
+      "output_usd_per_million": "15.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-sol-pro:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.6-sol:batch",
+      "input_usd_per_million": "2.5000000",
+      "output_usd_per_million": "15.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-sol:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.6-terra",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "12.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-terra",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.6-terra-pro",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "12.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-terra-pro",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.6-terra-pro:batch",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "6.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-terra-pro:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5.6-terra:batch",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "6.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-terra:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-5:batch",
+      "input_usd_per_million": "0.625000000",
+      "output_usd_per_million": "5.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-5:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6-astra",
+      "input_usd_per_million": "10.00000",
+      "output_usd_per_million": "50.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-6-astra",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6-astra-pro",
+      "input_usd_per_million": "10.00000",
+      "output_usd_per_million": "50.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-6-astra-pro",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6-astra-pro:batch",
+      "input_usd_per_million": "5.000000",
+      "output_usd_per_million": "25.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-6-astra-pro:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6-astra:batch",
+      "input_usd_per_million": "5.000000",
+      "output_usd_per_million": "25.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-6-astra:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6-luna",
+      "input_usd_per_million": "0.1000000",
+      "output_usd_per_million": "0.5000000",
+      "source_url": "https://openrouter.ai/openai/gpt-6-luna",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6-luna-pro",
+      "input_usd_per_million": "0.1000000",
+      "output_usd_per_million": "0.5000000",
+      "source_url": "https://openrouter.ai/openai/gpt-6-luna-pro",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6-luna-pro:batch",
+      "input_usd_per_million": "0.05000000",
+      "output_usd_per_million": "0.25000000",
+      "source_url": "https://openrouter.ai/openai/gpt-6-luna-pro:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6-luna:batch",
+      "input_usd_per_million": "0.05000000",
+      "output_usd_per_million": "0.25000000",
+      "source_url": "https://openrouter.ai/openai/gpt-6-luna:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6-sol",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "10.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-6-sol",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6-sol-pro",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "10.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-6-sol-pro",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6-sol-pro:batch",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "5.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-6-sol-pro:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6-sol:batch",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "5.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-6-sol:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6.1-sol",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "10.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-6.1-sol",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6.1-sol-pro",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "10.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-6.1-sol-pro",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6.1-sol-pro:batch",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "5.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-6.1-sol-pro:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6.1-sol:batch",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "5.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-6.1-sol:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6.1-terra",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "5.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-6.1-terra",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6.1-terra-pro",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "5.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-6.1-terra-pro",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6.1-terra-pro:batch",
+      "input_usd_per_million": "0.5000000",
+      "output_usd_per_million": "2.5000000",
+      "source_url": "https://openrouter.ai/openai/gpt-6.1-terra-pro:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6.1-terra:batch",
+      "input_usd_per_million": "0.5000000",
+      "output_usd_per_million": "2.5000000",
+      "source_url": "https://openrouter.ai/openai/gpt-6.1-terra:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6.2-astra",
+      "input_usd_per_million": "8.000000",
+      "output_usd_per_million": "40.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-6.2-astra",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6.2-astra-pro",
+      "input_usd_per_million": "8.000000",
+      "output_usd_per_million": "40.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-6.2-astra-pro",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6.2-astra-pro:batch",
+      "input_usd_per_million": "4.000000",
+      "output_usd_per_million": "20.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-6.2-astra-pro:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6.2-astra:batch",
+      "input_usd_per_million": "4.000000",
+      "output_usd_per_million": "20.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-6.2-astra:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6.2-sol",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "10.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-6.2-sol",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6.2-sol-pro",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "10.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-6.2-sol-pro",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6.2-sol-pro:batch",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "5.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-6.2-sol-pro:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-6.2-sol:batch",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "5.000000",
+      "source_url": "https://openrouter.ai/openai/gpt-6.2-sol:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-audio",
+      "input_usd_per_million": "2.5000000",
+      "output_usd_per_million": "10.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-audio",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-audio-mini",
+      "input_usd_per_million": "0.6000000",
+      "output_usd_per_million": "2.4000000",
+      "source_url": "https://openrouter.ai/openai/gpt-audio-mini",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-chat-latest",
+      "input_usd_per_million": "5.000000",
+      "output_usd_per_million": "30.00000",
+      "source_url": "https://openrouter.ai/openai/gpt-chat-latest",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-oss-120b",
+      "input_usd_per_million": "0.03000000",
+      "output_usd_per_million": "0.187000000",
+      "source_url": "https://openrouter.ai/openai/gpt-oss-120b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-oss-120b:batch",
+      "input_usd_per_million": "0.0296000000",
+      "output_usd_per_million": "0.136000000",
+      "source_url": "https://openrouter.ai/openai/gpt-oss-120b:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-oss-20b",
+      "input_usd_per_million": "0.17000000",
+      "output_usd_per_million": "0.36000000",
+      "source_url": "https://openrouter.ai/openai/gpt-oss-20b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-oss-20b:batch",
+      "input_usd_per_million": "0.024000000",
+      "output_usd_per_million": "0.112000000",
+      "source_url": "https://openrouter.ai/openai/gpt-oss-20b:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/gpt-oss-safeguard-20b",
+      "input_usd_per_million": "0.17000000",
+      "output_usd_per_million": "0.36000000",
+      "source_url": "https://openrouter.ai/openai/gpt-oss-safeguard-20b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/o3",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "8.000000",
+      "source_url": "https://openrouter.ai/openai/o3",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/o3-pro",
+      "input_usd_per_million": "20.00000",
+      "output_usd_per_million": "80.00000",
+      "source_url": "https://openrouter.ai/openai/o3-pro",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openai/o3:batch",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "4.000000",
+      "source_url": "https://openrouter.ai/openai/o3:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openrouter/auto",
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "source_url": "https://openrouter.ai/openrouter/auto",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openrouter/auto-beta",
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "source_url": "https://openrouter.ai/openrouter/auto-beta",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openrouter/auto-code",
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "source_url": "https://openrouter.ai/openrouter/auto-code",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openrouter/bodybuilder",
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "source_url": "https://openrouter.ai/openrouter/bodybuilder",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openrouter/free",
+      "input_usd_per_million": "0",
+      "output_usd_per_million": "0",
+      "source_url": "https://openrouter.ai/openrouter/free",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openrouter/fusion",
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "source_url": "https://openrouter.ai/openrouter/fusion",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "openrouter/pareto-code",
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "source_url": "https://openrouter.ai/openrouter/pareto-code",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "particle-ai/particle-1",
+      "input_usd_per_million": "0.07000000",
+      "output_usd_per_million": "0.5000000",
+      "source_url": "https://openrouter.ai/particle-ai/particle-1",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "input_usd_per_million": "0",
+      "output_usd_per_million": "0",
+      "source_url": "https://openrouter.ai/particle-ai/particle-1:free",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "perceptron/perceptron-mk1",
+      "input_usd_per_million": "0.15000000",
+      "output_usd_per_million": "1.5000000",
+      "source_url": "https://openrouter.ai/perceptron/perceptron-mk1",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "perceptron/perceptron-mk1.5",
+      "input_usd_per_million": "0.15000000",
+      "output_usd_per_million": "1.5000000",
+      "source_url": "https://openrouter.ai/perceptron/perceptron-mk1.5",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "perplexity/sonar",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "1.000000",
+      "source_url": "https://openrouter.ai/perplexity/sonar",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "perplexity/sonar-deep-research",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "8.000000",
+      "source_url": "https://openrouter.ai/perplexity/sonar-deep-research",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "perplexity/sonar-pro",
+      "input_usd_per_million": "3.000000",
+      "output_usd_per_million": "15.000000",
+      "source_url": "https://openrouter.ai/perplexity/sonar-pro",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "perplexity/sonar-pro-search",
+      "input_usd_per_million": "3.000000",
+      "output_usd_per_million": "15.000000",
+      "source_url": "https://openrouter.ai/perplexity/sonar-pro-search",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "perplexity/sonar-reasoning-pro",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "8.000000",
+      "source_url": "https://openrouter.ai/perplexity/sonar-reasoning-pro",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "prism-ml/ternary-bonsai-2-27b",
+      "input_usd_per_million": "0.075000000",
+      "output_usd_per_million": "0.5000000",
+      "source_url": "https://openrouter.ai/prism-ml/ternary-bonsai-2-27b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "prism-ml/ternary-bonsai-2-9b",
+      "input_usd_per_million": "0.08000000",
+      "output_usd_per_million": "0.13000000",
+      "source_url": "https://openrouter.ai/prism-ml/ternary-bonsai-2-9b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen-2.5-72b-instruct",
+      "input_usd_per_million": "0.36000000",
+      "output_usd_per_million": "0.4000000",
+      "source_url": "https://openrouter.ai/qwen/qwen-2.5-72b-instruct",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen-2.5-coder-32b-instruct",
+      "input_usd_per_million": "0.66000000",
+      "output_usd_per_million": "1.000000",
+      "source_url": "https://openrouter.ai/qwen/qwen-2.5-coder-32b-instruct",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen-plus",
+      "input_usd_per_million": "0.26000000",
+      "output_usd_per_million": "0.78000000",
+      "source_url": "https://openrouter.ai/qwen/qwen-plus",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen2.5-vl-72b-instruct",
+      "input_usd_per_million": "0.8000000",
+      "output_usd_per_million": "1.000000",
+      "source_url": "https://openrouter.ai/qwen/qwen2.5-vl-72b-instruct",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3-14b",
+      "input_usd_per_million": "0.12000000",
+      "output_usd_per_million": "0.24000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3-14b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3-235b-a22b-2507",
+      "input_usd_per_million": "0.14000000",
+      "output_usd_per_million": "0.8000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3-235b-a22b-2507",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3-30b-a3b",
+      "input_usd_per_million": "0.12000000",
+      "output_usd_per_million": "0.5000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3-30b-a3b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "input_usd_per_million": "0.1000000",
+      "output_usd_per_million": "0.3000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3-32b",
+      "input_usd_per_million": "0.08000000",
+      "output_usd_per_million": "0.28000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3-32b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3-coder",
+      "input_usd_per_million": "0.3000000",
+      "output_usd_per_million": "1.000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3-coder",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3-coder-30b-a3b-instruct",
+      "input_usd_per_million": "0.07000000",
+      "output_usd_per_million": "0.28000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3-coder-flash",
+      "input_usd_per_million": "0.195000000",
+      "output_usd_per_million": "0.975000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3-coder-flash",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3-coder-next",
+      "input_usd_per_million": "0.12000000",
+      "output_usd_per_million": "0.8000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3-coder-next",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3-next-80b-a3b-instruct",
+      "input_usd_per_million": "0.1000000",
+      "output_usd_per_million": "1.1000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3-next-80b-a3b-instruct",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3-vl-235b-a22b-instruct",
+      "input_usd_per_million": "0.21000000",
+      "output_usd_per_million": "1.9000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3-vl-235b-a22b-instruct",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3-vl-30b-a3b-instruct",
+      "input_usd_per_million": "0.15000000",
+      "output_usd_per_million": "0.6000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3-vl-30b-a3b-instruct",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3-vl-8b-instruct",
+      "input_usd_per_million": "0.25000000",
+      "output_usd_per_million": "0.75000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3-vl-8b-instruct",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3.5-122b-a10b",
+      "input_usd_per_million": "0.26000000",
+      "output_usd_per_million": "2.08000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3.5-122b-a10b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3.5-27b",
+      "input_usd_per_million": "0.26000000",
+      "output_usd_per_million": "2.6000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3.5-27b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3.5-35b-a3b",
+      "input_usd_per_million": "0.14000000",
+      "output_usd_per_million": "1.000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3.5-35b-a3b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3.5-397b-a17b",
+      "input_usd_per_million": "0.5000000",
+      "output_usd_per_million": "3.6000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3.5-397b-a17b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3.5-9b",
+      "input_usd_per_million": "0.085000000",
+      "output_usd_per_million": "0.125000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3.5-9b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3.5-flash-02-23",
+      "input_usd_per_million": "0.065000000",
+      "output_usd_per_million": "0.26000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3.5-flash-02-23",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3.5-plus-02-15",
+      "input_usd_per_million": "0.26000000",
+      "output_usd_per_million": "1.56000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3.5-plus-02-15",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3.5-plus-20260420",
+      "input_usd_per_million": "0.3000000",
+      "output_usd_per_million": "1.8000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3.5-plus-20260420",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3.6-27b",
+      "input_usd_per_million": "0.25000000",
+      "output_usd_per_million": "2.000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3.6-27b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3.6-35b-a3b",
+      "input_usd_per_million": "0.12000000",
+      "output_usd_per_million": "0.9000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3.6-flash",
+      "input_usd_per_million": "0.1875000000",
+      "output_usd_per_million": "1.125000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3.6-flash",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3.6-plus",
+      "input_usd_per_million": "0.325000000",
+      "output_usd_per_million": "1.95000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3.6-plus",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3.7-flash",
+      "input_usd_per_million": "0.03000000",
+      "output_usd_per_million": "0.13000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3.7-flash",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3.7-max",
+      "input_usd_per_million": "1.475000000",
+      "output_usd_per_million": "4.425000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3.7-max",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3.7-plus",
+      "input_usd_per_million": "0.32000000",
+      "output_usd_per_million": "1.28000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3.7-plus",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3.7-plus:batch",
+      "input_usd_per_million": "0.23000000",
+      "output_usd_per_million": "0.92000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3.7-plus:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3.8-2.4t-a95b",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "6.000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3.8-2.4t-a95b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3.8-27b",
+      "input_usd_per_million": "0.06000000",
+      "output_usd_per_million": "1.96000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3.8-27b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3.8-27b:batch",
+      "input_usd_per_million": "0.16000000",
+      "output_usd_per_million": "2.000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3.8-27b:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3.8-flash",
+      "input_usd_per_million": "0.15000000",
+      "output_usd_per_million": "0.47000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3.8-flash",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3.8-max-0902",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "6.000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3.8-max-0902",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3.8-max-0902:batch",
+      "input_usd_per_million": "1.15000000",
+      "output_usd_per_million": "3.45000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3.8-max-0902:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3.8-max-prime",
+      "input_usd_per_million": "4.000000",
+      "output_usd_per_million": "12.000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3.8-max-prime",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen3.8-omni-flash",
+      "input_usd_per_million": "0.15000000",
+      "output_usd_per_million": "0.47000000",
+      "source_url": "https://openrouter.ai/qwen/qwen3.8-omni-flash",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "qwen/qwen4-max",
+      "input_usd_per_million": "1.425000000",
+      "output_usd_per_million": "4.275000000",
+      "source_url": "https://openrouter.ai/qwen/qwen4-max",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "radixark/daisyrose-27b",
+      "input_usd_per_million": "0.15000000",
+      "output_usd_per_million": "1.875000000",
+      "source_url": "https://openrouter.ai/radixark/daisyrose-27b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "recursive/flint-v1.1:free",
+      "input_usd_per_million": "0",
+      "output_usd_per_million": "0",
+      "source_url": "https://openrouter.ai/recursive/flint-v1.1:free",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "reflection/beam-1.0-501b-a23b",
+      "input_usd_per_million": "0.3000000",
+      "output_usd_per_million": "1.000000",
+      "source_url": "https://openrouter.ai/reflection/beam-1.0-501b-a23b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "rekaai/reka-edge",
+      "input_usd_per_million": "0.1000000",
+      "output_usd_per_million": "0.1000000",
+      "source_url": "https://openrouter.ai/rekaai/reka-edge",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "rekaai/reka-flash-3",
+      "input_usd_per_million": "0.1000000",
+      "output_usd_per_million": "0.2000000",
+      "source_url": "https://openrouter.ai/rekaai/reka-flash-3",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "relace/relace-apply-3",
+      "input_usd_per_million": "0.85000000",
+      "output_usd_per_million": "1.25000000",
+      "source_url": "https://openrouter.ai/relace/relace-apply-3",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "relace/relace-search",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "3.000000",
+      "source_url": "https://openrouter.ai/relace/relace-search",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "ricursiveai/ripple-65b-preview",
+      "input_usd_per_million": "0.1000000",
+      "output_usd_per_million": "0.3000000",
+      "source_url": "https://openrouter.ai/ricursiveai/ripple-65b-preview",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "sakana/fugu-max",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "6.000000",
+      "source_url": "https://openrouter.ai/sakana/fugu-max",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "sakana/fugu-ultra",
+      "input_usd_per_million": "5.000000",
+      "output_usd_per_million": "30.00000",
+      "source_url": "https://openrouter.ai/sakana/fugu-ultra",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "sakana/fugu-ultra-v2",
+      "input_usd_per_million": "5.000000",
+      "output_usd_per_million": "30.00000",
+      "source_url": "https://openrouter.ai/sakana/fugu-ultra-v2",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "sakana/sakana-namazu",
+      "input_usd_per_million": "1.9000000",
+      "output_usd_per_million": "6.000000",
+      "source_url": "https://openrouter.ai/sakana/sakana-namazu",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "sao10k/l3-lunaris-8b",
+      "input_usd_per_million": "0.04000000",
+      "output_usd_per_million": "0.05000000",
+      "source_url": "https://openrouter.ai/sao10k/l3-lunaris-8b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "scaledown/extract",
+      "input_usd_per_million": "0.04000000",
+      "output_usd_per_million": "0",
+      "source_url": "https://openrouter.ai/scaledown/extract",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "scaledown/summarize",
+      "input_usd_per_million": "0.04000000",
+      "output_usd_per_million": "0",
+      "source_url": "https://openrouter.ai/scaledown/summarize",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "scaledown/toolcall:free",
+      "input_usd_per_million": "0",
+      "output_usd_per_million": "0",
+      "source_url": "https://openrouter.ai/scaledown/toolcall:free",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "stepfun/step-3.7-flash",
+      "input_usd_per_million": "0.2000000",
+      "output_usd_per_million": "1.15000000",
+      "source_url": "https://openrouter.ai/stepfun/step-3.7-flash",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "stepfun/step-5",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "2.7000000",
+      "source_url": "https://openrouter.ai/stepfun/step-5",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "tencent/hy-mt2-1.8b",
+      "input_usd_per_million": "0.044000000",
+      "output_usd_per_million": "0.177000000",
+      "source_url": "https://openrouter.ai/tencent/hy-mt2-1.8b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "tencent/hy-mt2-30b-a3b",
+      "input_usd_per_million": "0.074000000",
+      "output_usd_per_million": "0.295000000",
+      "source_url": "https://openrouter.ai/tencent/hy-mt2-30b-a3b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "tencent/hy-mt2-7b",
+      "input_usd_per_million": "0.074000000",
+      "output_usd_per_million": "0.295000000",
+      "source_url": "https://openrouter.ai/tencent/hy-mt2-7b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "tencent/hy3",
+      "input_usd_per_million": "0.132000000",
+      "output_usd_per_million": "0.528000000",
+      "source_url": "https://openrouter.ai/tencent/hy3",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "tencent/hy4",
+      "input_usd_per_million": "0.417000000",
+      "output_usd_per_million": "1.2505000000",
+      "source_url": "https://openrouter.ai/tencent/hy4",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "tencent/hy4-flash",
+      "input_usd_per_million": "0.07000000",
+      "output_usd_per_million": "0.281000000",
+      "source_url": "https://openrouter.ai/tencent/hy4-flash",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "tencent/hy4-preview",
+      "input_usd_per_million": "0.834000000",
+      "output_usd_per_million": "2.501000000",
+      "source_url": "https://openrouter.ai/tencent/hy4-preview",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "thedrummer/cydonia-24b-v4.1",
+      "input_usd_per_million": "0.3000000",
+      "output_usd_per_million": "0.5000000",
+      "source_url": "https://openrouter.ai/thedrummer/cydonia-24b-v4.1",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "thedrummer/skyfall-36b-v2",
+      "input_usd_per_million": "0.55000000",
+      "output_usd_per_million": "0.8000000",
+      "source_url": "https://openrouter.ai/thedrummer/skyfall-36b-v2",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "thedrummer/unslopnemo-12b",
+      "input_usd_per_million": "0.4000000",
+      "output_usd_per_million": "0.4000000",
+      "source_url": "https://openrouter.ai/thedrummer/unslopnemo-12b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "thinkingmachines/inkling",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "4.05000000",
+      "source_url": "https://openrouter.ai/thinkingmachines/inkling",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "thinkingmachines/inkling-2-mini",
+      "input_usd_per_million": "0.06000000",
+      "output_usd_per_million": "0.24000000",
+      "source_url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "thinkingmachines/inkling-2-small",
+      "input_usd_per_million": "0.15000000",
+      "output_usd_per_million": "0.5000000",
+      "source_url": "https://openrouter.ai/thinkingmachines/inkling-2-small",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "thinkingmachines/inkling-small",
+      "input_usd_per_million": "0.45000000",
+      "output_usd_per_million": "1.2000000",
+      "source_url": "https://openrouter.ai/thinkingmachines/inkling-small",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "thinkingmachines/inkling-small:batch",
+      "input_usd_per_million": "0.36000000",
+      "output_usd_per_million": "0.96000000",
+      "source_url": "https://openrouter.ai/thinkingmachines/inkling-small:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "typesafe/jev-router",
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "source_url": "https://openrouter.ai/typesafe/jev-router",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "undi95/remm-slerp-l2-13b",
+      "input_usd_per_million": "0.3000000",
+      "output_usd_per_million": "0.5000000",
+      "source_url": "https://openrouter.ai/undi95/remm-slerp-l2-13b",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "upstage/solar-mini-4-5",
+      "input_usd_per_million": "0.01000000",
+      "output_usd_per_million": "0.04000000",
+      "source_url": "https://openrouter.ai/upstage/solar-mini-4-5",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "upstage/solar-pro-4-contributor",
+      "input_usd_per_million": "0.09000000",
+      "output_usd_per_million": "0.36000000",
+      "source_url": "https://openrouter.ai/upstage/solar-pro-4-contributor",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "upstage/solar-pro4",
+      "input_usd_per_million": "0.15000000",
+      "output_usd_per_million": "0.6000000",
+      "source_url": "https://openrouter.ai/upstage/solar-pro4",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "writer/palmyra-x5",
+      "input_usd_per_million": "0.6000000",
+      "output_usd_per_million": "6.000000",
+      "source_url": "https://openrouter.ai/writer/palmyra-x5",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "x-ai/grok-4.20",
+      "input_usd_per_million": "1.25000000",
+      "output_usd_per_million": "2.5000000",
+      "source_url": "https://openrouter.ai/x-ai/grok-4.20",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "x-ai/grok-4.20-multi-agent",
+      "input_usd_per_million": "1.25000000",
+      "output_usd_per_million": "2.5000000",
+      "source_url": "https://openrouter.ai/x-ai/grok-4.20-multi-agent",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "x-ai/grok-4.3",
+      "input_usd_per_million": "1.25000000",
+      "output_usd_per_million": "2.5000000",
+      "source_url": "https://openrouter.ai/x-ai/grok-4.3",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "x-ai/grok-4.3:batch",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "2.000000",
+      "source_url": "https://openrouter.ai/x-ai/grok-4.3:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "x-ai/grok-4.5",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "6.000000",
+      "source_url": "https://openrouter.ai/x-ai/grok-4.5",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "x-ai/grok-4.6",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "6.000000",
+      "source_url": "https://openrouter.ai/x-ai/grok-4.6",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "x-ai/grok-4.6:batch",
+      "input_usd_per_million": "1.6000000",
+      "output_usd_per_million": "4.8000000",
+      "source_url": "https://openrouter.ai/x-ai/grok-4.6:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "x-ai/grok-4.7",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "6.000000",
+      "source_url": "https://openrouter.ai/x-ai/grok-4.7",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "x-ai/grok-4.7:batch",
+      "input_usd_per_million": "1.6000000",
+      "output_usd_per_million": "4.8000000",
+      "source_url": "https://openrouter.ai/x-ai/grok-4.7:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "xiaomi/mimo-v2.6-flash",
+      "input_usd_per_million": "0.14000000",
+      "output_usd_per_million": "0.28000000",
+      "source_url": "https://openrouter.ai/xiaomi/mimo-v2.6-flash",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "xiaomi/mimo-v2.6-flash-mopd",
+      "input_usd_per_million": "0.25000000",
+      "output_usd_per_million": "0.5000000",
+      "source_url": "https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "xiaomi/mimo-v2.6-pro",
+      "input_usd_per_million": "0.435000000",
+      "output_usd_per_million": "0.87000000",
+      "source_url": "https://openrouter.ai/xiaomi/mimo-v2.6-pro",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+      "input_usd_per_million": "4.35000000",
+      "output_usd_per_million": "8.7000000",
+      "source_url": "https://openrouter.ai/xiaomi/mimo-v2.6-pro-ultraspeed",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "z-ai/glm-4.5",
+      "input_usd_per_million": "0.6000000",
+      "output_usd_per_million": "2.2000000",
+      "source_url": "https://openrouter.ai/z-ai/glm-4.5",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "z-ai/glm-4.5-air",
+      "input_usd_per_million": "0.2000000",
+      "output_usd_per_million": "1.1000000",
+      "source_url": "https://openrouter.ai/z-ai/glm-4.5-air",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "z-ai/glm-4.5v",
+      "input_usd_per_million": "0.6000000",
+      "output_usd_per_million": "1.8000000",
+      "source_url": "https://openrouter.ai/z-ai/glm-4.5v",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "z-ai/glm-4.6",
+      "input_usd_per_million": "0.5000000",
+      "output_usd_per_million": "2.000000",
+      "source_url": "https://openrouter.ai/z-ai/glm-4.6",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "z-ai/glm-4.6v",
+      "input_usd_per_million": "0.3000000",
+      "output_usd_per_million": "0.9000000",
+      "source_url": "https://openrouter.ai/z-ai/glm-4.6v",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "z-ai/glm-4.7",
+      "input_usd_per_million": "0.4000000",
+      "output_usd_per_million": "1.75000000",
+      "source_url": "https://openrouter.ai/z-ai/glm-4.7",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "z-ai/glm-4.7-flash",
+      "input_usd_per_million": "0.0605000000",
+      "output_usd_per_million": "0.4000000",
+      "source_url": "https://openrouter.ai/z-ai/glm-4.7-flash",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "z-ai/glm-5",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "3.2000000",
+      "source_url": "https://openrouter.ai/z-ai/glm-5",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "z-ai/glm-5-turbo",
+      "input_usd_per_million": "1.2000000",
+      "output_usd_per_million": "4.000000",
+      "source_url": "https://openrouter.ai/z-ai/glm-5-turbo",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "z-ai/glm-5.1",
+      "input_usd_per_million": "1.4000000",
+      "output_usd_per_million": "4.4000000",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.1",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "z-ai/glm-5.2",
+      "input_usd_per_million": "0.007000000",
+      "output_usd_per_million": "5.8000000",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.2",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "z-ai/glm-5.3",
+      "input_usd_per_million": "0.0697000000",
+      "output_usd_per_million": "1.4000000",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.3",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "z-ai/glm-5.3-flash",
+      "input_usd_per_million": "0.15000000",
+      "output_usd_per_million": "0.5000000",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.3-flash",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "z-ai/glm-5.3-flash:batch",
+      "input_usd_per_million": "0.023000000",
+      "output_usd_per_million": "0.068000000",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.3-flash:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "z-ai/glm-5.3-flash:tee",
+      "input_usd_per_million": "0.08000000",
+      "output_usd_per_million": "0.5000000",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.3-flash:tee",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "z-ai/glm-5.3-flashx",
+      "input_usd_per_million": "0.37000000",
+      "output_usd_per_million": "1.25000000",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.3-flashx",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "z-ai/glm-5.3-flashx-legal",
+      "input_usd_per_million": "0.37000000",
+      "output_usd_per_million": "1.25000000",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.3-flashx-legal",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "z-ai/glm-5.3-prime",
+      "input_usd_per_million": "1.68000000",
+      "output_usd_per_million": "5.28000000",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.3-prime",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "z-ai/glm-5.3:batch",
+      "input_usd_per_million": "0.28000000",
+      "output_usd_per_million": "1.249000000",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.3:batch",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "z-ai/glm-5.4",
+      "input_usd_per_million": "1.4000000",
+      "output_usd_per_million": "4.4000000",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.4",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "z-ai/glm-5v-turbo",
+      "input_usd_per_million": "1.2000000",
+      "output_usd_per_million": "4.000000",
+      "source_url": "https://openrouter.ai/z-ai/glm-5v-turbo",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~anthropic/claude-fable-latest",
+      "input_usd_per_million": "8.000000",
+      "output_usd_per_million": "40.00000",
+      "source_url": "https://openrouter.ai/~anthropic/claude-fable-latest",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~anthropic/claude-haiku-latest",
+      "input_usd_per_million": "0.1000000",
+      "output_usd_per_million": "0.5000000",
+      "source_url": "https://openrouter.ai/~anthropic/claude-haiku-latest",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~anthropic/claude-opus-latest",
+      "input_usd_per_million": "4.000000",
+      "output_usd_per_million": "20.00000",
+      "source_url": "https://openrouter.ai/~anthropic/claude-opus-latest",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~anthropic/claude-sonnet-latest",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "10.00000",
+      "source_url": "https://openrouter.ai/~anthropic/claude-sonnet-latest",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~deepseek/deepseek-flash-latest",
+      "input_usd_per_million": "0.02000000",
+      "output_usd_per_million": "0.2000000",
+      "source_url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~deepseek/deepseek-flash-latest:tee",
+      "input_usd_per_million": "0.3000000",
+      "output_usd_per_million": "1.2000000",
+      "source_url": "https://openrouter.ai/~deepseek/deepseek-flash-latest:tee",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~deepseek/deepseek-pro-latest",
+      "input_usd_per_million": "0.2991000000",
+      "output_usd_per_million": "4.4000000",
+      "source_url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~deepseek/deepseek-v4-flash-latest",
+      "input_usd_per_million": "0.0456000000",
+      "output_usd_per_million": "0.27000000",
+      "source_url": "https://openrouter.ai/~deepseek/deepseek-v4-flash-latest",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~google/gemini-carbon-latest",
+      "input_usd_per_million": "4.000000",
+      "output_usd_per_million": "20.00000",
+      "source_url": "https://openrouter.ai/~google/gemini-carbon-latest",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~google/gemini-flash-latest",
+      "input_usd_per_million": "1.5000000",
+      "output_usd_per_million": "7.5000000",
+      "source_url": "https://openrouter.ai/~google/gemini-flash-latest",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~google/gemini-hydrogen-latest",
+      "input_usd_per_million": "1.5000000",
+      "output_usd_per_million": "7.5000000",
+      "source_url": "https://openrouter.ai/~google/gemini-hydrogen-latest",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~google/gemini-neon-latest",
+      "input_usd_per_million": "3.000000",
+      "output_usd_per_million": "15.000000",
+      "source_url": "https://openrouter.ai/~google/gemini-neon-latest",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~google/gemini-pro-latest",
+      "input_usd_per_million": "4.000000",
+      "output_usd_per_million": "20.00000",
+      "source_url": "https://openrouter.ai/~google/gemini-pro-latest",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~moonshotai/kimi-latest",
+      "input_usd_per_million": "0.1453000000",
+      "output_usd_per_million": "12.2894000000",
+      "source_url": "https://openrouter.ai/~moonshotai/kimi-latest",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~moonshotai/kimi-pro-latest",
+      "input_usd_per_million": "0.2403000000",
+      "output_usd_per_million": "8.1523000000",
+      "source_url": "https://openrouter.ai/~moonshotai/kimi-pro-latest",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~openai/gpt-astra-latest",
+      "input_usd_per_million": "8.000000",
+      "output_usd_per_million": "40.00000",
+      "source_url": "https://openrouter.ai/~openai/gpt-astra-latest",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~openai/gpt-luna-latest",
+      "input_usd_per_million": "0.1000000",
+      "output_usd_per_million": "0.5000000",
+      "source_url": "https://openrouter.ai/~openai/gpt-luna-latest",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~openai/gpt-mini-latest",
+      "input_usd_per_million": "0.75000000",
+      "output_usd_per_million": "4.5000000",
+      "source_url": "https://openrouter.ai/~openai/gpt-mini-latest",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~openai/gpt-sol-latest",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "10.00000",
+      "source_url": "https://openrouter.ai/~openai/gpt-sol-latest",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~openai/gpt-terra-latest",
+      "input_usd_per_million": "1.000000",
+      "output_usd_per_million": "5.000000",
+      "source_url": "https://openrouter.ai/~openai/gpt-terra-latest",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~recursive/flint-latest:free",
+      "input_usd_per_million": "0",
+      "output_usd_per_million": "0",
+      "source_url": "https://openrouter.ai/~recursive/flint-latest:free",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~unbiased/pareto-latest",
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "source_url": "https://openrouter.ai/~unbiased/pareto-latest",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~x-ai/grok-latest",
+      "input_usd_per_million": "2.000000",
+      "output_usd_per_million": "6.000000",
+      "source_url": "https://openrouter.ai/~x-ai/grok-latest",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~z-ai/glm-flash-latest",
+      "input_usd_per_million": "0.0356000000",
+      "output_usd_per_million": "0.0815000000",
+      "source_url": "https://openrouter.ai/~z-ai/glm-flash-latest",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~z-ai/glm-flash-latest:tee",
+      "input_usd_per_million": "0.08000000",
+      "output_usd_per_million": "0.5000000",
+      "source_url": "https://openrouter.ai/~z-ai/glm-flash-latest:tee",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    },
+    {
+      "id": "~z-ai/glm-latest",
+      "input_usd_per_million": "1.2000000",
+      "output_usd_per_million": "4.000000",
+      "source_url": "https://openrouter.ai/~z-ai/glm-latest",
+      "collected_at": "2026-12-04T01:12:52Z",
+      "kind": "local_price_observation",
+      "platform": "OpenRouter",
+      "methodology": "本地采集的 OpenRouter 目录报价，单位 USD / 百万 Token。"
+    }
+  ]
+}

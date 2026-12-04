@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-04",
+  "source": "github",
+  "scope": "github:iflytek/XHToken/Spark-X2.6/releases",
+  "collected_at": "2026-12-04T01:12:56Z",
+  "status": {
+    "source": "github",
+    "platform": "GitHub",
+    "dataset": "events",
+    "scope": "iflytek/XHToken/Spark-X2.6/releases",
+    "company_id": "iflytek",
+    "source_url": "https://api.github.com/repos/XHToken/Spark-X2.6/releases",
+    "attempted_at": "2026-12-04T01:12:56Z",
+    "last_success_at": "2026-12-04T01:12:56Z",
+    "status": "ok",
+    "count": 0,
+    "error": null
+  },
+  "records": []
+}

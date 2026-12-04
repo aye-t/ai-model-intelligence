@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-04",
+  "source": "hackernews",
+  "scope": "hackernews:qwen/Qwen",
+  "collected_at": "2026-12-04T01:12:55Z",
+  "status": {
+    "source": "hackernews",
+    "platform": "Hacker News / Algolia",
+    "dataset": "community",
+    "scope": "qwen/Qwen",
+    "company_id": "qwen",
+    "source_url": "https://hn.algolia.com/api/v1/search?query=Qwen",
+    "attempted_at": "2026-12-04T01:12:55Z",
+    "last_success_at": "2026-12-04T01:12:55Z",
+    "status": "ok",
+    "count": 15,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "47249343",
+      "kind": "hn_story",
+      "published_at": "2026-03-04T15:55:34Z",
+      "points": 783,
+      "comments": 359,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47249343",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764810775%2Ccreated_at_i%3C%3D1796346775",
+      "collected_at": "2026-12-04T01:12:55Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:qwen/Qwen"
+      ]
+    },
+    {
+      "id": "47292522",
+      "kind": "hn_story",
+      "published_at": "2026-03-07T23:32:17Z",
+      "points": 490,
+      "comments": 168,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47292522",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764810775%2Ccreated_at_i%3C%3D1796346775",
+      "collected_at": "2026-12-04T01:12:55Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:qwen/Qwen"
+      ]
+    },
+    {
+      "id": "48580209",
+      "kind": "hn_story",
+      "published_at": "2026-06-18T03:04:20Z",
+      "points": 493,
+      "comments": 253,
+      "topics": [
+        "deployment"
+      ],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48580209",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764810775%2Ccreated_at_i%3C%3D1796346775",
+      "collected_at": "2026-12-04T01:12:55Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:qwen/Qwen"
+      ]
+    },
+    {
+      "id": "48721903",
+      "kind": "hn_story",
+      "published_at": "2026-06-29T17:05:16Z",
+      "points": 1192,
+      "comments": 759,
+      "topics": [
+        "deployment"
+      ],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48721903",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764810775%2Ccreated_at_i%3C%3D1796346775",
+      "collected_at": "2026-12-04T01:12:55Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:qwen/Qwen"
+      ]
+    },
+    {
+      "id": "48966120",
+      "kind": "hn_story",
+      "published_at": "2026-07-19T08:44:57Z",
+      "points": 961,
+      "comments": 731,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48966120",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764810775%2Ccreated_at_i%3C%3D1796346775",
+      "collected_at": "2026-12-04T01:12:55Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:qwen/Qwen"
+      ]
+    },
+    {
+      "id": "48989701",
+      "kind": "hn_story",
+      "published_at": "2026-07-21T08:44:23Z",
+      "points": 571,
+      "comments": 217,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48989701",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764810775%2Ccreated_at_i%3C%3D1796346775",
+      "collected_at": "2026-12-04T01:12:55Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:qwen/Qwen"
+      ]
+    },
+    {
+      "id": "49299605",
+      "kind": "hn_story",
+      "published_at": "2026-08-14T15:00:00Z",
+      "points": 1438,
+      "comments": 793,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49299605",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764810775%2Ccreated_at_i%3C%3D1796346775",
+      "collected_at": "2026-12-04T01:12:55Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:qwen/Qwen"
+      ]
+    },
+    {
+      "id": "49324985",
+      "kind": "hn_story",
+      "published_at": "2026-08-16T23:45:09Z",
+      "points": 802,
+      "comments": 385,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49324985",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764810775%2Ccreated_at_i%3C%3D1796346775",
+      "collected_at": "2026-12-04T01:12:55Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:qwen/Qwen"
+      ]
+    },
+    {
+      "id": "49554520",
+      "kind": "hn_story",
+      "published_at": "2026-09-03T18:32:13Z",
+      "points": 691,
+      "comments": 228,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49554520",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764810775%2Ccreated_at_i%3C%3D1796346775",
+      "collected_at": "2026-12-04T01:12:55Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:qwen/Qwen"
+      ]
+    },
+    {
+      "id": "49775499",
+      "kind": "hn_story",
+      "published_at": "2026-09-20T13:09:25Z",
+      "points": 740,
+      "comments": 199,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49775499",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764810775%2Ccreated_at_i%3C%3D1796346775",
+      "collected_at": "2026-12-04T01:12:55Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:qwen/Qwen"
+      ]
+    },
+    {
+      "id": "49953495",
+      "kind": "hn_story",
+      "published_at": "2026-10-04T12:51:53Z",
+      "points": 940,
+      "comments": 420,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49953495",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764810775%2Ccreated_at_i%3C%3D1796346775",
+      "collected_at": "2026-12-04T01:12:55Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:qwen/Qwen"
+      ]
+    },
+    {
+      "id": "50341174",
+      "kind": "hn_story",
+      "published_at": "2026-11-02T18:21:28Z",
+      "points": 2971,
+      "comments": 900,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50341174",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764810775%2Ccreated_at_i%3C%3D1796346775",
+      "collected_at": "2026-12-04T01:12:55Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:qwen/Qwen"
+      ]
+    },
+    {
+      "id": "50351111",
+      "kind": "hn_story",
+      "published_at": "2026-11-03T12:21:17Z",
+      "points": 1045,
+      "comments": 205,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50351111",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764810775%2Ccreated_at_i%3C%3D1796346775",
+      "collected_at": "2026-12-04T01:12:55Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:qwen/Qwen"
+      ]
+    },
+    {
+      "id": "50355251",
+      "kind": "hn_story",
+      "published_at": "2026-11-03T17:40:00Z",
+      "points": 740,
+      "comments": 214,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50355251",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764810775%2Ccreated_at_i%3C%3D1796346775",
+      "collected_at": "2026-12-04T01:12:55Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:qwen/Qwen"
+      ]
+    },
+    {
+      "id": "50603845",
+      "kind": "hn_story",
+      "published_at": "2026-11-22T21:01:16Z",
+      "points": 786,
+      "comments": 320,
+      "topics": [
+        "deployment"
+      ],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50603845",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764810775%2Ccreated_at_i%3C%3D1796346775",
+      "collected_at": "2026-12-04T01:12:55Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:qwen/Qwen"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-04",
+  "source": "hackernews",
+  "scope": "hackernews:iflytek/Spark-X2.5",
+  "collected_at": "2026-12-04T01:12:54Z",
+  "status": {
+    "source": "hackernews",
+    "platform": "Hacker News / Algolia",
+    "dataset": "community",
+    "scope": "iflytek/Spark-X2.5",
+    "company_id": "iflytek",
+    "source_url": "https://hn.algolia.com/api/v1/search?query=Spark-X2.5",
+    "attempted_at": "2026-12-04T01:12:54Z",
+    "last_success_at": "2026-12-04T01:12:54Z",
+    "status": "ok",
+    "count": 0,
+    "error": null
+  },
+  "records": []
+}
