@@ -1,0 +1,425 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-05",
+  "source": "hackernews",
+  "scope": "hackernews:minimax/MiniMax M3",
+  "collected_at": "2026-12-05T08:01:19Z",
+  "status": {
+    "source": "hackernews",
+    "platform": "Hacker News / Algolia",
+    "dataset": "community",
+    "scope": "minimax/MiniMax M3",
+    "company_id": "minimax",
+    "source_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3",
+    "attempted_at": "2026-12-05T08:01:19Z",
+    "last_success_at": "2026-12-05T08:01:19Z",
+    "status": "ok",
+    "count": 24,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "48316462",
+      "kind": "hn_story",
+      "published_at": "2026-05-28T22:32:39Z",
+      "points": 30,
+      "comments": 12,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48316462",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764921679%2Ccreated_at_i%3C%3D1796457679",
+      "collected_at": "2026-12-05T08:01:19Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:minimax/MiniMax M3"
+      ]
+    },
+    {
+      "id": "48351941",
+      "kind": "hn_story",
+      "published_at": "2026-06-01T02:16:38Z",
+      "points": 8,
+      "comments": 0,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48351941",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764921679%2Ccreated_at_i%3C%3D1796457679",
+      "collected_at": "2026-12-05T08:01:19Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:minimax/MiniMax M3"
+      ]
+    },
+    {
+      "id": "48352600",
+      "kind": "hn_story",
+      "published_at": "2026-06-01T04:28:18Z",
+      "points": 21,
+      "comments": 2,
+      "topics": [
+        "deployment"
+      ],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48352600",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764921679%2Ccreated_at_i%3C%3D1796457679",
+      "collected_at": "2026-12-05T08:01:19Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:minimax/MiniMax M3"
+      ]
+    },
+    {
+      "id": "48353426",
+      "kind": "hn_story",
+      "published_at": "2026-06-01T06:53:23Z",
+      "points": 2,
+      "comments": 1,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48353426",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764921679%2Ccreated_at_i%3C%3D1796457679",
+      "collected_at": "2026-12-05T08:01:19Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:minimax/MiniMax M3"
+      ]
+    },
+    {
+      "id": "48353665",
+      "kind": "hn_story",
+      "published_at": "2026-06-01T07:30:49Z",
+      "points": 5,
+      "comments": 0,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48353665",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764921679%2Ccreated_at_i%3C%3D1796457679",
+      "collected_at": "2026-12-05T08:01:19Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:minimax/MiniMax M3"
+      ]
+    },
+    {
+      "id": "48355745",
+      "kind": "hn_story",
+      "published_at": "2026-06-01T12:07:36Z",
+      "points": 3,
+      "comments": 1,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48355745",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764921679%2Ccreated_at_i%3C%3D1796457679",
+      "collected_at": "2026-12-05T08:01:19Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:minimax/MiniMax M3"
+      ]
+    },
+    {
+      "id": "48380387",
+      "kind": "hn_story",
+      "published_at": "2026-06-03T05:48:07Z",
+      "points": 1,
+      "comments": 0,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48380387",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764921679%2Ccreated_at_i%3C%3D1796457679",
+      "collected_at": "2026-12-05T08:01:19Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:minimax/MiniMax M3"
+      ]
+    },
+    {
+      "id": "48479066",
+      "kind": "hn_story",
+      "published_at": "2026-06-10T16:48:11Z",
+      "points": 3,
+      "comments": 0,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48479066",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764921679%2Ccreated_at_i%3C%3D1796457679",
+      "collected_at": "2026-12-05T08:01:19Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:minimax/MiniMax M3"
+      ]
+    },
+    {
+      "id": "48488434",
+      "kind": "hn_story",
+      "published_at": "2026-06-11T10:19:26Z",
+      "points": 6,
+      "comments": 1,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48488434",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764921679%2Ccreated_at_i%3C%3D1796457679",
+      "collected_at": "2026-12-05T08:01:19Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:minimax/MiniMax M3"
+      ]
+    },
+    {
+      "id": "48600531",
+      "kind": "hn_story",
+      "published_at": "2026-06-19T16:52:54Z",
+      "points": 55,
+      "comments": 19,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48600531",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764921679%2Ccreated_at_i%3C%3D1796457679",
+      "collected_at": "2026-12-05T08:01:19Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:minimax/MiniMax M3"
+      ]
+    },
+    {
+      "id": "48894306",
+      "kind": "hn_story",
+      "published_at": "2026-07-13T15:34:10Z",
+      "points": 4,
+      "comments": 0,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48894306",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764921679%2Ccreated_at_i%3C%3D1796457679",
+      "collected_at": "2026-12-05T08:01:19Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:minimax/MiniMax M3"
+      ]
+    },
+    {
+      "id": "48987489",
+      "kind": "hn_story",
+      "published_at": "2026-07-21T02:51:43Z",
+      "points": 8,
+      "comments": 0,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48987489",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764921679%2Ccreated_at_i%3C%3D1796457679",
+      "collected_at": "2026-12-05T08:01:19Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:minimax/MiniMax M3"
+      ]
+    },
+    {
+      "id": "49404524",
+      "kind": "hn_story",
+      "published_at": "2026-08-22T22:35:29Z",
+      "points": 1,
+      "comments": 0,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49404524",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764921679%2Ccreated_at_i%3C%3D1796457679",
+      "collected_at": "2026-12-05T08:01:19Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:minimax/MiniMax M3"
+      ]
+    },
+    {
+      "id": "49872222",
+      "kind": "hn_story",
+      "published_at": "2026-09-28T00:28:57Z",
+      "points": 1,
+      "comments": 0,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49872222",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764921679%2Ccreated_at_i%3C%3D1796457679",
+      "collected_at": "2026-12-05T08:01:19Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:minimax/MiniMax M3"
+      ]
+    },
+    {
+      "id": "50151561",
+      "kind": "hn_story",
+      "published_at": "2026-10-19T12:26:45Z",
+      "points": 1,
+      "comments": 0,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50151561",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764921679%2Ccreated_at_i%3C%3D1796457679",
+      "collected_at": "2026-12-05T08:01:19Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:minimax/MiniMax M3"
+      ]
+    },
+    {
+      "id": "50151573",
+      "kind": "hn_story",
+      "published_at": "2026-10-19T12:27:57Z",
+      "points": 7,
+      "comments": 2,
+      "topics": [
+        "performance"
+      ],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50151573",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764921679%2Ccreated_at_i%3C%3D1796457679",
+      "collected_at": "2026-12-05T08:01:19Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:minimax/MiniMax M3"
+      ]
+    },
+    {
+      "id": "50151576",
+      "kind": "hn_story",
+      "published_at": "2026-10-19T12:28:39Z",
+      "points": 1,
+      "comments": 0,
+      "topics": [
+        "pricing",
+        "performance"
+      ],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50151576",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764921679%2Ccreated_at_i%3C%3D1796457679",
+      "collected_at": "2026-12-05T08:01:19Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:minimax/MiniMax M3"
+      ]
+    },
+    {
+      "id": "50153196",
+      "kind": "hn_story",
+      "published_at": "2026-10-19T14:50:22Z",
+      "points": 1,
+      "comments": 0,
+      "topics": [
+        "pricing",
+        "performance"
+      ],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50153196",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764921679%2Ccreated_at_i%3C%3D1796457679",
+      "collected_at": "2026-12-05T08:01:19Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:minimax/MiniMax M3"
+      ]
+    },
+    {
+      "id": "50153612",
+      "kind": "hn_story",
+      "published_at": "2026-10-19T15:26:28Z",
+      "points": 1,
+      "comments": 0,
+      "topics": [
+        "pricing",
+        "performance"
+      ],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50153612",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764921679%2Ccreated_at_i%3C%3D1796457679",
+      "collected_at": "2026-12-05T08:01:19Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:minimax/MiniMax M3"
+      ]
+    },
+    {
+      "id": "50153725",
+      "kind": "hn_story",
+      "published_at": "2026-10-19T15:36:25Z",
+      "points": 1,
+      "comments": 0,
+      "topics": [
+        "pricing",
+        "performance"
+      ],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50153725",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764921679%2Ccreated_at_i%3C%3D1796457679",
+      "collected_at": "2026-12-05T08:01:19Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:minimax/MiniMax M3"
+      ]
+    },
+    {
+      "id": "50153759",
+      "kind": "hn_story",
+      "published_at": "2026-10-19T15:38:36Z",
+      "points": 8,
+      "comments": 1,
+      "topics": [
+        "pricing",
+        "performance"
+      ],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50153759",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764921679%2Ccreated_at_i%3C%3D1796457679",
+      "collected_at": "2026-12-05T08:01:19Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:minimax/MiniMax M3"
+      ]
+    },
+    {
+      "id": "50154540",
+      "kind": "hn_story",
+      "published_at": "2026-10-19T16:39:09Z",
+      "points": 518,
+      "comments": 221,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50154540",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764921679%2Ccreated_at_i%3C%3D1796457679",
+      "collected_at": "2026-12-05T08:01:19Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:minimax/MiniMax M3"
+      ]
+    },
+    {
+      "id": "50154561",
+      "kind": "hn_story",
+      "published_at": "2026-10-19T16:40:31Z",
+      "points": 1,
+      "comments": 0,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50154561",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764921679%2Ccreated_at_i%3C%3D1796457679",
+      "collected_at": "2026-12-05T08:01:19Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:minimax/MiniMax M3"
+      ]
+    },
+    {
+      "id": "50340081",
+      "kind": "hn_story",
+      "published_at": "2026-11-02T17:16:00Z",
+      "points": 1,
+      "comments": 1,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50340081",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1764921679%2Ccreated_at_i%3C%3D1796457679",
+      "collected_at": "2026-12-05T08:01:19Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:minimax/MiniMax M3"
+      ]
+    }
+  ]
+}

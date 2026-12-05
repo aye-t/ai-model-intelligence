@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-05",
+  "source": "github",
+  "scope": "github:deepseek/deepseek-ai/DeepSeek-V3/releases",
+  "collected_at": "2026-12-05T08:00:21Z",
+  "status": {
+    "source": "github",
+    "platform": "GitHub",
+    "dataset": "events",
+    "scope": "deepseek/deepseek-ai/DeepSeek-V3/releases",
+    "company_id": "deepseek",
+    "source_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/releases",
+    "attempted_at": "2026-12-05T08:00:21Z",
+    "last_success_at": "2026-12-05T08:00:21Z",
+    "status": "ok",
+    "count": 1,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "release:deepseek-ai/DeepSeek-V3:228293516",
+      "kind": "release",
+      "tag": "v1.0.0",
+      "published_at": "2025-06-27T08:46:37Z",
+      "prerelease": false,
+      "company_id": "deepseek",
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/releases/tag/v1.0.0",
+      "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/releases?per_page=20",
+      "collected_at": "2026-12-05T08:00:21Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:deepseek/deepseek-ai/DeepSeek-V3/releases"
+      ]
+    }
+  ]
+}

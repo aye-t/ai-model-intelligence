@@ -1,0 +1,362 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-05",
+  "source": "github",
+  "scope": "github:anthropic/anthropics/anthropic-sdk-python/releases",
+  "collected_at": "2026-12-05T08:00:32Z",
+  "status": {
+    "source": "github",
+    "platform": "GitHub",
+    "dataset": "events",
+    "scope": "anthropic/anthropics/anthropic-sdk-python/releases",
+    "company_id": "anthropic",
+    "source_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases",
+    "attempted_at": "2026-12-05T08:00:32Z",
+    "last_success_at": "2026-12-05T08:00:32Z",
+    "status": "ok",
+    "count": 20,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "release:anthropics/anthropic-sdk-python:418694528",
+      "kind": "release",
+      "tag": "v1.16.0",
+      "published_at": "2026-10-20T17:49:46Z",
+      "prerelease": false,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v1.16.0",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
+      "collected_at": "2026-12-05T08:00:32Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/releases"
+      ]
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:418933887",
+      "kind": "release",
+      "tag": "v1.17.0",
+      "published_at": "2026-10-20T22:13:01Z",
+      "prerelease": false,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v1.17.0",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
+      "collected_at": "2026-12-05T08:00:32Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/releases"
+      ]
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:419753963",
+      "kind": "release",
+      "tag": "v2.0.0",
+      "published_at": "2026-10-21T15:51:32Z",
+      "prerelease": false,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.0.0",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
+      "collected_at": "2026-12-05T08:00:32Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/releases"
+      ]
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:420098160",
+      "kind": "release",
+      "tag": "v2.1.0",
+      "published_at": "2026-10-21T22:00:30Z",
+      "prerelease": false,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.1.0",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
+      "collected_at": "2026-12-05T08:00:32Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/releases"
+      ]
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:421857674",
+      "kind": "release",
+      "tag": "v2.2.0",
+      "published_at": "2026-10-23T13:10:10Z",
+      "prerelease": false,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.2.0",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
+      "collected_at": "2026-12-05T08:00:32Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/releases"
+      ]
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:422389062",
+      "kind": "release",
+      "tag": "v2.3.0",
+      "published_at": "2026-10-23T23:18:22Z",
+      "prerelease": false,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.3.0",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
+      "collected_at": "2026-12-05T08:00:32Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/releases"
+      ]
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:431861205",
+      "kind": "release",
+      "tag": "v2.4.0",
+      "published_at": "2026-11-02T19:07:19Z",
+      "prerelease": false,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.4.0",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
+      "collected_at": "2026-12-05T08:00:32Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/releases"
+      ]
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:434415631",
+      "kind": "release",
+      "tag": "v2.5.0",
+      "published_at": "2026-11-04T20:27:20Z",
+      "prerelease": false,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.5.0",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
+      "collected_at": "2026-12-05T08:00:32Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/releases"
+      ]
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:435604528",
+      "kind": "release",
+      "tag": "v2.6.0",
+      "published_at": "2026-11-05T18:58:47Z",
+      "prerelease": false,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.6.0",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
+      "collected_at": "2026-12-05T08:00:32Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/releases"
+      ]
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:439508107",
+      "kind": "release",
+      "tag": "v2.7.0",
+      "published_at": "2026-11-09T18:52:17Z",
+      "prerelease": false,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.7.0",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
+      "collected_at": "2026-12-05T08:00:32Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/releases"
+      ]
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:440619826",
+      "kind": "release",
+      "tag": "v2.8.0",
+      "published_at": "2026-11-10T16:32:58Z",
+      "prerelease": false,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.8.0",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
+      "collected_at": "2026-12-05T08:00:32Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/releases"
+      ]
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:447318475",
+      "kind": "release",
+      "tag": "v2.9.0",
+      "published_at": "2026-11-16T16:47:17Z",
+      "prerelease": false,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.9.0",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
+      "collected_at": "2026-12-05T08:00:32Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/releases"
+      ]
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:449034124",
+      "kind": "release",
+      "tag": "v2.10.0",
+      "published_at": "2026-11-17T18:28:13Z",
+      "prerelease": false,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.10.0",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
+      "collected_at": "2026-12-05T08:00:32Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/releases"
+      ]
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:451812581",
+      "kind": "release",
+      "tag": "v2.11.0",
+      "published_at": "2026-11-19T19:14:21Z",
+      "prerelease": false,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.11.0",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
+      "collected_at": "2026-12-05T08:00:32Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/releases"
+      ]
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:452890575",
+      "kind": "release",
+      "tag": "v2.12.0",
+      "published_at": "2026-11-20T15:56:21Z",
+      "prerelease": false,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.12.0",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
+      "collected_at": "2026-12-05T08:00:32Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/releases"
+      ]
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:455830955",
+      "kind": "release",
+      "tag": "v2.13.0",
+      "published_at": "2026-11-23T18:34:26Z",
+      "prerelease": false,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.13.0",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
+      "collected_at": "2026-12-05T08:00:32Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/releases"
+      ]
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:457329628",
+      "kind": "release",
+      "tag": "v2.14.0",
+      "published_at": "2026-11-24T21:00:57Z",
+      "prerelease": false,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.14.0",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
+      "collected_at": "2026-12-05T08:00:32Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/releases"
+      ]
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:463842751",
+      "kind": "release",
+      "tag": "v2.15.0",
+      "published_at": "2026-11-30T19:30:21Z",
+      "prerelease": false,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
+      "collected_at": "2026-12-05T08:00:32Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/releases"
+      ]
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:465070838",
+      "kind": "release",
+      "tag": "v2.16.0",
+      "published_at": "2026-12-01T16:38:55Z",
+      "prerelease": false,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
+      "collected_at": "2026-12-05T08:00:32Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/releases"
+      ]
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:468173760",
+      "kind": "release",
+      "tag": "v2.17.0",
+      "published_at": "2026-12-03T18:31:03Z",
+      "prerelease": false,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
+      "collected_at": "2026-12-05T08:00:32Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/releases"
+      ]
+    }
+  ]
+}
