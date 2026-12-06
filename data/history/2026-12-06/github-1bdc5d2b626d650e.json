@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-06",
+  "source": "github",
+  "scope": "github:openai/openai/gpt-oss/issues",
+  "collected_at": "2026-12-06T07:47:58Z",
+  "status": {
+    "source": "github",
+    "platform": "GitHub",
+    "dataset": "events",
+    "scope": "openai/openai/gpt-oss/issues",
+    "company_id": "openai",
+    "source_url": "https://api.github.com/repos/openai/gpt-oss/issues",
+    "attempted_at": "2026-12-06T07:47:58Z",
+    "last_success_at": "2026-12-06T07:47:58Z",
+    "status": "ok",
+    "count": 0,
+    "error": null
+  },
+  "records": []
+}

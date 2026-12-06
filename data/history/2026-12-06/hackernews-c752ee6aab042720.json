@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-06",
+  "source": "hackernews",
+  "scope": "hackernews:minimax/MiniMax AI",
+  "collected_at": "2026-12-06T07:47:47Z",
+  "status": {
+    "source": "hackernews",
+    "platform": "Hacker News / Algolia",
+    "dataset": "community",
+    "scope": "minimax/MiniMax AI",
+    "company_id": "minimax",
+    "source_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+AI",
+    "attempted_at": "2026-12-06T07:47:47Z",
+    "last_success_at": "2026-12-06T07:47:47Z",
+    "status": "ok",
+    "count": 0,
+    "error": null
+  },
+  "records": []
+}

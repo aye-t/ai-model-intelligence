@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-06",
+  "source": "github",
+  "scope": "github:iflytek/XHToken/Spark-X2.6/repo",
+  "collected_at": "2026-12-06T07:47:46Z",
+  "status": {
+    "source": "github",
+    "platform": "GitHub",
+    "dataset": "events",
+    "scope": "iflytek/XHToken/Spark-X2.6/repo",
+    "company_id": "iflytek",
+    "source_url": "https://api.github.com/repos/XHToken/Spark-X2.6",
+    "attempted_at": "2026-12-06T07:47:46Z",
+    "last_success_at": "2026-12-06T07:47:46Z",
+    "status": "ok",
+    "count": 1,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "repo:XHToken/Spark-X2.6",
+      "kind": "repo",
+      "company_id": "iflytek",
+      "repo": "XHToken/Spark-X2.6",
+      "stars": 950,
+      "forks": 137,
+      "published_at": "2026-08-24T06:36:40Z",
+      "pushed_at": "2026-12-04T09:46:21Z",
+      "platform": "GitHub",
+      "source_url": "https://github.com/XHToken/Spark-X2.6",
+      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "公开配置仓库的 Star、Fork 与最近推送时间。",
+      "scopes": [
+        "github:iflytek/XHToken/Spark-X2.6/repo"
+      ]
+    }
+  ]
+}

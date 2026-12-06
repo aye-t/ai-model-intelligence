@@ -1,0 +1,513 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-06",
+  "source": "hackernews",
+  "scope": "hackernews:deepseek/DeepSeek",
+  "collected_at": "2026-12-06T07:47:46Z",
+  "status": {
+    "source": "hackernews",
+    "platform": "Hacker News / Algolia",
+    "dataset": "community",
+    "scope": "deepseek/DeepSeek",
+    "company_id": "deepseek",
+    "source_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek",
+    "attempted_at": "2026-12-06T07:47:46Z",
+    "last_success_at": "2026-12-06T07:47:46Z",
+    "status": "ok",
+    "count": 30,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "46219853",
+      "kind": "hn_story",
+      "published_at": "2025-12-10T16:34:52Z",
+      "points": 329,
+      "comments": 316,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=46219853",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "47884971",
+      "kind": "hn_story",
+      "published_at": "2026-04-24T03:01:21Z",
+      "points": 2091,
+      "comments": 1604,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47884971",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "47977026",
+      "kind": "hn_story",
+      "published_at": "2026-05-01T16:52:43Z",
+      "points": 677,
+      "comments": 398,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47977026",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "48002136",
+      "kind": "hn_story",
+      "published_at": "2026-05-03T22:13:20Z",
+      "points": 678,
+      "comments": 281,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48002136",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007270%2Ccreated_at_i%3C%3D1796543270",
+      "collected_at": "2026-12-06T07:47:50Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "48050751",
+      "kind": "hn_story",
+      "published_at": "2026-05-07T15:40:24Z",
+      "points": 499,
+      "comments": 159,
+      "topics": [
+        "deployment"
+      ],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48050751",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "48160807",
+      "kind": "hn_story",
+      "published_at": "2026-05-16T14:58:16Z",
+      "points": 280,
+      "comments": 76,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48160807",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "48237663",
+      "kind": "hn_story",
+      "published_at": "2026-05-22T15:59:26Z",
+      "points": 621,
+      "comments": 549,
+      "topics": [
+        "pricing"
+      ],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48237663",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "48256953",
+      "kind": "hn_story",
+      "published_at": "2026-05-24T13:02:06Z",
+      "points": 729,
+      "comments": 288,
+      "topics": [
+        "pricing"
+      ],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48256953",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "48440448",
+      "kind": "hn_story",
+      "published_at": "2026-06-08T01:39:30Z",
+      "points": 397,
+      "comments": 225,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48440448",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "48565498",
+      "kind": "hn_story",
+      "published_at": "2026-06-17T03:55:16Z",
+      "points": 537,
+      "comments": 603,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48565498",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "48581458",
+      "kind": "hn_story",
+      "published_at": "2026-06-18T06:17:40Z",
+      "points": 498,
+      "comments": 204,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48581458",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "49119559",
+      "kind": "hn_story",
+      "published_at": "2026-07-31T06:08:36Z",
+      "points": 745,
+      "comments": 347,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49119559",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "49120299",
+      "kind": "hn_story",
+      "published_at": "2026-07-31T07:59:11Z",
+      "points": 594,
+      "comments": 312,
+      "topics": [
+        "pricing",
+        "performance"
+      ],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49120299",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "49166386",
+      "kind": "hn_story",
+      "published_at": "2026-08-04T10:00:55Z",
+      "points": 382,
+      "comments": 109,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49166386",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "49214008",
+      "kind": "hn_story",
+      "published_at": "2026-08-07T17:56:20Z",
+      "points": 796,
+      "comments": 475,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49214008",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "49274600",
+      "kind": "hn_story",
+      "published_at": "2026-08-12T16:04:50Z",
+      "points": 1041,
+      "comments": 453,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49274600",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "49285244",
+      "kind": "hn_story",
+      "published_at": "2026-08-13T12:58:02Z",
+      "points": 747,
+      "comments": 314,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49285244",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "49386163",
+      "kind": "hn_story",
+      "published_at": "2026-08-21T10:33:56Z",
+      "points": 498,
+      "comments": 154,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49386163",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "49624603",
+      "kind": "hn_story",
+      "published_at": "2026-09-09T11:19:26Z",
+      "points": 420,
+      "comments": 218,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49624603",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "49639090",
+      "kind": "hn_story",
+      "published_at": "2026-09-10T06:11:05Z",
+      "points": 1016,
+      "comments": 574,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49639090",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "49859112",
+      "kind": "hn_story",
+      "published_at": "2026-09-26T18:22:41Z",
+      "points": 324,
+      "comments": 116,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49859112",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "49929489",
+      "kind": "hn_story",
+      "published_at": "2026-10-02T03:11:20Z",
+      "points": 417,
+      "comments": 228,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49929489",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "50000488",
+      "kind": "hn_story",
+      "published_at": "2026-10-08T00:14:48Z",
+      "points": 1141,
+      "comments": 990,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50000488",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "50129045",
+      "kind": "hn_story",
+      "published_at": "2026-10-17T08:21:25Z",
+      "points": 959,
+      "comments": 727,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50129045",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "50129121",
+      "kind": "hn_story",
+      "published_at": "2026-10-17T08:37:46Z",
+      "points": 520,
+      "comments": 5,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50129121",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "50138531",
+      "kind": "hn_story",
+      "published_at": "2026-10-18T06:50:36Z",
+      "points": 607,
+      "comments": 282,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50138531",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "50154244",
+      "kind": "hn_story",
+      "published_at": "2026-10-19T16:16:46Z",
+      "points": 584,
+      "comments": 544,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50154244",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "50163277",
+      "kind": "hn_story",
+      "published_at": "2026-10-20T09:08:54Z",
+      "points": 2355,
+      "comments": 892,
+      "topics": [
+        "performance"
+      ],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50163277",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "50411961",
+      "kind": "hn_story",
+      "published_at": "2026-11-08T10:22:04Z",
+      "points": 487,
+      "comments": 211,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50411961",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    },
+    {
+      "id": "50751970",
+      "kind": "hn_story",
+      "published_at": "2026-12-03T20:30:54Z",
+      "points": 405,
+      "comments": 106,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50751970",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765007266%2Ccreated_at_i%3C%3D1796543266",
+      "collected_at": "2026-12-06T07:47:46Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:deepseek/DeepSeek"
+      ]
+    }
+  ]
+}
