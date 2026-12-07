@@ -1,0 +1,504 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-07",
+  "source": "hackernews",
+  "scope": "hackernews:openai/ChatGPT",
+  "collected_at": "2026-12-07T08:31:58Z",
+  "status": {
+    "source": "hackernews",
+    "platform": "Hacker News / Algolia",
+    "dataset": "community",
+    "scope": "openai/ChatGPT",
+    "company_id": "openai",
+    "source_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT",
+    "attempted_at": "2026-12-07T08:31:58Z",
+    "last_success_at": "2026-12-07T08:31:58Z",
+    "status": "ok",
+    "count": 30,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "46250332",
+      "kind": "hn_story",
+      "published_at": "2025-12-12T23:30:19Z",
+      "points": 587,
+      "comments": 324,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=46250332",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "46273466",
+      "kind": "hn_story",
+      "published_at": "2025-12-15T12:12:24Z",
+      "points": 800,
+      "comments": 504,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=46273466",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "46531280",
+      "kind": "hn_story",
+      "published_at": "2026-01-07T19:29:39Z",
+      "points": 438,
+      "comments": 656,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=46531280",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "46712678",
+      "kind": "hn_story",
+      "published_at": "2026-01-21T22:41:45Z",
+      "points": 710,
+      "comments": 511,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=46712678",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "46725300",
+      "kind": "hn_story",
+      "published_at": "2026-01-22T21:24:23Z",
+      "points": 348,
+      "comments": 136,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=46725300",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "46770221",
+      "kind": "hn_story",
+      "published_at": "2026-01-26T19:19:40Z",
+      "points": 451,
+      "comments": 324,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=46770221",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "46812173",
+      "kind": "hn_story",
+      "published_at": "2026-01-29T16:12:19Z",
+      "points": 435,
+      "comments": 37,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=46812173",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "47190997",
+      "kind": "hn_story",
+      "published_at": "2026-02-28T05:55:01Z",
+      "points": 1073,
+      "comments": 253,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47190997",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "47444812",
+      "kind": "hn_story",
+      "published_at": "2026-03-19T19:42:35Z",
+      "points": 439,
+      "comments": 277,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47444812",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "47566865",
+      "kind": "hn_story",
+      "published_at": "2026-03-29T20:21:05Z",
+      "points": 986,
+      "comments": 612,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47566865",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "47785397",
+      "kind": "hn_story",
+      "published_at": "2026-04-15T21:21:05Z",
+      "points": 341,
+      "comments": 198,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47785397",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "47852835",
+      "kind": "hn_story",
+      "published_at": "2026-04-21T18:50:00Z",
+      "points": 1049,
+      "comments": 975,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47852835",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "47903126",
+      "kind": "hn_story",
+      "published_at": "2026-04-25T17:40:38Z",
+      "points": 796,
+      "comments": 560,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47903126",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "47942437",
+      "kind": "hn_story",
+      "published_at": "2026-04-28T23:54:14Z",
+      "points": 509,
+      "comments": 361,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47942437",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "48071262",
+      "kind": "hn_story",
+      "published_at": "2026-05-09T02:41:42Z",
+      "points": 728,
+      "comments": 535,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48071262",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "48140529",
+      "kind": "hn_story",
+      "published_at": "2026-05-14T20:06:14Z",
+      "points": 486,
+      "comments": 246,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48140529",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "48163392",
+      "kind": "hn_story",
+      "published_at": "2026-05-16T20:14:06Z",
+      "points": 333,
+      "comments": 334,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48163392",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "48507278",
+      "kind": "hn_story",
+      "published_at": "2026-06-12T17:52:46Z",
+      "points": 479,
+      "comments": 385,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48507278",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "48849059",
+      "kind": "hn_story",
+      "published_at": "2026-07-09T17:03:53Z",
+      "points": 353,
+      "comments": 190,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48849059",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "48996571",
+      "kind": "hn_story",
+      "published_at": "2026-07-21T18:58:44Z",
+      "points": 1096,
+      "comments": 842,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48996571",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "49010345",
+      "kind": "hn_story",
+      "published_at": "2026-07-22T17:30:40Z",
+      "points": 1128,
+      "comments": 637,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49010345",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "49281916",
+      "kind": "hn_story",
+      "published_at": "2026-08-13T04:53:41Z",
+      "points": 469,
+      "comments": 315,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49281916",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "49504625",
+      "kind": "hn_story",
+      "published_at": "2026-08-31T01:28:22Z",
+      "points": 352,
+      "comments": 197,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49504625",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "49527396",
+      "kind": "hn_story",
+      "published_at": "2026-09-01T20:07:57Z",
+      "points": 495,
+      "comments": 262,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49527396",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "49550614",
+      "kind": "hn_story",
+      "published_at": "2026-09-03T14:46:47Z",
+      "points": 362,
+      "comments": 319,
+      "topics": [
+        "availability"
+      ],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49550614",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "49614720",
+      "kind": "hn_story",
+      "published_at": "2026-09-08T18:37:51Z",
+      "points": 384,
+      "comments": 449,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49614720",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "49776729",
+      "kind": "hn_story",
+      "published_at": "2026-09-20T15:18:44Z",
+      "points": 764,
+      "comments": 395,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49776729",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "49927747",
+      "kind": "hn_story",
+      "published_at": "2026-10-01T22:22:21Z",
+      "points": 354,
+      "comments": 343,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49927747",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "49971846",
+      "kind": "hn_story",
+      "published_at": "2026-10-05T22:46:45Z",
+      "points": 559,
+      "comments": 428,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49971846",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    },
+    {
+      "id": "50314699",
+      "kind": "hn_story",
+      "published_at": "2026-10-31T10:30:11Z",
+      "points": 365,
+      "comments": 177,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50314699",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765096318%2Ccreated_at_i%3C%3D1796632318",
+      "collected_at": "2026-12-07T08:31:58Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/ChatGPT"
+      ]
+    }
+  ]
+}

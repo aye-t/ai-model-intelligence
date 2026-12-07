@@ -280,6 +280,47 @@
         "history/2026-12-06/usage_public.json"
       ],
       "price_path": "history/2026-12-06/models.json"
+    },
+    {
+      "date": "2026-12-07",
+      "files": [
+        "history/2026-12-07/github-40809f030228f331.json",
+        "history/2026-12-07/github-6293645325e4c37e.json",
+        "history/2026-12-07/github-70b68c1b09c74a43.json",
+        "history/2026-12-07/github-7abfed33341f8d8c.json",
+        "history/2026-12-07/github-984a53cc2515e45a.json",
+        "history/2026-12-07/github-c7e2122e5d51904b.json",
+        "history/2026-12-07/github-eebc845fe8b3929c.json",
+        "history/2026-12-07/github-efef5d64a3792221.json",
+        "history/2026-12-07/github-f23600463b4ed096.json",
+        "history/2026-12-07/hackernews-0b4324e2cefec718.json",
+        "history/2026-12-07/hackernews-1822ff60c2c3446a.json",
+        "history/2026-12-07/hackernews-2c28462a89db1694.json",
+        "history/2026-12-07/hackernews-4d8909b93d258554.json",
+        "history/2026-12-07/hackernews-616a521fb4b0c524.json",
+        "history/2026-12-07/hackernews-63c9b977be9e5c78.json",
+        "history/2026-12-07/hackernews-6af0cb21dd748f31.json",
+        "history/2026-12-07/hackernews-6e233ec4b7028dc2.json",
+        "history/2026-12-07/hackernews-82e5018064fa840a.json",
+        "history/2026-12-07/hackernews-8fa16db1246b6257.json",
+        "history/2026-12-07/hackernews-9172d6b8782c9fa9.json",
+        "history/2026-12-07/hackernews-b8187041925ada37.json",
+        "history/2026-12-07/hackernews-c3cc172078c16767.json",
+        "history/2026-12-07/hackernews-c597dd68ea353660.json",
+        "history/2026-12-07/hackernews-c752ee6aab042720.json",
+        "history/2026-12-07/hackernews-df322bdeff66d956.json",
+        "history/2026-12-07/hackernews-e8172ffc942a2891.json",
+        "history/2026-12-07/hackernews-f6aedb9954618a55.json",
+        "history/2026-12-07/huggingface-0c6473fbcd04ec96.json",
+        "history/2026-12-07/huggingface-2f0ce3f02d7f3444.json",
+        "history/2026-12-07/huggingface-954fe74e1ead9af2.json",
+        "history/2026-12-07/huggingface-a26700e71dd13a58.json",
+        "history/2026-12-07/huggingface-cc692b2bb9953cd8.json",
+        "history/2026-12-07/huggingface-e93059489dc43835.json",
+        "history/2026-12-07/models.json",
+        "history/2026-12-07/usage_public.json"
+      ],
+      "price_path": "history/2026-12-07/models.json"
     }
   ]
 }

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-07",
+  "source": "github",
+  "scope": "github:iflytek/iflytek/astron-agent/repo",
+  "collected_at": "2026-12-07T08:31:57Z",
+  "status": {
+    "source": "github",
+    "platform": "GitHub",
+    "dataset": "events",
+    "scope": "iflytek/iflytek/astron-agent/repo",
+    "company_id": "iflytek",
+    "source_url": "https://api.github.com/repos/iflytek/astron-agent",
+    "attempted_at": "2026-12-07T08:31:57Z",
+    "last_success_at": "2026-12-07T08:31:57Z",
+    "status": "ok",
+    "count": 1,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "repo:iflytek/astron-agent",
+      "kind": "repo",
+      "company_id": "iflytek",
+      "repo": "iflytek/astron-agent",
+      "stars": 8940,
+      "forks": 916,
+      "published_at": "2025-09-19T08:46:01Z",
+      "pushed_at": "2026-12-07T07:19:04Z",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/astron-agent",
+      "api_url": "https://api.github.com/repos/iflytek/astron-agent",
+      "collected_at": "2026-12-07T08:31:57Z",
+      "methodology": "公开配置仓库的 Star、Fork 与最近推送时间。",
+      "scopes": [
+        "github:iflytek/iflytek/astron-agent/repo"
+      ]
+    }
+  ]
+}

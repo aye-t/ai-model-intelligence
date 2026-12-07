@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-07",
+  "source": "hackernews",
+  "scope": "hackernews:iflytek/SparkDesk",
+  "collected_at": "2026-12-07T08:31:53Z",
+  "status": {
+    "source": "hackernews",
+    "platform": "Hacker News / Algolia",
+    "dataset": "community",
+    "scope": "iflytek/SparkDesk",
+    "company_id": "iflytek",
+    "source_url": "https://hn.algolia.com/api/v1/search?query=SparkDesk",
+    "attempted_at": "2026-12-07T08:31:53Z",
+    "last_success_at": "2026-12-07T08:31:53Z",
+    "status": "ok",
+    "count": 0,
+    "error": null
+  },
+  "records": []
+}
