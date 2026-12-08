@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-08",
+  "source": "hackernews",
+  "scope": "hackernews:iflytek/XHToken",
+  "collected_at": "2026-12-08T11:00:41Z",
+  "status": {
+    "source": "hackernews",
+    "platform": "Hacker News / Algolia",
+    "dataset": "community",
+    "scope": "iflytek/XHToken",
+    "company_id": "iflytek",
+    "source_url": "https://hn.algolia.com/api/v1/search?query=XHToken",
+    "attempted_at": "2026-12-08T11:00:41Z",
+    "last_success_at": "2026-12-08T11:00:41Z",
+    "status": "ok",
+    "count": 1,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "50210960",
+      "kind": "hn_story",
+      "published_at": "2026-10-23T15:48:57Z",
+      "points": 3,
+      "comments": 0,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50210960",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=XHToken&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765191641%2Ccreated_at_i%3C%3D1796727641",
+      "collected_at": "2026-12-08T11:00:41Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:iflytek/XHToken"
+      ]
+    }
+  ]
+}

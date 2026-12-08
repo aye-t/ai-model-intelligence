@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-08",
+  "source": "github",
+  "scope": "github:openai/openai/gpt-oss/repo",
+  "collected_at": "2026-12-08T11:00:21Z",
+  "status": {
+    "source": "github",
+    "platform": "GitHub",
+    "dataset": "events",
+    "scope": "openai/openai/gpt-oss/repo",
+    "company_id": "openai",
+    "source_url": "https://api.github.com/repos/openai/gpt-oss",
+    "attempted_at": "2026-12-08T11:00:21Z",
+    "last_success_at": "2026-12-08T11:00:21Z",
+    "status": "ok",
+    "count": 1,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "repo:openai/gpt-oss",
+      "kind": "repo",
+      "company_id": "openai",
+      "repo": "openai/gpt-oss",
+      "stars": 20596,
+      "forks": 2207,
+      "published_at": "2025-06-23T16:43:33Z",
+      "pushed_at": "2026-10-29T16:42:13Z",
+      "platform": "GitHub",
+      "source_url": "https://github.com/openai/gpt-oss",
+      "api_url": "https://api.github.com/repos/openai/gpt-oss",
+      "collected_at": "2026-12-08T11:00:21Z",
+      "methodology": "公开配置仓库的 Star、Fork 与最近推送时间。",
+      "scopes": [
+        "github:openai/openai/gpt-oss/repo"
+      ]
+    }
+  ]
+}
