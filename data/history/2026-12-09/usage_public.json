@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-09",
+  "source": "usage_public",
+  "scope": "usage_public:all",
+  "collected_at": "2026-12-09T11:40:48Z",
+  "status": {
+    "source": "usage_public",
+    "platform": "OpenRouter",
+    "dataset": "usage",
+    "scope": "all",
+    "company_id": null,
+    "source_url": "https://openrouter.ai/rankings?view=daily",
+    "attempted_at": "2026-12-09T11:40:48Z",
+    "last_success_at": "2026-12-09T11:40:48Z",
+    "status": "ok",
+    "count": 10,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "public:1",
+      "kind": "usage_public",
+      "rank": 1,
+      "name": "DeepSeek V4.1 Flash 1017",
+      "author": "deepseek",
+      "company_id": "deepseek",
+      "display_tokens": "11.1T",
+      "display_change": "+5%",
+      "page_data_through": "2026-12-08",
+      "attribution": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-09T11:40:48Z.",
+      "platform": "OpenRouter",
+      "source_url": "https://openrouter.ai/rankings",
+      "api_url": "https://openrouter.ai/rankings?view=daily",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "公开 Today 榜单最近 24 个完整小时，保留页面四舍五入后的数值。本地采集时间用于署名，日趋势另取官方 API。",
+      "scopes": [
+        "usage_public:all"
+      ]
+    },
+    {
+      "id": "public:10",
+      "kind": "usage_public",
+      "rank": 10,
+      "name": "Muse Ember 1.1 (free)",
+      "author": "meta",
+      "company_id": null,
+      "display_tokens": "612B",
+      "display_change": "new",
+      "page_data_through": "2026-12-08",
+      "attribution": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-09T11:40:48Z.",
+      "platform": "OpenRouter",
+      "source_url": "https://openrouter.ai/rankings",
+      "api_url": "https://openrouter.ai/rankings?view=daily",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "公开 Today 榜单最近 24 个完整小时，保留页面四舍五入后的数值。本地采集时间用于署名，日趋势另取官方 API。",
+      "scopes": [
+        "usage_public:all"
+      ]
+    },
+    {
+      "id": "public:2",
+      "kind": "usage_public",
+      "rank": 2,
+      "name": "GLM 5.3 Flash",
+      "author": "z-ai",
+      "company_id": null,
+      "display_tokens": "2.82T",
+      "display_change": "+19%",
+      "page_data_through": "2026-12-08",
+      "attribution": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-09T11:40:48Z.",
+      "platform": "OpenRouter",
+      "source_url": "https://openrouter.ai/rankings",
+      "api_url": "https://openrouter.ai/rankings?view=daily",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "公开 Today 榜单最近 24 个完整小时，保留页面四舍五入后的数值。本地采集时间用于署名，日趋势另取官方 API。",
+      "scopes": [
+        "usage_public:all"
+      ]
+    },
+    {
+      "id": "public:3",
+      "kind": "usage_public",
+      "rank": 3,
+      "name": "DeepSeek V4.1 Flash",
+      "author": "deepseek",
+      "company_id": "deepseek",
+      "display_tokens": "1.9T",
+      "display_change": "+4%",
+      "page_data_through": "2026-12-08",
+      "attribution": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-09T11:40:48Z.",
+      "platform": "OpenRouter",
+      "source_url": "https://openrouter.ai/rankings",
+      "api_url": "https://openrouter.ai/rankings?view=daily",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "公开 Today 榜单最近 24 个完整小时，保留页面四舍五入后的数值。本地采集时间用于署名，日趋势另取官方 API。",
+      "scopes": [
+        "usage_public:all"
+      ]
+    },
+    {
+      "id": "public:4",
+      "kind": "usage_public",
+      "rank": 4,
+      "name": "Claude Opus 5.5",
+      "author": "anthropic",
+      "company_id": "anthropic",
+      "display_tokens": "1.85T",
+      "display_change": "-4%",
+      "page_data_through": "2026-12-08",
+      "attribution": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-09T11:40:48Z.",
+      "platform": "OpenRouter",
+      "source_url": "https://openrouter.ai/rankings",
+      "api_url": "https://openrouter.ai/rankings?view=daily",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "公开 Today 榜单最近 24 个完整小时，保留页面四舍五入后的数值。本地采集时间用于署名，日趋势另取官方 API。",
+      "scopes": [
+        "usage_public:all"
+      ]
+    },
+    {
+      "id": "public:5",
+      "kind": "usage_public",
+      "rank": 5,
+      "name": "Kimi K3.1 Pro",
+      "author": "moonshotai",
+      "company_id": null,
+      "display_tokens": "1.84T",
+      "display_change": "+93%",
+      "page_data_through": "2026-12-08",
+      "attribution": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-09T11:40:48Z.",
+      "platform": "OpenRouter",
+      "source_url": "https://openrouter.ai/rankings",
+      "api_url": "https://openrouter.ai/rankings?view=daily",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "公开 Today 榜单最近 24 个完整小时，保留页面四舍五入后的数值。本地采集时间用于署名，日趋势另取官方 API。",
+      "scopes": [
+        "usage_public:all"
+      ]
+    },
+    {
+      "id": "public:6",
+      "kind": "usage_public",
+      "rank": 6,
+      "name": "GPT-6 Luna",
+      "author": "openai",
+      "company_id": "openai",
+      "display_tokens": "1.33T",
+      "display_change": "+1%",
+      "page_data_through": "2026-12-08",
+      "attribution": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-09T11:40:48Z.",
+      "platform": "OpenRouter",
+      "source_url": "https://openrouter.ai/rankings",
+      "api_url": "https://openrouter.ai/rankings?view=daily",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "公开 Today 榜单最近 24 个完整小时，保留页面四舍五入后的数值。本地采集时间用于署名，日趋势另取官方 API。",
+      "scopes": [
+        "usage_public:all"
+      ]
+    },
+    {
+      "id": "public:7",
+      "kind": "usage_public",
+      "rank": 7,
+      "name": "Hy4 flash",
+      "author": "tencent",
+      "company_id": null,
+      "display_tokens": "1.14T",
+      "display_change": "-7%",
+      "page_data_through": "2026-12-08",
+      "attribution": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-09T11:40:48Z.",
+      "platform": "OpenRouter",
+      "source_url": "https://openrouter.ai/rankings",
+      "api_url": "https://openrouter.ai/rankings?view=daily",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "公开 Today 榜单最近 24 个完整小时，保留页面四舍五入后的数值。本地采集时间用于署名，日趋势另取官方 API。",
+      "scopes": [
+        "usage_public:all"
+      ]
+    },
+    {
+      "id": "public:8",
+      "kind": "usage_public",
+      "rank": 8,
+      "name": "GLM 5.4",
+      "author": "z-ai",
+      "company_id": null,
+      "display_tokens": "695B",
+      "display_change": "+35%",
+      "page_data_through": "2026-12-08",
+      "attribution": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-09T11:40:48Z.",
+      "platform": "OpenRouter",
+      "source_url": "https://openrouter.ai/rankings",
+      "api_url": "https://openrouter.ai/rankings?view=daily",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "公开 Today 榜单最近 24 个完整小时，保留页面四舍五入后的数值。本地采集时间用于署名，日趋势另取官方 API。",
+      "scopes": [
+        "usage_public:all"
+      ]
+    },
+    {
+      "id": "public:9",
+      "kind": "usage_public",
+      "rank": 9,
+      "name": "Amazon Ergo",
+      "author": "amazon",
+      "company_id": null,
+      "display_tokens": "663B",
+      "display_change": "+35%",
+      "page_data_through": "2026-12-08",
+      "attribution": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-09T11:40:48Z.",
+      "platform": "OpenRouter",
+      "source_url": "https://openrouter.ai/rankings",
+      "api_url": "https://openrouter.ai/rankings?view=daily",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "公开 Today 榜单最近 24 个完整小时，保留页面四舍五入后的数值。本地采集时间用于署名，日趋势另取官方 API。",
+      "scopes": [
+        "usage_public:all"
+      ]
+    }
+  ]
+}

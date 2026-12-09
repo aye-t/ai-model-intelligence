@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-09",
+  "source": "github",
+  "scope": "github:qwen/QwenLM/Qwen3/releases",
+  "collected_at": "2026-12-09T11:40:58Z",
+  "status": {
+    "source": "github",
+    "platform": "GitHub",
+    "dataset": "events",
+    "scope": "qwen/QwenLM/Qwen3/releases",
+    "company_id": "qwen",
+    "source_url": "https://api.github.com/repos/QwenLM/Qwen3/releases",
+    "attempted_at": "2026-12-09T11:40:58Z",
+    "last_success_at": "2026-12-09T11:40:58Z",
+    "status": "ok",
+    "count": 0,
+    "error": null
+  },
+  "records": []
+}

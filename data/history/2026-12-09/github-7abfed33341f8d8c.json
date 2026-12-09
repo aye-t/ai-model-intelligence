@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-09",
+  "source": "github",
+  "scope": "github:iflytek/iflytek/spark-ai-python/releases",
+  "collected_at": "2026-12-09T11:40:49Z",
+  "status": {
+    "source": "github",
+    "platform": "GitHub",
+    "dataset": "events",
+    "scope": "iflytek/iflytek/spark-ai-python/releases",
+    "company_id": "iflytek",
+    "source_url": "https://api.github.com/repos/iflytek/spark-ai-python/releases",
+    "attempted_at": "2026-12-09T11:40:49Z",
+    "last_success_at": "2026-12-09T11:40:49Z",
+    "status": "ok",
+    "count": 5,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "release:iflytek/spark-ai-python:146712158",
+      "kind": "release",
+      "tag": "v0.3.2",
+      "published_at": "2024-03-15T04:20:49Z",
+      "prerelease": false,
+      "company_id": "iflytek",
+      "repo": "iflytek/spark-ai-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/spark-ai-python/releases/tag/v0.3.2",
+      "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/releases?per_page=20",
+      "collected_at": "2026-12-09T11:40:49Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:iflytek/iflytek/spark-ai-python/releases"
+      ]
+    },
+    {
+      "id": "release:iflytek/spark-ai-python:150364863",
+      "kind": "release",
+      "tag": "v0.3.13",
+      "published_at": "2024-04-09T10:07:58Z",
+      "prerelease": false,
+      "company_id": "iflytek",
+      "repo": "iflytek/spark-ai-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/spark-ai-python/releases/tag/v0.3.13",
+      "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/releases?per_page=20",
+      "collected_at": "2026-12-09T11:40:49Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:iflytek/iflytek/spark-ai-python/releases"
+      ]
+    },
+    {
+      "id": "release:iflytek/spark-ai-python:151736885",
+      "kind": "release",
+      "tag": "0.3.16",
+      "published_at": "2024-04-18T12:49:47Z",
+      "prerelease": false,
+      "company_id": "iflytek",
+      "repo": "iflytek/spark-ai-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/spark-ai-python/releases/tag/0.3.16",
+      "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/releases?per_page=20",
+      "collected_at": "2026-12-09T11:40:49Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:iflytek/iflytek/spark-ai-python/releases"
+      ]
+    },
+    {
+      "id": "release:iflytek/spark-ai-python:152931565",
+      "kind": "release",
+      "tag": "v0.3.22",
+      "published_at": "2024-04-26T05:38:01Z",
+      "prerelease": false,
+      "company_id": "iflytek",
+      "repo": "iflytek/spark-ai-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/spark-ai-python/releases/tag/v0.3.22",
+      "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/releases?per_page=20",
+      "collected_at": "2026-12-09T11:40:49Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:iflytek/iflytek/spark-ai-python/releases"
+      ]
+    },
+    {
+      "id": "release:iflytek/spark-ai-python:156606683",
+      "kind": "release",
+      "tag": "v0.3.30",
+      "published_at": "2024-05-21T02:02:14Z",
+      "prerelease": false,
+      "company_id": "iflytek",
+      "repo": "iflytek/spark-ai-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/spark-ai-python/releases/tag/v0.3.30",
+      "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/releases?per_page=20",
+      "collected_at": "2026-12-09T11:40:49Z",
+      "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
+      "scopes": [
+        "github:iflytek/iflytek/spark-ai-python/releases"
+      ]
+    }
+  ]
+}

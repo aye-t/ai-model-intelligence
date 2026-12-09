@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-09",
+  "source": "huggingface",
+  "scope": "huggingface:anthropic/Anthropic",
+  "collected_at": "2026-12-09T11:40:49Z",
+  "status": {
+    "source": "huggingface",
+    "platform": "Hugging Face",
+    "dataset": "ecosystem",
+    "scope": "anthropic/Anthropic",
+    "company_id": "anthropic",
+    "source_url": "https://huggingface.co/api/models?author=Anthropic",
+    "attempted_at": "2026-12-09T11:40:49Z",
+    "last_success_at": "2026-12-09T11:40:49Z",
+    "status": "ok",
+    "count": 0,
+    "error": null
+  },
+  "records": []
+}

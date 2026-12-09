@@ -1,0 +1,346 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-09",
+  "source": "github",
+  "scope": "github:iflytek/iflytek/spark-ai-python/issues",
+  "collected_at": "2026-12-09T11:40:48Z",
+  "status": {
+    "source": "github",
+    "platform": "GitHub",
+    "dataset": "events",
+    "scope": "iflytek/iflytek/spark-ai-python/issues",
+    "company_id": "iflytek",
+    "source_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues",
+    "attempted_at": "2026-12-09T11:40:48Z",
+    "last_success_at": "2026-12-09T11:40:48Z",
+    "status": "ok",
+    "count": 18,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "issue:iflytek/spark-ai-python:13",
+      "kind": "issue",
+      "number": 13,
+      "published_at": "2024-04-19T07:04:30Z",
+      "state": "closed",
+      "comments": 1,
+      "company_id": "iflytek",
+      "repo": "iflytek/spark-ai-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/spark-ai-python/issues/13",
+      "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/iflytek/spark-ai-python/issues"
+      ]
+    },
+    {
+      "id": "issue:iflytek/spark-ai-python:30",
+      "kind": "issue",
+      "number": 30,
+      "published_at": "2024-05-29T01:33:40Z",
+      "state": "open",
+      "comments": 3,
+      "company_id": "iflytek",
+      "repo": "iflytek/spark-ai-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/spark-ai-python/issues/30",
+      "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/iflytek/spark-ai-python/issues"
+      ]
+    },
+    {
+      "id": "issue:iflytek/spark-ai-python:32",
+      "kind": "issue",
+      "number": 32,
+      "published_at": "2024-05-30T02:06:47Z",
+      "state": "closed",
+      "comments": 1,
+      "company_id": "iflytek",
+      "repo": "iflytek/spark-ai-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/spark-ai-python/issues/32",
+      "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/iflytek/spark-ai-python/issues"
+      ]
+    },
+    {
+      "id": "issue:iflytek/spark-ai-python:35",
+      "kind": "issue",
+      "number": 35,
+      "published_at": "2024-06-13T06:03:32Z",
+      "state": "closed",
+      "comments": 1,
+      "company_id": "iflytek",
+      "repo": "iflytek/spark-ai-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/spark-ai-python/issues/35",
+      "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/iflytek/spark-ai-python/issues"
+      ]
+    },
+    {
+      "id": "issue:iflytek/spark-ai-python:37",
+      "kind": "issue",
+      "number": 37,
+      "published_at": "2024-06-25T03:06:35Z",
+      "state": "closed",
+      "comments": 2,
+      "company_id": "iflytek",
+      "repo": "iflytek/spark-ai-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/spark-ai-python/issues/37",
+      "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/iflytek/spark-ai-python/issues"
+      ]
+    },
+    {
+      "id": "issue:iflytek/spark-ai-python:47",
+      "kind": "issue",
+      "number": 47,
+      "published_at": "2024-08-09T03:08:55Z",
+      "state": "closed",
+      "comments": 2,
+      "company_id": "iflytek",
+      "repo": "iflytek/spark-ai-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/spark-ai-python/issues/47",
+      "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/iflytek/spark-ai-python/issues"
+      ]
+    },
+    {
+      "id": "issue:iflytek/spark-ai-python:48",
+      "kind": "issue",
+      "number": 48,
+      "published_at": "2024-08-17T04:00:20Z",
+      "state": "open",
+      "comments": 1,
+      "company_id": "iflytek",
+      "repo": "iflytek/spark-ai-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/spark-ai-python/issues/48",
+      "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/iflytek/spark-ai-python/issues"
+      ]
+    },
+    {
+      "id": "issue:iflytek/spark-ai-python:49",
+      "kind": "issue",
+      "number": 49,
+      "published_at": "2024-08-26T08:16:24Z",
+      "state": "open",
+      "comments": 4,
+      "company_id": "iflytek",
+      "repo": "iflytek/spark-ai-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/spark-ai-python/issues/49",
+      "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/iflytek/spark-ai-python/issues"
+      ]
+    },
+    {
+      "id": "issue:iflytek/spark-ai-python:50",
+      "kind": "issue",
+      "number": 50,
+      "published_at": "2024-08-27T10:02:06Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "iflytek",
+      "repo": "iflytek/spark-ai-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/spark-ai-python/issues/50",
+      "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/iflytek/spark-ai-python/issues"
+      ]
+    },
+    {
+      "id": "issue:iflytek/spark-ai-python:52",
+      "kind": "issue",
+      "number": 52,
+      "published_at": "2024-10-19T06:30:54Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "iflytek",
+      "repo": "iflytek/spark-ai-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/spark-ai-python/issues/52",
+      "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/iflytek/spark-ai-python/issues"
+      ]
+    },
+    {
+      "id": "issue:iflytek/spark-ai-python:53",
+      "kind": "issue",
+      "number": 53,
+      "published_at": "2024-10-22T03:52:13Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "iflytek",
+      "repo": "iflytek/spark-ai-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/spark-ai-python/issues/53",
+      "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/iflytek/spark-ai-python/issues"
+      ]
+    },
+    {
+      "id": "issue:iflytek/spark-ai-python:54",
+      "kind": "issue",
+      "number": 54,
+      "published_at": "2024-10-23T02:22:25Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "iflytek",
+      "repo": "iflytek/spark-ai-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/spark-ai-python/issues/54",
+      "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/iflytek/spark-ai-python/issues"
+      ]
+    },
+    {
+      "id": "issue:iflytek/spark-ai-python:55",
+      "kind": "issue",
+      "number": 55,
+      "published_at": "2024-11-05T18:37:52Z",
+      "state": "closed",
+      "comments": 1,
+      "company_id": "iflytek",
+      "repo": "iflytek/spark-ai-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/spark-ai-python/issues/55",
+      "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/iflytek/spark-ai-python/issues"
+      ]
+    },
+    {
+      "id": "issue:iflytek/spark-ai-python:56",
+      "kind": "issue",
+      "number": 56,
+      "published_at": "2024-11-19T06:39:34Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "iflytek",
+      "repo": "iflytek/spark-ai-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/spark-ai-python/issues/56",
+      "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/iflytek/spark-ai-python/issues"
+      ]
+    },
+    {
+      "id": "issue:iflytek/spark-ai-python:57",
+      "kind": "issue",
+      "number": 57,
+      "published_at": "2024-11-27T07:22:16Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "iflytek",
+      "repo": "iflytek/spark-ai-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/spark-ai-python/issues/57",
+      "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/iflytek/spark-ai-python/issues"
+      ]
+    },
+    {
+      "id": "issue:iflytek/spark-ai-python:58",
+      "kind": "issue",
+      "number": 58,
+      "published_at": "2024-11-28T06:39:15Z",
+      "state": "open",
+      "comments": 1,
+      "company_id": "iflytek",
+      "repo": "iflytek/spark-ai-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/spark-ai-python/issues/58",
+      "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/iflytek/spark-ai-python/issues"
+      ]
+    },
+    {
+      "id": "issue:iflytek/spark-ai-python:59",
+      "kind": "issue",
+      "number": 59,
+      "published_at": "2025-05-14T07:26:28Z",
+      "state": "open",
+      "comments": 1,
+      "company_id": "iflytek",
+      "repo": "iflytek/spark-ai-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/spark-ai-python/issues/59",
+      "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/iflytek/spark-ai-python/issues"
+      ]
+    },
+    {
+      "id": "issue:iflytek/spark-ai-python:61",
+      "kind": "issue",
+      "number": 61,
+      "published_at": "2025-09-01T06:25:57Z",
+      "state": "closed",
+      "comments": 1,
+      "company_id": "iflytek",
+      "repo": "iflytek/spark-ai-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/spark-ai-python/issues/61",
+      "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-09T11:40:48Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/iflytek/spark-ai-python/issues"
+      ]
+    }
+  ]
+}
