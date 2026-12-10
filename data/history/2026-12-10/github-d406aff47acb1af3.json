@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-10",
+  "source": "github",
+  "scope": "github:deepseek/deepseek-ai/DeepSeek-V3/repo",
+  "collected_at": "2026-12-10T14:35:38Z",
+  "status": {
+    "source": "github",
+    "platform": "GitHub",
+    "dataset": "events",
+    "scope": "deepseek/deepseek-ai/DeepSeek-V3/repo",
+    "company_id": "deepseek",
+    "source_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3",
+    "attempted_at": "2026-12-10T14:35:38Z",
+    "last_success_at": "2026-12-10T14:35:38Z",
+    "status": "ok",
+    "count": 1,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "repo:deepseek-ai/DeepSeek-V3",
+      "kind": "repo",
+      "company_id": "deepseek",
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "stars": 105010,
+      "forks": 16734,
+      "published_at": "2024-12-26T09:52:40Z",
+      "pushed_at": "2025-08-28T03:24:37Z",
+      "platform": "GitHub",
+      "source_url": "https://github.com/deepseek-ai/DeepSeek-V3",
+      "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3",
+      "collected_at": "2026-12-10T14:35:38Z",
+      "methodology": "公开配置仓库的 Star、Fork 与最近推送时间。",
+      "scopes": [
+        "github:deepseek/deepseek-ai/DeepSeek-V3/repo"
+      ]
+    }
+  ]
+}
