@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-11",
+  "source": "hackernews",
+  "scope": "hackernews:iflytek/Astron Agent",
+  "collected_at": "2026-12-11T15:23:01Z",
+  "status": {
+    "source": "hackernews",
+    "platform": "Hacker News / Algolia",
+    "dataset": "community",
+    "scope": "iflytek/Astron Agent",
+    "company_id": "iflytek",
+    "source_url": "https://hn.algolia.com/api/v1/search?query=Astron+Agent",
+    "attempted_at": "2026-12-11T15:23:01Z",
+    "last_success_at": "2026-12-11T15:23:01Z",
+    "status": "ok",
+    "count": 0,
+    "error": null
+  },
+  "records": []
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-11",
+  "source": "hackernews",
+  "scope": "hackernews:qwen/通义千问",
+  "collected_at": "2026-12-11T15:23:02Z",
+  "status": {
+    "source": "hackernews",
+    "platform": "Hacker News / Algolia",
+    "dataset": "community",
+    "scope": "qwen/通义千问",
+    "company_id": "qwen",
+    "source_url": "https://hn.algolia.com/api/v1/search?query=%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE",
+    "attempted_at": "2026-12-11T15:23:02Z",
+    "last_success_at": "2026-12-11T15:23:02Z",
+    "status": "ok",
+    "count": 0,
+    "error": null
+  },
+  "records": []
+}
