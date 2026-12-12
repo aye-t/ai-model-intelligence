@@ -1,0 +1,504 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-12",
+  "source": "hackernews",
+  "scope": "hackernews:openai/OpenAI",
+  "collected_at": "2026-12-12T14:54:53Z",
+  "status": {
+    "source": "hackernews",
+    "platform": "Hacker News / Algolia",
+    "dataset": "community",
+    "scope": "openai/OpenAI",
+    "company_id": "openai",
+    "source_url": "https://hn.algolia.com/api/v1/search?query=OpenAI",
+    "attempted_at": "2026-12-12T14:54:53Z",
+    "last_success_at": "2026-12-12T14:54:53Z",
+    "status": "ok",
+    "count": 30,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "46250332",
+      "kind": "hn_story",
+      "published_at": "2025-12-12T23:30:19Z",
+      "points": 587,
+      "comments": 324,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=46250332",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551293%2Ccreated_at_i%3C%3D1797087293",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "47008560",
+      "kind": "hn_story",
+      "published_at": "2026-02-13T22:17:06Z",
+      "points": 611,
+      "comments": 291,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47008560",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551293%2Ccreated_at_i%3C%3D1797087293",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "47028013",
+      "kind": "hn_story",
+      "published_at": "2026-02-15T21:54:15Z",
+      "points": 1449,
+      "comments": 1131,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47028013",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551293%2Ccreated_at_i%3C%3D1797087293",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "47140632",
+      "kind": "hn_story",
+      "published_at": "2026-02-24T18:23:03Z",
+      "points": 657,
+      "comments": 195,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47140632",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551293%2Ccreated_at_i%3C%3D1797087293",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "47189650",
+      "kind": "hn_story",
+      "published_at": "2026-02-28T02:59:02Z",
+      "points": 1407,
+      "comments": 647,
+      "topics": [
+        "deployment"
+      ],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47189650",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551293%2Ccreated_at_i%3C%3D1797087293",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "47193478",
+      "kind": "hn_story",
+      "published_at": "2026-02-28T10:41:55Z",
+      "points": 1929,
+      "comments": 361,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47193478",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551293%2Ccreated_at_i%3C%3D1797087293",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "47255662",
+      "kind": "hn_story",
+      "published_at": "2026-03-04T23:51:10Z",
+      "points": 805,
+      "comments": 425,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47255662",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551293%2Ccreated_at_i%3C%3D1797087293",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "47438723",
+      "kind": "hn_story",
+      "published_at": "2026-03-19T13:05:50Z",
+      "points": 1489,
+      "comments": 901,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47438723",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551293%2Ccreated_at_i%3C%3D1797087293",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "47921248",
+      "kind": "hn_story",
+      "published_at": "2026-04-27T13:22:42Z",
+      "points": 990,
+      "comments": 844,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=47921248",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551293%2Ccreated_at_i%3C%3D1797087293",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "48182754",
+      "kind": "hn_story",
+      "published_at": "2026-05-18T17:38:22Z",
+      "points": 1097,
+      "comments": 595,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48182754",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551293%2Ccreated_at_i%3C%3D1797087293",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "48212493",
+      "kind": "hn_story",
+      "published_at": "2026-05-20T19:05:30Z",
+      "points": 1429,
+      "comments": 1055,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48212493",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551293%2Ccreated_at_i%3C%3D1797087293",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "48296794",
+      "kind": "hn_story",
+      "published_at": "2026-05-27T16:39:13Z",
+      "points": 1094,
+      "comments": 1245,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48296794",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551294%2Ccreated_at_i%3C%3D1797087294",
+      "collected_at": "2026-12-12T14:54:54Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "48364055",
+      "kind": "hn_story",
+      "published_at": "2026-06-01T23:45:46Z",
+      "points": 724,
+      "comments": 1273,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48364055",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551294%2Ccreated_at_i%3C%3D1797087294",
+      "collected_at": "2026-12-12T14:54:54Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "48421442",
+      "kind": "hn_story",
+      "published_at": "2026-06-06T04:38:36Z",
+      "points": 1484,
+      "comments": 502,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48421442",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551294%2Ccreated_at_i%3C%3D1797087294",
+      "collected_at": "2026-12-12T14:54:54Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "48663324",
+      "kind": "hn_story",
+      "published_at": "2026-06-24T17:47:00Z",
+      "points": 831,
+      "comments": 468,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48663324",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551293%2Ccreated_at_i%3C%3D1797087293",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "48865019",
+      "kind": "hn_story",
+      "published_at": "2026-07-10T20:47:09Z",
+      "points": 1660,
+      "comments": 966,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48865019",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551293%2Ccreated_at_i%3C%3D1797087293",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "48997548",
+      "kind": "hn_story",
+      "published_at": "2026-07-21T20:09:52Z",
+      "points": 1632,
+      "comments": 1157,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=48997548",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551293%2Ccreated_at_i%3C%3D1797087293",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "49015639",
+      "kind": "hn_story",
+      "published_at": "2026-07-23T01:16:14Z",
+      "points": 587,
+      "comments": 450,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49015639",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551293%2Ccreated_at_i%3C%3D1797087293",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "49563355",
+      "kind": "hn_story",
+      "published_at": "2026-09-04T11:54:53Z",
+      "points": 2301,
+      "comments": 1603,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49563355",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551293%2Ccreated_at_i%3C%3D1797087293",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "49639408",
+      "kind": "hn_story",
+      "published_at": "2026-09-10T06:49:43Z",
+      "points": 868,
+      "comments": 817,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49639408",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551293%2Ccreated_at_i%3C%3D1797087293",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "49666735",
+      "kind": "hn_story",
+      "published_at": "2026-09-11T23:17:42Z",
+      "points": 975,
+      "comments": 613,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49666735",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551293%2Ccreated_at_i%3C%3D1797087293",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "49704132",
+      "kind": "hn_story",
+      "published_at": "2026-09-14T21:15:01Z",
+      "points": 694,
+      "comments": 255,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49704132",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551294%2Ccreated_at_i%3C%3D1797087294",
+      "collected_at": "2026-12-12T14:54:54Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "49801324",
+      "kind": "hn_story",
+      "published_at": "2026-09-22T13:52:15Z",
+      "points": 738,
+      "comments": 448,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49801324",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551293%2Ccreated_at_i%3C%3D1797087293",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "49849985",
+      "kind": "hn_story",
+      "published_at": "2026-09-25T21:09:27Z",
+      "points": 755,
+      "comments": 472,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49849985",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551293%2Ccreated_at_i%3C%3D1797087293",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "49863864",
+      "kind": "hn_story",
+      "published_at": "2026-09-27T06:19:33Z",
+      "points": 632,
+      "comments": 625,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=49863864",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551293%2Ccreated_at_i%3C%3D1797087293",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "50078141",
+      "kind": "hn_story",
+      "published_at": "2026-10-13T20:23:55Z",
+      "points": 657,
+      "comments": 545,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50078141",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551293%2Ccreated_at_i%3C%3D1797087293",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "50200997",
+      "kind": "hn_story",
+      "published_at": "2026-10-22T21:03:55Z",
+      "points": 681,
+      "comments": 756,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50200997",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551293%2Ccreated_at_i%3C%3D1797087293",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "50735572",
+      "kind": "hn_story",
+      "published_at": "2026-12-02T20:28:54Z",
+      "points": 888,
+      "comments": 568,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50735572",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551294%2Ccreated_at_i%3C%3D1797087294",
+      "collected_at": "2026-12-12T14:54:54Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "50768834",
+      "kind": "hn_story",
+      "published_at": "2026-12-05T00:32:42Z",
+      "points": 818,
+      "comments": 440,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50768834",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551293%2Ccreated_at_i%3C%3D1797087293",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "50775641",
+      "kind": "hn_story",
+      "published_at": "2026-12-05T17:22:31Z",
+      "points": 1261,
+      "comments": 837,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50775641",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1765551294%2Ccreated_at_i%3C%3D1797087294",
+      "collected_at": "2026-12-12T14:54:54Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:openai/OpenAI"
+      ]
+    }
+  ]
+}

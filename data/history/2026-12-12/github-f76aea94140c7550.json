@@ -1,0 +1,364 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-12",
+  "source": "github",
+  "scope": "github:deepseek/deepseek-ai/DeepSeek-V3/issues",
+  "collected_at": "2026-12-12T14:54:56Z",
+  "status": {
+    "source": "github",
+    "platform": "GitHub",
+    "dataset": "events",
+    "scope": "deepseek/deepseek-ai/DeepSeek-V3/issues",
+    "company_id": "deepseek",
+    "source_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues",
+    "attempted_at": "2026-12-12T14:54:56Z",
+    "last_success_at": "2026-12-12T14:54:56Z",
+    "status": "ok",
+    "count": 19,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "issue:deepseek-ai/DeepSeek-V3:1731",
+      "kind": "issue",
+      "number": 1731,
+      "published_at": "2026-10-28T08:33:24Z",
+      "state": "open",
+      "comments": 7,
+      "company_id": "deepseek",
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1731",
+      "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:56Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
+      ]
+    },
+    {
+      "id": "issue:deepseek-ai/DeepSeek-V3:1735",
+      "kind": "issue",
+      "number": 1735,
+      "published_at": "2026-10-30T23:16:32Z",
+      "state": "open",
+      "comments": 67,
+      "company_id": "deepseek",
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1735",
+      "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:56Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
+      ]
+    },
+    {
+      "id": "issue:deepseek-ai/DeepSeek-V3:1769",
+      "kind": "issue",
+      "number": 1769,
+      "published_at": "2026-11-13T18:01:21Z",
+      "state": "open",
+      "comments": 12,
+      "company_id": "deepseek",
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1769",
+      "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:56Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
+      ]
+    },
+    {
+      "id": "issue:deepseek-ai/DeepSeek-V3:1779",
+      "kind": "issue",
+      "number": 1779,
+      "published_at": "2026-11-19T13:10:38Z",
+      "state": "open",
+      "comments": 24,
+      "company_id": "deepseek",
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1779",
+      "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:56Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
+      ]
+    },
+    {
+      "id": "issue:deepseek-ai/DeepSeek-V3:1794",
+      "kind": "issue",
+      "number": 1794,
+      "published_at": "2026-11-27T06:09:37Z",
+      "state": "open",
+      "comments": 71,
+      "company_id": "deepseek",
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1794",
+      "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:56Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
+      ]
+    },
+    {
+      "id": "issue:deepseek-ai/DeepSeek-V3:1799",
+      "kind": "issue",
+      "number": 1799,
+      "published_at": "2026-11-29T06:41:40Z",
+      "state": "open",
+      "comments": 21,
+      "company_id": "deepseek",
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1799",
+      "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:56Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
+      ]
+    },
+    {
+      "id": "issue:deepseek-ai/DeepSeek-V3:1801",
+      "kind": "issue",
+      "number": 1801,
+      "published_at": "2026-12-02T11:11:04Z",
+      "state": "open",
+      "comments": 16,
+      "company_id": "deepseek",
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1801",
+      "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:56Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
+      ]
+    },
+    {
+      "id": "issue:deepseek-ai/DeepSeek-V3:1806",
+      "kind": "issue",
+      "number": 1806,
+      "published_at": "2026-12-04T22:56:37Z",
+      "state": "open",
+      "comments": 9,
+      "company_id": "deepseek",
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1806",
+      "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:56Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
+      ]
+    },
+    {
+      "id": "issue:deepseek-ai/DeepSeek-V3:1808",
+      "kind": "issue",
+      "number": 1808,
+      "published_at": "2026-12-05T15:20:11Z",
+      "state": "open",
+      "comments": 11,
+      "company_id": "deepseek",
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1808",
+      "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:56Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
+      ]
+    },
+    {
+      "id": "issue:deepseek-ai/DeepSeek-V3:1809",
+      "kind": "issue",
+      "number": 1809,
+      "published_at": "2026-12-06T06:12:21Z",
+      "state": "open",
+      "comments": 17,
+      "company_id": "deepseek",
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1809",
+      "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:56Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
+      ]
+    },
+    {
+      "id": "issue:deepseek-ai/DeepSeek-V3:1810",
+      "kind": "issue",
+      "number": 1810,
+      "published_at": "2026-12-06T09:15:17Z",
+      "state": "open",
+      "comments": 27,
+      "company_id": "deepseek",
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1810",
+      "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:56Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
+      ]
+    },
+    {
+      "id": "issue:deepseek-ai/DeepSeek-V3:1811",
+      "kind": "issue",
+      "number": 1811,
+      "published_at": "2026-12-07T22:20:59Z",
+      "state": "open",
+      "comments": 5,
+      "company_id": "deepseek",
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1811",
+      "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:56Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
+      ]
+    },
+    {
+      "id": "issue:deepseek-ai/DeepSeek-V3:1812",
+      "kind": "issue",
+      "number": 1812,
+      "published_at": "2026-12-09T09:50:35Z",
+      "state": "open",
+      "comments": 4,
+      "company_id": "deepseek",
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1812",
+      "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:56Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
+      ]
+    },
+    {
+      "id": "issue:deepseek-ai/DeepSeek-V3:1813",
+      "kind": "issue",
+      "number": 1813,
+      "published_at": "2026-12-10T01:43:34Z",
+      "state": "open",
+      "comments": 7,
+      "company_id": "deepseek",
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1813",
+      "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:56Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
+      ]
+    },
+    {
+      "id": "issue:deepseek-ai/DeepSeek-V3:1814",
+      "kind": "issue",
+      "number": 1814,
+      "published_at": "2026-12-10T17:24:10Z",
+      "state": "open",
+      "comments": 1,
+      "company_id": "deepseek",
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1814",
+      "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:56Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
+      ]
+    },
+    {
+      "id": "issue:deepseek-ai/DeepSeek-V3:1815",
+      "kind": "issue",
+      "number": 1815,
+      "published_at": "2026-12-11T04:43:40Z",
+      "state": "open",
+      "comments": 2,
+      "company_id": "deepseek",
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1815",
+      "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:56Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
+      ]
+    },
+    {
+      "id": "issue:deepseek-ai/DeepSeek-V3:1816",
+      "kind": "issue",
+      "number": 1816,
+      "published_at": "2026-12-11T16:41:06Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "deepseek",
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1816",
+      "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:56Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
+      ]
+    },
+    {
+      "id": "issue:deepseek-ai/DeepSeek-V3:1817",
+      "kind": "issue",
+      "number": 1817,
+      "published_at": "2026-12-11T16:57:27Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "deepseek",
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1817",
+      "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:56Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
+      ]
+    },
+    {
+      "id": "issue:deepseek-ai/DeepSeek-V3:1818",
+      "kind": "issue",
+      "number": 1818,
+      "published_at": "2026-12-11T17:04:57Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "deepseek",
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1818",
+      "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:56Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
+      ]
+    }
+  ]
+}

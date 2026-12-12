@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-12",
+  "source": "github",
+  "scope": "github:iflytek/iflytek/astron-agent/issues",
+  "collected_at": "2026-12-12T14:54:53Z",
+  "status": {
+    "source": "github",
+    "platform": "GitHub",
+    "dataset": "events",
+    "scope": "iflytek/iflytek/astron-agent/issues",
+    "company_id": "iflytek",
+    "source_url": "https://api.github.com/repos/iflytek/astron-agent/issues",
+    "attempted_at": "2026-12-12T14:54:53Z",
+    "last_success_at": "2026-12-12T14:54:53Z",
+    "status": "ok",
+    "count": 3,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "issue:iflytek/astron-agent:1899",
+      "kind": "issue",
+      "number": 1899,
+      "published_at": "2026-12-09T06:14:41Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "iflytek",
+      "repo": "iflytek/astron-agent",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/astron-agent/issues/1899",
+      "api_url": "https://api.github.com/repos/iflytek/astron-agent/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/iflytek/astron-agent/issues"
+      ]
+    },
+    {
+      "id": "issue:iflytek/astron-agent:1904",
+      "kind": "issue",
+      "number": 1904,
+      "published_at": "2026-12-10T10:02:16Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "iflytek",
+      "repo": "iflytek/astron-agent",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/astron-agent/issues/1904",
+      "api_url": "https://api.github.com/repos/iflytek/astron-agent/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/iflytek/astron-agent/issues"
+      ]
+    },
+    {
+      "id": "issue:iflytek/astron-agent:1908",
+      "kind": "issue",
+      "number": 1908,
+      "published_at": "2026-12-11T11:13:04Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "iflytek",
+      "repo": "iflytek/astron-agent",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/astron-agent/issues/1908",
+      "api_url": "https://api.github.com/repos/iflytek/astron-agent/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:53Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/iflytek/astron-agent/issues"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-12",
+  "source": "github",
+  "scope": "github:qwen/QwenLM/Qwen3/issues",
+  "collected_at": "2026-12-12T14:54:58Z",
+  "status": {
+    "source": "github",
+    "platform": "GitHub",
+    "dataset": "events",
+    "scope": "qwen/QwenLM/Qwen3/issues",
+    "company_id": "qwen",
+    "source_url": "https://api.github.com/repos/QwenLM/Qwen3/issues",
+    "attempted_at": "2026-12-12T14:54:58Z",
+    "last_success_at": "2026-12-12T14:54:58Z",
+    "status": "ok",
+    "count": 15,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "issue:QwenLM/Qwen3:1842",
+      "kind": "issue",
+      "number": 1842,
+      "published_at": "2026-04-17T03:12:32Z",
+      "state": "closed",
+      "comments": 1,
+      "company_id": "qwen",
+      "repo": "QwenLM/Qwen3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/QwenLM/Qwen3/issues/1842",
+      "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:58Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:qwen/QwenLM/Qwen3/issues"
+      ]
+    },
+    {
+      "id": "issue:QwenLM/Qwen3:1877",
+      "kind": "issue",
+      "number": 1877,
+      "published_at": "2026-07-08T10:46:11Z",
+      "state": "open",
+      "comments": 3,
+      "company_id": "qwen",
+      "repo": "QwenLM/Qwen3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/QwenLM/Qwen3/issues/1877",
+      "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:58Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:qwen/QwenLM/Qwen3/issues"
+      ]
+    },
+    {
+      "id": "issue:QwenLM/Qwen3:1891",
+      "kind": "issue",
+      "number": 1891,
+      "published_at": "2026-08-08T13:12:11Z",
+      "state": "open",
+      "comments": 3,
+      "company_id": "qwen",
+      "repo": "QwenLM/Qwen3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/QwenLM/Qwen3/issues/1891",
+      "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:58Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:qwen/QwenLM/Qwen3/issues"
+      ]
+    },
+    {
+      "id": "issue:QwenLM/Qwen3:1892",
+      "kind": "issue",
+      "number": 1892,
+      "published_at": "2026-08-09T09:09:46Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "qwen",
+      "repo": "QwenLM/Qwen3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/QwenLM/Qwen3/issues/1892",
+      "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:58Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:qwen/QwenLM/Qwen3/issues"
+      ]
+    },
+    {
+      "id": "issue:QwenLM/Qwen3:1894",
+      "kind": "issue",
+      "number": 1894,
+      "published_at": "2026-08-14T17:48:35Z",
+      "state": "open",
+      "comments": 2,
+      "company_id": "qwen",
+      "repo": "QwenLM/Qwen3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/QwenLM/Qwen3/issues/1894",
+      "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:58Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:qwen/QwenLM/Qwen3/issues"
+      ]
+    },
+    {
+      "id": "issue:QwenLM/Qwen3:1900",
+      "kind": "issue",
+      "number": 1900,
+      "published_at": "2026-08-20T18:50:06Z",
+      "state": "closed",
+      "comments": 1,
+      "company_id": "qwen",
+      "repo": "QwenLM/Qwen3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/QwenLM/Qwen3/issues/1900",
+      "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:58Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:qwen/QwenLM/Qwen3/issues"
+      ]
+    },
+    {
+      "id": "issue:QwenLM/Qwen3:1904",
+      "kind": "issue",
+      "number": 1904,
+      "published_at": "2026-08-26T03:13:14Z",
+      "state": "closed",
+      "comments": 0,
+      "company_id": "qwen",
+      "repo": "QwenLM/Qwen3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/QwenLM/Qwen3/issues/1904",
+      "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:58Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:qwen/QwenLM/Qwen3/issues"
+      ]
+    },
+    {
+      "id": "issue:QwenLM/Qwen3:1906",
+      "kind": "issue",
+      "number": 1906,
+      "published_at": "2026-08-28T12:15:34Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "qwen",
+      "repo": "QwenLM/Qwen3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/QwenLM/Qwen3/issues/1906",
+      "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:58Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:qwen/QwenLM/Qwen3/issues"
+      ]
+    },
+    {
+      "id": "issue:QwenLM/Qwen3:1921",
+      "kind": "issue",
+      "number": 1921,
+      "published_at": "2026-10-10T16:12:46Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "qwen",
+      "repo": "QwenLM/Qwen3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/QwenLM/Qwen3/issues/1921",
+      "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:58Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:qwen/QwenLM/Qwen3/issues"
+      ]
+    },
+    {
+      "id": "issue:QwenLM/Qwen3:1925",
+      "kind": "issue",
+      "number": 1925,
+      "published_at": "2026-10-31T03:03:31Z",
+      "state": "open",
+      "comments": 1,
+      "company_id": "qwen",
+      "repo": "QwenLM/Qwen3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/QwenLM/Qwen3/issues/1925",
+      "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:58Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:qwen/QwenLM/Qwen3/issues"
+      ]
+    },
+    {
+      "id": "issue:QwenLM/Qwen3:1932",
+      "kind": "issue",
+      "number": 1932,
+      "published_at": "2026-11-15T14:40:41Z",
+      "state": "open",
+      "comments": 2,
+      "company_id": "qwen",
+      "repo": "QwenLM/Qwen3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/QwenLM/Qwen3/issues/1932",
+      "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:58Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:qwen/QwenLM/Qwen3/issues"
+      ]
+    },
+    {
+      "id": "issue:QwenLM/Qwen3:1934",
+      "kind": "issue",
+      "number": 1934,
+      "published_at": "2026-11-18T15:52:53Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "qwen",
+      "repo": "QwenLM/Qwen3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/QwenLM/Qwen3/issues/1934",
+      "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:58Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:qwen/QwenLM/Qwen3/issues"
+      ]
+    },
+    {
+      "id": "issue:QwenLM/Qwen3:1935",
+      "kind": "issue",
+      "number": 1935,
+      "published_at": "2026-11-22T17:24:05Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "qwen",
+      "repo": "QwenLM/Qwen3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/QwenLM/Qwen3/issues/1935",
+      "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:58Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:qwen/QwenLM/Qwen3/issues"
+      ]
+    },
+    {
+      "id": "issue:QwenLM/Qwen3:1940",
+      "kind": "issue",
+      "number": 1940,
+      "published_at": "2026-11-26T19:28:17Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "qwen",
+      "repo": "QwenLM/Qwen3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/QwenLM/Qwen3/issues/1940",
+      "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:58Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:qwen/QwenLM/Qwen3/issues"
+      ]
+    },
+    {
+      "id": "issue:QwenLM/Qwen3:1941",
+      "kind": "issue",
+      "number": 1941,
+      "published_at": "2026-11-27T12:36:33Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "qwen",
+      "repo": "QwenLM/Qwen3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/QwenLM/Qwen3/issues/1941",
+      "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-12T14:54:58Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:qwen/QwenLM/Qwen3/issues"
+      ]
+    }
+  ]
+}

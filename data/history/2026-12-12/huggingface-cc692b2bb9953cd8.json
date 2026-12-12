@@ -1,0 +1,1224 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-12",
+  "source": "huggingface",
+  "scope": "huggingface:deepseek/deepseek-ai",
+  "collected_at": "2026-12-12T14:54:48Z",
+  "status": {
+    "source": "huggingface",
+    "platform": "Hugging Face",
+    "dataset": "ecosystem",
+    "scope": "deepseek/deepseek-ai",
+    "company_id": "deepseek",
+    "source_url": "https://huggingface.co/api/models?author=deepseek-ai",
+    "attempted_at": "2026-12-12T14:54:48Z",
+    "last_success_at": "2026-12-12T14:54:48Z",
+    "status": "ok",
+    "count": 40,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 66071,
+      "likes": 689,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_v2",
+        "text-generation",
+        "conversational",
+        "custom_code",
+        "arxiv:2401.06066",
+        "license:other",
+        "eval-results",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-OCR",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 2037835,
+      "likes": 3355,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_vl_v2",
+        "feature-extraction",
+        "deepseek",
+        "vision-language",
+        "ocr",
+        "custom_code",
+        "image-text-to-text",
+        "multilingual",
+        "arxiv:2510.18234",
+        "license:mit",
+        "eval-results",
+        "deploy:sagemaker",
+        "region:us"
+      ],
+      "pipeline_tag": "image-text-to-text",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-OCR",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-OCR-2",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 108631,
+      "likes": 1139,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_vl_v2",
+        "feature-extraction",
+        "deepseek",
+        "vision-language",
+        "ocr",
+        "custom_code",
+        "image-text-to-text",
+        "multilingual",
+        "arxiv:2601.20552",
+        "arxiv:2510.18234",
+        "license:apache-2.0",
+        "eval-results",
+        "region:us"
+      ],
+      "pipeline_tag": "image-text-to-text",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-OCR-2",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-Prover-V2-7B",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 8760,
+      "likes": 150,
+      "tags": [
+        "safetensors",
+        "llama",
+        "region:us"
+      ],
+      "pipeline_tag": null,
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-Prover-V2-7B",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-R1",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 2063537,
+      "likes": 13721,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_v3",
+        "text-generation",
+        "conversational",
+        "custom_code",
+        "arxiv:2501.12948",
+        "license:mit",
+        "eval-results",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "fp8",
+        "deploy:sagemaker",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-R1-0528",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 149159,
+      "likes": 2459,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_v3",
+        "text-generation",
+        "conversational",
+        "custom_code",
+        "arxiv:2501.12948",
+        "license:mit",
+        "eval-results",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "fp8",
+        "deploy:sagemaker",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-0528",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 430844,
+      "likes": 1103,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "qwen3",
+        "text-generation",
+        "conversational",
+        "arxiv:2501.12948",
+        "license:mit",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-R1-Distill-Llama-70B",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 15164,
+      "likes": 814,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "llama",
+        "text-generation",
+        "conversational",
+        "arxiv:2501.12948",
+        "license:mit",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "deploy:sagemaker",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-70B",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 59667,
+      "likes": 892,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "llama",
+        "text-generation",
+        "conversational",
+        "arxiv:2501.12948",
+        "license:mit",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "deploy:sagemaker",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 481757,
+      "likes": 1639,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "qwen2",
+        "text-generation",
+        "conversational",
+        "arxiv:2501.12948",
+        "license:mit",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "deploy:sagemaker",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 55370,
+      "likes": 721,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "qwen2",
+        "text-generation",
+        "conversational",
+        "arxiv:2501.12948",
+        "license:mit",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "deploy:sagemaker",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 692955,
+      "likes": 1655,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "qwen2",
+        "text-generation",
+        "conversational",
+        "arxiv:2501.12948",
+        "license:mit",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "deploy:sagemaker",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 264948,
+      "likes": 938,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "qwen2",
+        "text-generation",
+        "conversational",
+        "arxiv:2501.12948",
+        "license:mit",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "deploy:sagemaker",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V2-Chat",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 30818,
+      "likes": 461,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_v2",
+        "text-generation",
+        "conversational",
+        "custom_code",
+        "arxiv:2405.04434",
+        "arxiv:2311.18743",
+        "license:other",
+        "eval-results",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V2-Chat",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V2-Lite",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 105626,
+      "likes": 191,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_v2",
+        "text-generation",
+        "conversational",
+        "custom_code",
+        "arxiv:2405.04434",
+        "license:other",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V2-Lite-Chat",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 152789,
+      "likes": 145,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_v2",
+        "text-generation",
+        "conversational",
+        "custom_code",
+        "arxiv:2405.04434",
+        "license:other",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V3",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 1065343,
+      "likes": 4092,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_v3",
+        "text-generation",
+        "conversational",
+        "custom_code",
+        "arxiv:2412.19437",
+        "eval-results",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "fp8",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V3",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V3-0324",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 122688,
+      "likes": 3145,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_v3",
+        "text-generation",
+        "conversational",
+        "custom_code",
+        "arxiv:2412.19437",
+        "license:mit",
+        "eval-results",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "fp8",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V3-0324",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V3.1",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 453688,
+      "likes": 836,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_v3",
+        "text-generation",
+        "conversational",
+        "custom_code",
+        "arxiv:2412.19437",
+        "base_model:deepseek-ai/DeepSeek-V3.1-Base",
+        "base_model:quantized:deepseek-ai/DeepSeek-V3.1-Base",
+        "license:mit",
+        "eval-results",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "fp8",
+        "deploy:sagemaker",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.1",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V3.2",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 15005793,
+      "likes": 1535,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_v32",
+        "text-generation",
+        "base_model:deepseek-ai/DeepSeek-V3.2-Exp-Base",
+        "base_model:finetune:deepseek-ai/DeepSeek-V3.2-Exp-Base",
+        "license:mit",
+        "eval-results",
+        "endpoints_compatible",
+        "fp8",
+        "deploy:sagemaker",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V3.2-Exp",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 76118,
+      "likes": 1004,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_v32",
+        "text-generation",
+        "conversational",
+        "base_model:deepseek-ai/DeepSeek-V3.2-Exp-Base",
+        "base_model:finetune:deepseek-ai/DeepSeek-V3.2-Exp-Base",
+        "license:mit",
+        "eval-results",
+        "endpoints_compatible",
+        "fp8",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4-Flash",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 629325,
+      "likes": 2354,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_v4",
+        "text-generation",
+        "arxiv:2606.19348",
+        "license:mit",
+        "eval-results",
+        "endpoints_compatible",
+        "8-bit",
+        "fp8",
+        "deploy:azure",
+        "deploy:sagemaker",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 831334,
+      "likes": 3988,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_v4",
+        "text-generation",
+        "arxiv:2606.19348",
+        "license:mit",
+        "eval-results",
+        "endpoints_compatible",
+        "8-bit",
+        "fp8",
+        "deploy:azure",
+        "deploy:sagemaker",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4-Flash-DSpark",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 161720,
+      "likes": 283,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_v4",
+        "text-generation",
+        "arxiv:2606.19348",
+        "license:mit",
+        "endpoints_compatible",
+        "8-bit",
+        "fp8",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-DSpark",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 26037,
+      "likes": 904,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_v4",
+        "text-generation",
+        "image-text-to-text",
+        "license:mit",
+        "eval-results",
+        "endpoints_compatible",
+        "8-bit",
+        "fp8",
+        "region:us"
+      ],
+      "pipeline_tag": "image-text-to-text",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4-Pro",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 190658,
+      "likes": 5651,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_v4",
+        "text-generation",
+        "arxiv:2606.19348",
+        "license:mit",
+        "eval-results",
+        "endpoints_compatible",
+        "8-bit",
+        "fp8",
+        "deploy:sagemaker",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 40668,
+      "likes": 884,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_v4",
+        "text-generation",
+        "arxiv:2606.19348",
+        "license:mit",
+        "eval-results",
+        "endpoints_compatible",
+        "8-bit",
+        "fp8",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 490610,
+      "likes": 4987,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_v41",
+        "text-generation",
+        "image-text-to-text",
+        "conversational",
+        "license:mit",
+        "eval-results",
+        "endpoints_compatible",
+        "8-bit",
+        "fp8",
+        "deploy:azure",
+        "deploy:sagemaker",
+        "region:us"
+      ],
+      "pipeline_tag": "image-text-to-text",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 518594,
+      "likes": 5832,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_v41",
+        "text-generation",
+        "image-text-to-text",
+        "conversational",
+        "license:mit",
+        "eval-results",
+        "endpoints_compatible",
+        "8-bit",
+        "fp8",
+        "deploy:azure",
+        "deploy:sagemaker",
+        "region:us"
+      ],
+      "pipeline_tag": "image-text-to-text",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/deepseek-coder-1.3b-base",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 16461,
+      "likes": 118,
+      "tags": [
+        "transformers",
+        "pytorch",
+        "llama",
+        "text-generation",
+        "license:other",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/deepseek-coder-1.3b-base",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/deepseek-coder-1.3b-instruct",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 39847,
+      "likes": 196,
+      "tags": [
+        "transformers",
+        "pytorch",
+        "safetensors",
+        "llama",
+        "text-generation",
+        "conversational",
+        "license:other",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/deepseek-coder-1.3b-instruct",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/deepseek-coder-6.7b-base",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 34012,
+      "likes": 129,
+      "tags": [
+        "transformers",
+        "pytorch",
+        "safetensors",
+        "llama",
+        "text-generation",
+        "license:other",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/deepseek-coder-6.7b-base",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 53987,
+      "likes": 525,
+      "tags": [
+        "transformers",
+        "pytorch",
+        "safetensors",
+        "llama",
+        "text-generation",
+        "conversational",
+        "license:other",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "deploy:azure",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/deepseek-coder-6.7b-instruct",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/deepseek-coder-7b-instruct-v1.5",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 9366,
+      "likes": 167,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "llama",
+        "text-generation",
+        "conversational",
+        "license:other",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "deploy:azure",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/deepseek-coder-7b-instruct-v1.5",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/deepseek-llm-67b-base",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 10671,
+      "likes": 134,
+      "tags": [
+        "transformers",
+        "pytorch",
+        "llama",
+        "text-generation",
+        "license:other",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "deploy:azure",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/deepseek-llm-67b-base",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/deepseek-llm-7b-base",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 30166,
+      "likes": 154,
+      "tags": [
+        "transformers",
+        "pytorch",
+        "llama",
+        "text-generation",
+        "license:other",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/deepseek-llm-7b-base",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/deepseek-llm-7b-chat",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 15748,
+      "likes": 232,
+      "tags": [
+        "transformers",
+        "pytorch",
+        "llama",
+        "text-generation",
+        "conversational",
+        "license:other",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "deploy:azure",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/deepseek-llm-7b-chat",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/deepseek-moe-16b-chat",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 12702,
+      "likes": 162,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek",
+        "text-generation",
+        "conversational",
+        "custom_code",
+        "arxiv:2401.06066",
+        "license:other",
+        "region:us"
+      ],
+      "pipeline_tag": "text-generation",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/deepseek-moe-16b-chat",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/deepseek-vl2-tiny",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 29759,
+      "likes": 256,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deepseek_vl_v2",
+        "image-text-to-text",
+        "arxiv:2412.10302",
+        "license:other",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "pipeline_tag": "image-text-to-text",
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/deepseek-vl2-tiny",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    },
+    {
+      "id": "deepseek-ai/dspark_qwen3_8b_block7",
+      "kind": "hf_model",
+      "company_id": "deepseek",
+      "account": "deepseek-ai",
+      "downloads_30d": 8363,
+      "likes": 23,
+      "tags": [
+        "safetensors",
+        "qwen3",
+        "region:us"
+      ],
+      "pipeline_tag": null,
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/dspark_qwen3_8b_block7",
+      "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-12T14:54:48Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:deepseek/deepseek-ai"
+      ]
+    }
+  ]
+}
