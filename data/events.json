@@ -13,7 +13,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/MiniMax-AI/MiniMax-M2/issues/100",
       "api_url": "https://api.github.com/repos/MiniMax-AI/MiniMax-M2/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:03Z",
+      "collected_at": "2026-12-14T14:29:30Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:minimax/MiniMax-AI/MiniMax-M2/issues"
@@ -31,7 +31,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/MiniMax-AI/MiniMax-M2/issues/102",
       "api_url": "https://api.github.com/repos/MiniMax-AI/MiniMax-M2/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:03Z",
+      "collected_at": "2026-12-14T14:29:30Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:minimax/MiniMax-AI/MiniMax-M2/issues"
@@ -49,7 +49,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/MiniMax-AI/MiniMax-M2/issues/112",
       "api_url": "https://api.github.com/repos/MiniMax-AI/MiniMax-M2/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:03Z",
+      "collected_at": "2026-12-14T14:29:30Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:minimax/MiniMax-AI/MiniMax-M2/issues"
@@ -67,7 +67,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/MiniMax-AI/MiniMax-M2/issues/119",
       "api_url": "https://api.github.com/repos/MiniMax-AI/MiniMax-M2/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:03Z",
+      "collected_at": "2026-12-14T14:29:30Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:minimax/MiniMax-AI/MiniMax-M2/issues"
@@ -85,7 +85,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/MiniMax-AI/MiniMax-M2/issues/121",
       "api_url": "https://api.github.com/repos/MiniMax-AI/MiniMax-M2/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:03Z",
+      "collected_at": "2026-12-14T14:29:30Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:minimax/MiniMax-AI/MiniMax-M2/issues"
@@ -103,7 +103,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/MiniMax-AI/MiniMax-M2/issues/127",
       "api_url": "https://api.github.com/repos/MiniMax-AI/MiniMax-M2/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:03Z",
+      "collected_at": "2026-12-14T14:29:30Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:minimax/MiniMax-AI/MiniMax-M2/issues"
@@ -121,7 +121,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/MiniMax-AI/MiniMax-M2/issues/128",
       "api_url": "https://api.github.com/repos/MiniMax-AI/MiniMax-M2/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:03Z",
+      "collected_at": "2026-12-14T14:29:30Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:minimax/MiniMax-AI/MiniMax-M2/issues"
@@ -139,7 +139,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/MiniMax-AI/MiniMax-M2/issues/129",
       "api_url": "https://api.github.com/repos/MiniMax-AI/MiniMax-M2/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:03Z",
+      "collected_at": "2026-12-14T14:29:30Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:minimax/MiniMax-AI/MiniMax-M2/issues"
@@ -157,7 +157,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/MiniMax-AI/MiniMax-M2/issues/130",
       "api_url": "https://api.github.com/repos/MiniMax-AI/MiniMax-M2/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:03Z",
+      "collected_at": "2026-12-14T14:29:30Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:minimax/MiniMax-AI/MiniMax-M2/issues"
@@ -175,7 +175,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/MiniMax-AI/MiniMax-M2/issues/132",
       "api_url": "https://api.github.com/repos/MiniMax-AI/MiniMax-M2/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:03Z",
+      "collected_at": "2026-12-14T14:29:30Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:minimax/MiniMax-AI/MiniMax-M2/issues"
@@ -193,7 +193,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/MiniMax-AI/MiniMax-M2/issues/133",
       "api_url": "https://api.github.com/repos/MiniMax-AI/MiniMax-M2/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:03Z",
+      "collected_at": "2026-12-14T14:29:30Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:minimax/MiniMax-AI/MiniMax-M2/issues"
@@ -211,7 +211,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/MiniMax-AI/MiniMax-M2/issues/134",
       "api_url": "https://api.github.com/repos/MiniMax-AI/MiniMax-M2/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:03Z",
+      "collected_at": "2026-12-14T14:29:30Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:minimax/MiniMax-AI/MiniMax-M2/issues"
@@ -229,7 +229,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/MiniMax-AI/MiniMax-M2/issues/136",
       "api_url": "https://api.github.com/repos/MiniMax-AI/MiniMax-M2/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:03Z",
+      "collected_at": "2026-12-14T14:29:30Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:minimax/MiniMax-AI/MiniMax-M2/issues"
@@ -247,7 +247,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/MiniMax-AI/MiniMax-M2/issues/137",
       "api_url": "https://api.github.com/repos/MiniMax-AI/MiniMax-M2/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:03Z",
+      "collected_at": "2026-12-14T14:29:30Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:minimax/MiniMax-AI/MiniMax-M2/issues"
@@ -265,7 +265,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/MiniMax-AI/MiniMax-M2/issues/55",
       "api_url": "https://api.github.com/repos/MiniMax-AI/MiniMax-M2/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:03Z",
+      "collected_at": "2026-12-14T14:29:30Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:minimax/MiniMax-AI/MiniMax-M2/issues"
@@ -283,7 +283,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/MiniMax-AI/MiniMax-M2/issues/56",
       "api_url": "https://api.github.com/repos/MiniMax-AI/MiniMax-M2/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:03Z",
+      "collected_at": "2026-12-14T14:29:30Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:minimax/MiniMax-AI/MiniMax-M2/issues"
@@ -301,7 +301,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/MiniMax-AI/MiniMax-M2/issues/73",
       "api_url": "https://api.github.com/repos/MiniMax-AI/MiniMax-M2/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:03Z",
+      "collected_at": "2026-12-14T14:29:30Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:minimax/MiniMax-AI/MiniMax-M2/issues"
@@ -319,7 +319,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/MiniMax-AI/MiniMax-M2/issues/76",
       "api_url": "https://api.github.com/repos/MiniMax-AI/MiniMax-M2/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:03Z",
+      "collected_at": "2026-12-14T14:29:30Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:minimax/MiniMax-AI/MiniMax-M2/issues"
@@ -337,7 +337,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/MiniMax-AI/MiniMax-M2/issues/97",
       "api_url": "https://api.github.com/repos/MiniMax-AI/MiniMax-M2/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:03Z",
+      "collected_at": "2026-12-14T14:29:30Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:minimax/MiniMax-AI/MiniMax-M2/issues"
@@ -355,7 +355,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/QwenLM/Qwen3/issues/1842",
       "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:00Z",
+      "collected_at": "2026-12-14T14:29:27Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:qwen/QwenLM/Qwen3/issues"
@@ -373,7 +373,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/QwenLM/Qwen3/issues/1877",
       "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:00Z",
+      "collected_at": "2026-12-14T14:29:27Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:qwen/QwenLM/Qwen3/issues"
@@ -391,7 +391,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/QwenLM/Qwen3/issues/1891",
       "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:00Z",
+      "collected_at": "2026-12-14T14:29:27Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:qwen/QwenLM/Qwen3/issues"
@@ -409,7 +409,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/QwenLM/Qwen3/issues/1892",
       "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:00Z",
+      "collected_at": "2026-12-14T14:29:27Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:qwen/QwenLM/Qwen3/issues"
@@ -427,7 +427,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/QwenLM/Qwen3/issues/1894",
       "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:00Z",
+      "collected_at": "2026-12-14T14:29:27Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:qwen/QwenLM/Qwen3/issues"
@@ -445,7 +445,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/QwenLM/Qwen3/issues/1900",
       "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:00Z",
+      "collected_at": "2026-12-14T14:29:27Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:qwen/QwenLM/Qwen3/issues"
@@ -463,7 +463,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/QwenLM/Qwen3/issues/1904",
       "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:00Z",
+      "collected_at": "2026-12-14T14:29:27Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:qwen/QwenLM/Qwen3/issues"
@@ -481,7 +481,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/QwenLM/Qwen3/issues/1906",
       "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:00Z",
+      "collected_at": "2026-12-14T14:29:27Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:qwen/QwenLM/Qwen3/issues"
@@ -499,7 +499,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/QwenLM/Qwen3/issues/1921",
       "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:00Z",
+      "collected_at": "2026-12-14T14:29:27Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:qwen/QwenLM/Qwen3/issues"
@@ -517,7 +517,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/QwenLM/Qwen3/issues/1925",
       "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:00Z",
+      "collected_at": "2026-12-14T14:29:27Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:qwen/QwenLM/Qwen3/issues"
@@ -535,7 +535,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/QwenLM/Qwen3/issues/1932",
       "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:00Z",
+      "collected_at": "2026-12-14T14:29:27Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:qwen/QwenLM/Qwen3/issues"
@@ -553,7 +553,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/QwenLM/Qwen3/issues/1934",
       "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:00Z",
+      "collected_at": "2026-12-14T14:29:27Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:qwen/QwenLM/Qwen3/issues"
@@ -571,7 +571,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/QwenLM/Qwen3/issues/1935",
       "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:00Z",
+      "collected_at": "2026-12-14T14:29:27Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:qwen/QwenLM/Qwen3/issues"
@@ -589,7 +589,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/QwenLM/Qwen3/issues/1940",
       "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:00Z",
+      "collected_at": "2026-12-14T14:29:27Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:qwen/QwenLM/Qwen3/issues"
@@ -607,7 +607,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/QwenLM/Qwen3/issues/1941",
       "api_url": "https://api.github.com/repos/QwenLM/Qwen3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:00Z",
+      "collected_at": "2026-12-14T14:29:27Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:qwen/QwenLM/Qwen3/issues"
@@ -625,7 +625,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/XHToken/Spark-X2.6/issues/13",
       "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:53Z",
+      "collected_at": "2026-12-14T14:29:20Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/XHToken/Spark-X2.6/issues"
@@ -643,7 +643,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/XHToken/Spark-X2.6/issues/14",
       "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:53Z",
+      "collected_at": "2026-12-14T14:29:20Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/XHToken/Spark-X2.6/issues"
@@ -661,7 +661,25 @@
       "platform": "GitHub",
       "source_url": "https://github.com/XHToken/Spark-X2.6/issues/16",
       "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:53Z",
+      "collected_at": "2026-12-14T14:29:20Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/XHToken/Spark-X2.6/issues"
+      ]
+    },
+    {
+      "id": "issue:XHToken/Spark-X2.6:17",
+      "kind": "issue",
+      "number": 17,
+      "published_at": "2026-10-29T05:28:32Z",
+      "state": "open",
+      "comments": 1,
+      "company_id": "iflytek",
+      "repo": "XHToken/Spark-X2.6",
+      "platform": "GitHub",
+      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/17",
+      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-14T14:29:20Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/XHToken/Spark-X2.6/issues"
@@ -679,7 +697,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/XHToken/Spark-X2.6/issues/18",
       "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:53Z",
+      "collected_at": "2026-12-14T14:29:20Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/XHToken/Spark-X2.6/issues"
@@ -697,7 +715,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/XHToken/Spark-X2.6/issues/19",
       "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:53Z",
+      "collected_at": "2026-12-14T14:29:20Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/XHToken/Spark-X2.6/issues"
@@ -715,7 +733,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/XHToken/Spark-X2.6/issues/2",
       "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:53Z",
+      "collected_at": "2026-12-14T14:29:20Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/XHToken/Spark-X2.6/issues"
@@ -733,25 +751,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/XHToken/Spark-X2.6/issues/20",
       "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:53Z",
-      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
-      "scopes": [
-        "github:iflytek/XHToken/Spark-X2.6/issues"
-      ]
-    },
-    {
-      "id": "issue:XHToken/Spark-X2.6:22",
-      "kind": "issue",
-      "number": 22,
-      "published_at": "2026-10-29T05:29:27Z",
-      "state": "open",
-      "comments": 0,
-      "company_id": "iflytek",
-      "repo": "XHToken/Spark-X2.6",
-      "platform": "GitHub",
-      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/22",
-      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:53Z",
+      "collected_at": "2026-12-14T14:29:20Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/XHToken/Spark-X2.6/issues"
@@ -769,43 +769,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/XHToken/Spark-X2.6/issues/23",
       "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:53Z",
-      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
-      "scopes": [
-        "github:iflytek/XHToken/Spark-X2.6/issues"
-      ]
-    },
-    {
-      "id": "issue:XHToken/Spark-X2.6:24",
-      "kind": "issue",
-      "number": 24,
-      "published_at": "2026-10-29T05:29:49Z",
-      "state": "open",
-      "comments": 0,
-      "company_id": "iflytek",
-      "repo": "XHToken/Spark-X2.6",
-      "platform": "GitHub",
-      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/24",
-      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:53Z",
-      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
-      "scopes": [
-        "github:iflytek/XHToken/Spark-X2.6/issues"
-      ]
-    },
-    {
-      "id": "issue:XHToken/Spark-X2.6:25",
-      "kind": "issue",
-      "number": 25,
-      "published_at": "2026-10-29T05:30:01Z",
-      "state": "open",
-      "comments": 0,
-      "company_id": "iflytek",
-      "repo": "XHToken/Spark-X2.6",
-      "platform": "GitHub",
-      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/25",
-      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:53Z",
+      "collected_at": "2026-12-14T14:29:20Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/XHToken/Spark-X2.6/issues"
@@ -823,7 +787,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/XHToken/Spark-X2.6/issues/26",
       "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:53Z",
+      "collected_at": "2026-12-14T14:29:20Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/XHToken/Spark-X2.6/issues"
@@ -841,7 +805,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/XHToken/Spark-X2.6/issues/27",
       "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:53Z",
+      "collected_at": "2026-12-14T14:29:20Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/XHToken/Spark-X2.6/issues"
@@ -859,7 +823,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/XHToken/Spark-X2.6/issues/28",
       "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:53Z",
+      "collected_at": "2026-12-14T14:29:20Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/XHToken/Spark-X2.6/issues"
@@ -877,7 +841,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/XHToken/Spark-X2.6/issues/31",
       "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:53Z",
+      "collected_at": "2026-12-14T14:29:20Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/XHToken/Spark-X2.6/issues"
@@ -895,7 +859,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/XHToken/Spark-X2.6/issues/32",
       "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:53Z",
+      "collected_at": "2026-12-14T14:29:20Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/XHToken/Spark-X2.6/issues"
@@ -913,7 +877,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/XHToken/Spark-X2.6/issues/34",
       "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:53Z",
+      "collected_at": "2026-12-14T14:29:20Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/XHToken/Spark-X2.6/issues"
@@ -931,7 +895,43 @@
       "platform": "GitHub",
       "source_url": "https://github.com/XHToken/Spark-X2.6/issues/36",
       "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:53Z",
+      "collected_at": "2026-12-14T14:29:20Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/XHToken/Spark-X2.6/issues"
+      ]
+    },
+    {
+      "id": "issue:XHToken/Spark-X2.6:37",
+      "kind": "issue",
+      "number": 37,
+      "published_at": "2026-12-13T13:43:11Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "iflytek",
+      "repo": "XHToken/Spark-X2.6",
+      "platform": "GitHub",
+      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/37",
+      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-14T14:29:20Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/XHToken/Spark-X2.6/issues"
+      ]
+    },
+    {
+      "id": "issue:XHToken/Spark-X2.6:38",
+      "kind": "issue",
+      "number": 38,
+      "published_at": "2026-12-14T09:04:25Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "iflytek",
+      "repo": "XHToken/Spark-X2.6",
+      "platform": "GitHub",
+      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/38",
+      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-14T14:29:20Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/XHToken/Spark-X2.6/issues"
@@ -949,7 +949,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/XHToken/Spark-X2.6/issues/5",
       "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:53Z",
+      "collected_at": "2026-12-14T14:29:20Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/XHToken/Spark-X2.6/issues"
@@ -967,64 +967,10 @@
       "platform": "GitHub",
       "source_url": "https://github.com/XHToken/Spark-X2.6/issues/6",
       "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:53Z",
+      "collected_at": "2026-12-14T14:29:20Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/XHToken/Spark-X2.6/issues"
-      ]
-    },
-    {
-      "id": "issue:anthropics/anthropic-sdk-python:1889",
-      "kind": "issue",
-      "number": 1889,
-      "published_at": "2026-08-26T23:55:06Z",
-      "state": "closed",
-      "comments": 2,
-      "company_id": "anthropic",
-      "repo": "anthropics/anthropic-sdk-python",
-      "platform": "GitHub",
-      "source_url": "https://github.com/anthropics/anthropic-sdk-python/issues/1889",
-      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:07Z",
-      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
-      "scopes": [
-        "github:anthropic/anthropics/anthropic-sdk-python/issues"
-      ]
-    },
-    {
-      "id": "issue:anthropics/anthropic-sdk-python:1911",
-      "kind": "issue",
-      "number": 1911,
-      "published_at": "2026-09-04T20:20:02Z",
-      "state": "closed",
-      "comments": 0,
-      "company_id": "anthropic",
-      "repo": "anthropics/anthropic-sdk-python",
-      "platform": "GitHub",
-      "source_url": "https://github.com/anthropics/anthropic-sdk-python/issues/1911",
-      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:07Z",
-      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
-      "scopes": [
-        "github:anthropic/anthropics/anthropic-sdk-python/issues"
-      ]
-    },
-    {
-      "id": "issue:anthropics/anthropic-sdk-python:1928",
-      "kind": "issue",
-      "number": 1928,
-      "published_at": "2026-09-11T17:13:18Z",
-      "state": "closed",
-      "comments": 2,
-      "company_id": "anthropic",
-      "repo": "anthropics/anthropic-sdk-python",
-      "platform": "GitHub",
-      "source_url": "https://github.com/anthropics/anthropic-sdk-python/issues/1928",
-      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:07Z",
-      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
-      "scopes": [
-        "github:anthropic/anthropics/anthropic-sdk-python/issues"
       ]
     },
     {
@@ -1039,43 +985,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/issues/1960",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:07Z",
-      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
-      "scopes": [
-        "github:anthropic/anthropics/anthropic-sdk-python/issues"
-      ]
-    },
-    {
-      "id": "issue:anthropics/anthropic-sdk-python:1975",
-      "kind": "issue",
-      "number": 1975,
-      "published_at": "2026-10-05T10:24:30Z",
-      "state": "closed",
-      "comments": 3,
-      "company_id": "anthropic",
-      "repo": "anthropics/anthropic-sdk-python",
-      "platform": "GitHub",
-      "source_url": "https://github.com/anthropics/anthropic-sdk-python/issues/1975",
-      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:07Z",
-      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
-      "scopes": [
-        "github:anthropic/anthropics/anthropic-sdk-python/issues"
-      ]
-    },
-    {
-      "id": "issue:anthropics/anthropic-sdk-python:2018",
-      "kind": "issue",
-      "number": 2018,
-      "published_at": "2026-10-12T13:52:07Z",
-      "state": "open",
-      "comments": 2,
-      "company_id": "anthropic",
-      "repo": "anthropics/anthropic-sdk-python",
-      "platform": "GitHub",
-      "source_url": "https://github.com/anthropics/anthropic-sdk-python/issues/2018",
-      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:07Z",
+      "collected_at": "2026-12-14T14:29:34Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/issues"
@@ -1093,61 +1003,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/issues/2026",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:07Z",
-      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
-      "scopes": [
-        "github:anthropic/anthropics/anthropic-sdk-python/issues"
-      ]
-    },
-    {
-      "id": "issue:anthropics/anthropic-sdk-python:2027",
-      "kind": "issue",
-      "number": 2027,
-      "published_at": "2026-10-19T17:23:34Z",
-      "state": "closed",
-      "comments": 2,
-      "company_id": "anthropic",
-      "repo": "anthropics/anthropic-sdk-python",
-      "platform": "GitHub",
-      "source_url": "https://github.com/anthropics/anthropic-sdk-python/issues/2027",
-      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:07Z",
-      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
-      "scopes": [
-        "github:anthropic/anthropics/anthropic-sdk-python/issues"
-      ]
-    },
-    {
-      "id": "issue:anthropics/anthropic-sdk-python:2126",
-      "kind": "issue",
-      "number": 2126,
-      "published_at": "2026-12-07T14:16:07Z",
-      "state": "closed",
-      "comments": 0,
-      "company_id": "anthropic",
-      "repo": "anthropics/anthropic-sdk-python",
-      "platform": "GitHub",
-      "source_url": "https://github.com/anthropics/anthropic-sdk-python/issues/2126",
-      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:07Z",
-      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
-      "scopes": [
-        "github:anthropic/anthropics/anthropic-sdk-python/issues"
-      ]
-    },
-    {
-      "id": "issue:anthropics/anthropic-sdk-python:2142",
-      "kind": "issue",
-      "number": 2142,
-      "published_at": "2026-12-10T22:59:42Z",
-      "state": "open",
-      "comments": 0,
-      "company_id": "anthropic",
-      "repo": "anthropics/anthropic-sdk-python",
-      "platform": "GitHub",
-      "source_url": "https://github.com/anthropics/anthropic-sdk-python/issues/2142",
-      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:07Z",
+      "collected_at": "2026-12-14T14:29:34Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/issues"
@@ -1165,7 +1021,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/issues/2143",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:07Z",
+      "collected_at": "2026-12-14T14:29:34Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/issues"
@@ -1183,7 +1039,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/issues/2144",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:07Z",
+      "collected_at": "2026-12-14T14:29:34Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/issues"
@@ -1201,7 +1057,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/issues/2146",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:07Z",
+      "collected_at": "2026-12-14T14:29:34Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/issues"
@@ -1219,7 +1075,25 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/issues/2148",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:36:07Z",
+      "collected_at": "2026-12-14T14:29:34Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/issues"
+      ]
+    },
+    {
+      "id": "issue:anthropics/anthropic-sdk-python:2154",
+      "kind": "issue",
+      "number": 2154,
+      "published_at": "2026-12-14T08:54:04Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/issues/2154",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-14T14:29:34Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/issues"
@@ -1237,7 +1111,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1735",
       "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:58Z",
+      "collected_at": "2026-12-14T14:29:25Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
@@ -1255,7 +1129,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1769",
       "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:58Z",
+      "collected_at": "2026-12-14T14:29:25Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
@@ -1267,13 +1141,13 @@
       "number": 1794,
       "published_at": "2026-11-27T06:09:37Z",
       "state": "open",
-      "comments": 82,
+      "comments": 89,
       "company_id": "deepseek",
       "repo": "deepseek-ai/DeepSeek-V3",
       "platform": "GitHub",
       "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1794",
       "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:58Z",
+      "collected_at": "2026-12-14T14:29:25Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
@@ -1285,13 +1159,13 @@
       "number": 1799,
       "published_at": "2026-11-29T06:41:40Z",
       "state": "open",
-      "comments": 23,
+      "comments": 24,
       "company_id": "deepseek",
       "repo": "deepseek-ai/DeepSeek-V3",
       "platform": "GitHub",
       "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1799",
       "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:58Z",
+      "collected_at": "2026-12-14T14:29:25Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
@@ -1309,7 +1183,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1801",
       "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:58Z",
+      "collected_at": "2026-12-14T14:29:25Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
@@ -1327,25 +1201,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1806",
       "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:58Z",
-      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
-      "scopes": [
-        "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
-      ]
-    },
-    {
-      "id": "issue:deepseek-ai/DeepSeek-V3:1808",
-      "kind": "issue",
-      "number": 1808,
-      "published_at": "2026-12-05T15:20:11Z",
-      "state": "open",
-      "comments": 11,
-      "company_id": "deepseek",
-      "repo": "deepseek-ai/DeepSeek-V3",
-      "platform": "GitHub",
-      "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1808",
-      "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:58Z",
+      "collected_at": "2026-12-14T14:29:25Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
@@ -1357,13 +1213,13 @@
       "number": 1809,
       "published_at": "2026-12-06T06:12:21Z",
       "state": "open",
-      "comments": 19,
+      "comments": 20,
       "company_id": "deepseek",
       "repo": "deepseek-ai/DeepSeek-V3",
       "platform": "GitHub",
       "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1809",
       "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:58Z",
+      "collected_at": "2026-12-14T14:29:25Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
@@ -1375,31 +1231,13 @@
       "number": 1810,
       "published_at": "2026-12-06T09:15:17Z",
       "state": "open",
-      "comments": 49,
+      "comments": 51,
       "company_id": "deepseek",
       "repo": "deepseek-ai/DeepSeek-V3",
       "platform": "GitHub",
       "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1810",
       "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:58Z",
-      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
-      "scopes": [
-        "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
-      ]
-    },
-    {
-      "id": "issue:deepseek-ai/DeepSeek-V3:1811",
-      "kind": "issue",
-      "number": 1811,
-      "published_at": "2026-12-07T22:20:59Z",
-      "state": "open",
-      "comments": 5,
-      "company_id": "deepseek",
-      "repo": "deepseek-ai/DeepSeek-V3",
-      "platform": "GitHub",
-      "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1811",
-      "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:58Z",
+      "collected_at": "2026-12-14T14:29:25Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
@@ -1417,7 +1255,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1812",
       "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:58Z",
+      "collected_at": "2026-12-14T14:29:25Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
@@ -1435,7 +1273,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1813",
       "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:58Z",
+      "collected_at": "2026-12-14T14:29:25Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
@@ -1453,7 +1291,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1814",
       "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:58Z",
+      "collected_at": "2026-12-14T14:29:25Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
@@ -1471,7 +1309,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1815",
       "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:58Z",
+      "collected_at": "2026-12-14T14:29:25Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
@@ -1489,7 +1327,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1816",
       "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:58Z",
+      "collected_at": "2026-12-14T14:29:25Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
@@ -1507,7 +1345,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1817",
       "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:58Z",
+      "collected_at": "2026-12-14T14:29:25Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
@@ -1525,7 +1363,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1818",
       "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:58Z",
+      "collected_at": "2026-12-14T14:29:25Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
@@ -1543,7 +1381,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1820",
       "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:58Z",
+      "collected_at": "2026-12-14T14:29:25Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
@@ -1561,10 +1399,64 @@
       "platform": "GitHub",
       "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1821",
       "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:58Z",
+      "collected_at": "2026-12-14T14:29:25Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
+      ]
+    },
+    {
+      "id": "issue:deepseek-ai/DeepSeek-V3:1822",
+      "kind": "issue",
+      "number": 1822,
+      "published_at": "2026-12-13T23:34:03Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "deepseek",
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1822",
+      "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-14T14:29:25Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
+      ]
+    },
+    {
+      "id": "issue:deepseek-ai/DeepSeek-V3:1823",
+      "kind": "issue",
+      "number": 1823,
+      "published_at": "2026-12-14T14:08:18Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "deepseek",
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "platform": "GitHub",
+      "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1823",
+      "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-14T14:29:25Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:deepseek/deepseek-ai/DeepSeek-V3/issues"
+      ]
+    },
+    {
+      "id": "issue:iflytek/astron-agent:1820",
+      "kind": "issue",
+      "number": 1820,
+      "published_at": "2026-11-21T04:05:09Z",
+      "state": "open",
+      "comments": 2,
+      "company_id": "iflytek",
+      "repo": "iflytek/astron-agent",
+      "platform": "GitHub",
+      "source_url": "https://github.com/iflytek/astron-agent/issues/1820",
+      "api_url": "https://api.github.com/repos/iflytek/astron-agent/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-14T14:29:22Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/iflytek/astron-agent/issues"
       ]
     },
     {
@@ -1579,7 +1471,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/astron-agent/issues/1899",
       "api_url": "https://api.github.com/repos/iflytek/astron-agent/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:55Z",
+      "collected_at": "2026-12-14T14:29:22Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/iflytek/astron-agent/issues"
@@ -1597,7 +1489,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/astron-agent/issues/1904",
       "api_url": "https://api.github.com/repos/iflytek/astron-agent/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:55Z",
+      "collected_at": "2026-12-14T14:29:22Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/iflytek/astron-agent/issues"
@@ -1615,7 +1507,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/astron-agent/issues/1908",
       "api_url": "https://api.github.com/repos/iflytek/astron-agent/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:55Z",
+      "collected_at": "2026-12-14T14:29:22Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/iflytek/astron-agent/issues"
@@ -1633,7 +1525,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/spark-ai-python/issues/13",
       "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:51Z",
+      "collected_at": "2026-12-14T14:29:18Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/iflytek/spark-ai-python/issues"
@@ -1651,7 +1543,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/spark-ai-python/issues/30",
       "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:51Z",
+      "collected_at": "2026-12-14T14:29:18Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/iflytek/spark-ai-python/issues"
@@ -1669,7 +1561,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/spark-ai-python/issues/32",
       "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:51Z",
+      "collected_at": "2026-12-14T14:29:18Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/iflytek/spark-ai-python/issues"
@@ -1687,7 +1579,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/spark-ai-python/issues/35",
       "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:51Z",
+      "collected_at": "2026-12-14T14:29:18Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/iflytek/spark-ai-python/issues"
@@ -1705,7 +1597,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/spark-ai-python/issues/37",
       "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:51Z",
+      "collected_at": "2026-12-14T14:29:18Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/iflytek/spark-ai-python/issues"
@@ -1723,7 +1615,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/spark-ai-python/issues/47",
       "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:51Z",
+      "collected_at": "2026-12-14T14:29:18Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/iflytek/spark-ai-python/issues"
@@ -1741,7 +1633,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/spark-ai-python/issues/48",
       "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:51Z",
+      "collected_at": "2026-12-14T14:29:18Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/iflytek/spark-ai-python/issues"
@@ -1759,7 +1651,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/spark-ai-python/issues/49",
       "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:51Z",
+      "collected_at": "2026-12-14T14:29:18Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/iflytek/spark-ai-python/issues"
@@ -1777,7 +1669,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/spark-ai-python/issues/50",
       "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:51Z",
+      "collected_at": "2026-12-14T14:29:18Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/iflytek/spark-ai-python/issues"
@@ -1795,7 +1687,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/spark-ai-python/issues/52",
       "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:51Z",
+      "collected_at": "2026-12-14T14:29:18Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/iflytek/spark-ai-python/issues"
@@ -1813,7 +1705,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/spark-ai-python/issues/53",
       "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:51Z",
+      "collected_at": "2026-12-14T14:29:18Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/iflytek/spark-ai-python/issues"
@@ -1831,7 +1723,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/spark-ai-python/issues/54",
       "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:51Z",
+      "collected_at": "2026-12-14T14:29:18Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/iflytek/spark-ai-python/issues"
@@ -1849,7 +1741,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/spark-ai-python/issues/55",
       "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:51Z",
+      "collected_at": "2026-12-14T14:29:18Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/iflytek/spark-ai-python/issues"
@@ -1867,7 +1759,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/spark-ai-python/issues/56",
       "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:51Z",
+      "collected_at": "2026-12-14T14:29:18Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/iflytek/spark-ai-python/issues"
@@ -1885,7 +1777,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/spark-ai-python/issues/57",
       "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:51Z",
+      "collected_at": "2026-12-14T14:29:18Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/iflytek/spark-ai-python/issues"
@@ -1903,7 +1795,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/spark-ai-python/issues/58",
       "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:51Z",
+      "collected_at": "2026-12-14T14:29:18Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/iflytek/spark-ai-python/issues"
@@ -1921,7 +1813,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/spark-ai-python/issues/59",
       "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:51Z",
+      "collected_at": "2026-12-14T14:29:18Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/iflytek/spark-ai-python/issues"
@@ -1939,7 +1831,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/spark-ai-python/issues/61",
       "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/issues?per_page=20&state=all&sort=updated",
-      "collected_at": "2026-12-13T13:35:51Z",
+      "collected_at": "2026-12-14T14:29:18Z",
       "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
       "scopes": [
         "github:iflytek/iflytek/spark-ai-python/issues"
@@ -1956,7 +1848,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.1.0",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:08Z",
+      "collected_at": "2026-12-14T14:29:36Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/releases"
@@ -1973,7 +1865,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.2.0",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:08Z",
+      "collected_at": "2026-12-14T14:29:36Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/releases"
@@ -1990,7 +1882,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.3.0",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:08Z",
+      "collected_at": "2026-12-14T14:29:36Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/releases"
@@ -2007,7 +1899,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.4.0",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:08Z",
+      "collected_at": "2026-12-14T14:29:36Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/releases"
@@ -2024,7 +1916,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.5.0",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:08Z",
+      "collected_at": "2026-12-14T14:29:36Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/releases"
@@ -2041,7 +1933,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.6.0",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:08Z",
+      "collected_at": "2026-12-14T14:29:36Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/releases"
@@ -2058,7 +1950,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.7.0",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:08Z",
+      "collected_at": "2026-12-14T14:29:36Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/releases"
@@ -2075,7 +1967,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.8.0",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:08Z",
+      "collected_at": "2026-12-14T14:29:36Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/releases"
@@ -2092,7 +1984,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.9.0",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:08Z",
+      "collected_at": "2026-12-14T14:29:36Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/releases"
@@ -2109,7 +2001,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.10.0",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:08Z",
+      "collected_at": "2026-12-14T14:29:36Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/releases"
@@ -2126,7 +2018,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.11.0",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:08Z",
+      "collected_at": "2026-12-14T14:29:36Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/releases"
@@ -2143,7 +2035,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.12.0",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:08Z",
+      "collected_at": "2026-12-14T14:29:36Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/releases"
@@ -2160,7 +2052,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.13.0",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:08Z",
+      "collected_at": "2026-12-14T14:29:36Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/releases"
@@ -2177,7 +2069,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.14.0",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:08Z",
+      "collected_at": "2026-12-14T14:29:36Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/releases"
@@ -2194,7 +2086,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:08Z",
+      "collected_at": "2026-12-14T14:29:36Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/releases"
@@ -2211,7 +2103,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:08Z",
+      "collected_at": "2026-12-14T14:29:36Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/releases"
@@ -2228,7 +2120,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:08Z",
+      "collected_at": "2026-12-14T14:29:36Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/releases"
@@ -2245,7 +2137,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:08Z",
+      "collected_at": "2026-12-14T14:29:36Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/releases"
@@ -2262,7 +2154,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:08Z",
+      "collected_at": "2026-12-14T14:29:36Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/releases"
@@ -2279,7 +2171,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:08Z",
+      "collected_at": "2026-12-14T14:29:36Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/releases"
@@ -2296,7 +2188,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/deepseek-ai/DeepSeek-V3/releases/tag/v1.0.0",
       "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:59Z",
+      "collected_at": "2026-12-14T14:29:26Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:deepseek/deepseek-ai/DeepSeek-V3/releases"
@@ -2313,7 +2205,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/astron-agent/releases/tag/v1.0.0-rc.5",
       "api_url": "https://api.github.com/repos/iflytek/astron-agent/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:56Z",
+      "collected_at": "2026-12-14T14:29:24Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:iflytek/iflytek/astron-agent/releases"
@@ -2330,7 +2222,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/astron-agent/releases/tag/v1.0.0-rc.6",
       "api_url": "https://api.github.com/repos/iflytek/astron-agent/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:56Z",
+      "collected_at": "2026-12-14T14:29:24Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:iflytek/iflytek/astron-agent/releases"
@@ -2347,7 +2239,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/astron-agent/releases/tag/v1.0.0-rc.7",
       "api_url": "https://api.github.com/repos/iflytek/astron-agent/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:56Z",
+      "collected_at": "2026-12-14T14:29:24Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:iflytek/iflytek/astron-agent/releases"
@@ -2364,7 +2256,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/astron-agent/releases/tag/v1.0.0-rc.8",
       "api_url": "https://api.github.com/repos/iflytek/astron-agent/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:56Z",
+      "collected_at": "2026-12-14T14:29:24Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:iflytek/iflytek/astron-agent/releases"
@@ -2381,7 +2273,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/astron-agent/releases/tag/v1.0.0-rc.9",
       "api_url": "https://api.github.com/repos/iflytek/astron-agent/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:56Z",
+      "collected_at": "2026-12-14T14:29:24Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:iflytek/iflytek/astron-agent/releases"
@@ -2398,7 +2290,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/astron-agent/releases/tag/v1.0.0",
       "api_url": "https://api.github.com/repos/iflytek/astron-agent/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:56Z",
+      "collected_at": "2026-12-14T14:29:24Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:iflytek/iflytek/astron-agent/releases"
@@ -2415,7 +2307,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/astron-agent/releases/tag/v1.0.1",
       "api_url": "https://api.github.com/repos/iflytek/astron-agent/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:56Z",
+      "collected_at": "2026-12-14T14:29:24Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:iflytek/iflytek/astron-agent/releases"
@@ -2432,7 +2324,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/astron-agent/releases/tag/v1.0.2",
       "api_url": "https://api.github.com/repos/iflytek/astron-agent/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:56Z",
+      "collected_at": "2026-12-14T14:29:24Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:iflytek/iflytek/astron-agent/releases"
@@ -2449,7 +2341,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/astron-agent/releases/tag/v1.0.3",
       "api_url": "https://api.github.com/repos/iflytek/astron-agent/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:56Z",
+      "collected_at": "2026-12-14T14:29:24Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:iflytek/iflytek/astron-agent/releases"
@@ -2466,7 +2358,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/astron-agent/releases/tag/v1.0.4",
       "api_url": "https://api.github.com/repos/iflytek/astron-agent/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:56Z",
+      "collected_at": "2026-12-14T14:29:24Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:iflytek/iflytek/astron-agent/releases"
@@ -2483,7 +2375,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/astron-agent/releases/tag/v1.0.5",
       "api_url": "https://api.github.com/repos/iflytek/astron-agent/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:56Z",
+      "collected_at": "2026-12-14T14:29:24Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:iflytek/iflytek/astron-agent/releases"
@@ -2500,7 +2392,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/astron-agent/releases/tag/v1.0.6",
       "api_url": "https://api.github.com/repos/iflytek/astron-agent/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:56Z",
+      "collected_at": "2026-12-14T14:29:24Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:iflytek/iflytek/astron-agent/releases"
@@ -2517,7 +2409,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/astron-agent/releases/tag/v1.0.7",
       "api_url": "https://api.github.com/repos/iflytek/astron-agent/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:56Z",
+      "collected_at": "2026-12-14T14:29:24Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:iflytek/iflytek/astron-agent/releases"
@@ -2534,7 +2426,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/astron-agent/releases/tag/v1.0.8",
       "api_url": "https://api.github.com/repos/iflytek/astron-agent/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:56Z",
+      "collected_at": "2026-12-14T14:29:24Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:iflytek/iflytek/astron-agent/releases"
@@ -2551,7 +2443,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/astron-agent/releases/tag/v1.0.9",
       "api_url": "https://api.github.com/repos/iflytek/astron-agent/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:56Z",
+      "collected_at": "2026-12-14T14:29:24Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:iflytek/iflytek/astron-agent/releases"
@@ -2568,7 +2460,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/astron-agent/releases/tag/v1.1.0",
       "api_url": "https://api.github.com/repos/iflytek/astron-agent/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:56Z",
+      "collected_at": "2026-12-14T14:29:24Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:iflytek/iflytek/astron-agent/releases"
@@ -2585,7 +2477,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/astron-agent/releases/tag/v1.1.1",
       "api_url": "https://api.github.com/repos/iflytek/astron-agent/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:56Z",
+      "collected_at": "2026-12-14T14:29:24Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:iflytek/iflytek/astron-agent/releases"
@@ -2602,7 +2494,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/astron-agent/releases/tag/statistic-2026-09",
       "api_url": "https://api.github.com/repos/iflytek/astron-agent/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:56Z",
+      "collected_at": "2026-12-14T14:29:24Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:iflytek/iflytek/astron-agent/releases"
@@ -2619,7 +2511,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/astron-agent/releases/tag/v1.1.2",
       "api_url": "https://api.github.com/repos/iflytek/astron-agent/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:56Z",
+      "collected_at": "2026-12-14T14:29:24Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:iflytek/iflytek/astron-agent/releases"
@@ -2636,7 +2528,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/astron-agent/releases/tag/v2.0.0",
       "api_url": "https://api.github.com/repos/iflytek/astron-agent/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:56Z",
+      "collected_at": "2026-12-14T14:29:24Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:iflytek/iflytek/astron-agent/releases"
@@ -2653,7 +2545,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/spark-ai-python/releases/tag/v0.3.2",
       "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:52Z",
+      "collected_at": "2026-12-14T14:29:19Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:iflytek/iflytek/spark-ai-python/releases"
@@ -2670,7 +2562,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/spark-ai-python/releases/tag/v0.3.13",
       "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:52Z",
+      "collected_at": "2026-12-14T14:29:19Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:iflytek/iflytek/spark-ai-python/releases"
@@ -2687,7 +2579,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/spark-ai-python/releases/tag/0.3.16",
       "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:52Z",
+      "collected_at": "2026-12-14T14:29:19Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:iflytek/iflytek/spark-ai-python/releases"
@@ -2704,7 +2596,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/spark-ai-python/releases/tag/v0.3.22",
       "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:52Z",
+      "collected_at": "2026-12-14T14:29:19Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:iflytek/iflytek/spark-ai-python/releases"
@@ -2721,7 +2613,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/spark-ai-python/releases/tag/v0.3.30",
       "api_url": "https://api.github.com/repos/iflytek/spark-ai-python/releases?per_page=20",
-      "collected_at": "2026-12-13T13:35:52Z",
+      "collected_at": "2026-12-14T14:29:19Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:iflytek/iflytek/spark-ai-python/releases"
@@ -2738,7 +2630,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/openai/gpt-oss/releases/tag/v0.0.4",
       "api_url": "https://api.github.com/repos/openai/gpt-oss/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:06Z",
+      "collected_at": "2026-12-14T14:29:33Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:openai/openai/gpt-oss/releases"
@@ -2755,7 +2647,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/openai/gpt-oss/releases/tag/v0.0.5",
       "api_url": "https://api.github.com/repos/openai/gpt-oss/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:06Z",
+      "collected_at": "2026-12-14T14:29:33Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:openai/openai/gpt-oss/releases"
@@ -2772,7 +2664,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/openai/gpt-oss/releases/tag/v0.0.6",
       "api_url": "https://api.github.com/repos/openai/gpt-oss/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:06Z",
+      "collected_at": "2026-12-14T14:29:33Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:openai/openai/gpt-oss/releases"
@@ -2789,7 +2681,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/openai/gpt-oss/releases/tag/v0.0.7",
       "api_url": "https://api.github.com/repos/openai/gpt-oss/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:06Z",
+      "collected_at": "2026-12-14T14:29:33Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:openai/openai/gpt-oss/releases"
@@ -2806,7 +2698,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/openai/gpt-oss/releases/tag/v0.0.8",
       "api_url": "https://api.github.com/repos/openai/gpt-oss/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:06Z",
+      "collected_at": "2026-12-14T14:29:33Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:openai/openai/gpt-oss/releases"
@@ -2823,7 +2715,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/openai/gpt-oss/releases/tag/v0.0.9",
       "api_url": "https://api.github.com/repos/openai/gpt-oss/releases?per_page=20",
-      "collected_at": "2026-12-13T13:36:06Z",
+      "collected_at": "2026-12-14T14:29:33Z",
       "methodology": "抓取首 20 条公开 Release，记录版本标签、发布时间及预发布状态。",
       "scopes": [
         "github:openai/openai/gpt-oss/releases"
@@ -2834,14 +2726,14 @@
       "kind": "repo",
       "company_id": "minimax",
       "repo": "MiniMax-AI/MiniMax-M2",
-      "stars": 2604,
+      "stars": 2605,
       "forks": 218,
       "published_at": "2025-10-25T21:28:29Z",
       "pushed_at": "2026-10-26T07:04:47Z",
       "platform": "GitHub",
       "source_url": "https://github.com/MiniMax-AI/MiniMax-M2",
       "api_url": "https://api.github.com/repos/MiniMax-AI/MiniMax-M2",
-      "collected_at": "2026-12-13T13:36:02Z",
+      "collected_at": "2026-12-14T14:29:29Z",
       "methodology": "公开配置仓库的 Star、Fork 与最近推送时间。",
       "scopes": [
         "github:minimax/MiniMax-AI/MiniMax-M2/repo"
@@ -2852,14 +2744,14 @@
       "kind": "repo",
       "company_id": "qwen",
       "repo": "QwenLM/Qwen3",
-      "stars": 27814,
+      "stars": 27818,
       "forks": 2122,
       "published_at": "2024-02-05T05:45:08Z",
       "pushed_at": "2026-01-09T03:05:47Z",
       "platform": "GitHub",
       "source_url": "https://github.com/QwenLM/Qwen3",
       "api_url": "https://api.github.com/repos/QwenLM/Qwen3",
-      "collected_at": "2026-12-13T13:35:59Z",
+      "collected_at": "2026-12-14T14:29:26Z",
       "methodology": "公开配置仓库的 Star、Fork 与最近推送时间。",
       "scopes": [
         "github:qwen/QwenLM/Qwen3/repo"
@@ -2871,13 +2763,13 @@
       "company_id": "iflytek",
       "repo": "XHToken/Spark-X2.6",
       "stars": 958,
-      "forks": 136,
+      "forks": 137,
       "published_at": "2026-08-24T06:36:40Z",
       "pushed_at": "2026-12-04T09:46:21Z",
       "platform": "GitHub",
       "source_url": "https://github.com/XHToken/Spark-X2.6",
       "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6",
-      "collected_at": "2026-12-13T13:35:52Z",
+      "collected_at": "2026-12-14T14:29:19Z",
       "methodology": "公开配置仓库的 Star、Fork 与最近推送时间。",
       "scopes": [
         "github:iflytek/XHToken/Spark-X2.6/repo"
@@ -2888,14 +2780,14 @@
       "kind": "repo",
       "company_id": "anthropic",
       "repo": "anthropics/anthropic-sdk-python",
-      "stars": 4163,
-      "forks": 954,
+      "stars": 4168,
+      "forks": 955,
       "published_at": "2023-01-17T20:57:10Z",
       "pushed_at": "2026-12-10T18:10:08Z",
       "platform": "GitHub",
       "source_url": "https://github.com/anthropics/anthropic-sdk-python",
       "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python",
-      "collected_at": "2026-12-13T13:36:07Z",
+      "collected_at": "2026-12-14T14:29:34Z",
       "methodology": "公开配置仓库的 Star、Fork 与最近推送时间。",
       "scopes": [
         "github:anthropic/anthropics/anthropic-sdk-python/repo"
@@ -2906,14 +2798,14 @@
       "kind": "repo",
       "company_id": "deepseek",
       "repo": "deepseek-ai/DeepSeek-V3",
-      "stars": 105024,
-      "forks": 16739,
+      "stars": 105033,
+      "forks": 16741,
       "published_at": "2024-12-26T09:52:40Z",
       "pushed_at": "2025-08-28T03:24:37Z",
       "platform": "GitHub",
       "source_url": "https://github.com/deepseek-ai/DeepSeek-V3",
       "api_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-V3",
-      "collected_at": "2026-12-13T13:35:57Z",
+      "collected_at": "2026-12-14T14:29:24Z",
       "methodology": "公开配置仓库的 Star、Fork 与最近推送时间。",
       "scopes": [
         "github:deepseek/deepseek-ai/DeepSeek-V3/repo"
@@ -2924,14 +2816,14 @@
       "kind": "repo",
       "company_id": "iflytek",
       "repo": "iflytek/astron-agent",
-      "stars": 8952,
-      "forks": 917,
+      "stars": 8951,
+      "forks": 919,
       "published_at": "2025-09-19T08:46:01Z",
-      "pushed_at": "2026-12-11T06:19:16Z",
+      "pushed_at": "2026-12-14T09:56:33Z",
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/astron-agent",
       "api_url": "https://api.github.com/repos/iflytek/astron-agent",
-      "collected_at": "2026-12-13T13:35:55Z",
+      "collected_at": "2026-12-14T14:29:22Z",
       "methodology": "公开配置仓库的 Star、Fork 与最近推送时间。",
       "scopes": [
         "github:iflytek/iflytek/astron-agent/repo"
@@ -2949,7 +2841,7 @@
       "platform": "GitHub",
       "source_url": "https://github.com/iflytek/spark-ai-python",
       "api_url": "https://api.github.com/repos/iflytek/spark-ai-python",
-      "collected_at": "2026-12-13T13:35:50Z",
+      "collected_at": "2026-12-14T14:29:17Z",
       "methodology": "公开配置仓库的 Star、Fork 与最近推送时间。",
       "scopes": [
         "github:iflytek/iflytek/spark-ai-python/repo"
@@ -2960,14 +2852,14 @@
       "kind": "repo",
       "company_id": "openai",
       "repo": "openai/gpt-oss",
-      "stars": 20609,
-      "forks": 2215,
+      "stars": 20604,
+      "forks": 2217,
       "published_at": "2025-06-23T16:43:33Z",
       "pushed_at": "2026-10-29T16:42:13Z",
       "platform": "GitHub",
       "source_url": "https://github.com/openai/gpt-oss",
       "api_url": "https://api.github.com/repos/openai/gpt-oss",
-      "collected_at": "2026-12-13T13:36:04Z",
+      "collected_at": "2026-12-14T14:29:31Z",
       "methodology": "公开配置仓库的 Star、Fork 与最近推送时间。",
       "scopes": [
         "github:openai/openai/gpt-oss/repo"
@@ -3015,10 +2907,8 @@
       "issue:deepseek-ai/DeepSeek-V3:1799",
       "issue:deepseek-ai/DeepSeek-V3:1801",
       "issue:deepseek-ai/DeepSeek-V3:1806",
-      "issue:deepseek-ai/DeepSeek-V3:1808",
       "issue:deepseek-ai/DeepSeek-V3:1809",
       "issue:deepseek-ai/DeepSeek-V3:1810",
-      "issue:deepseek-ai/DeepSeek-V3:1811",
       "issue:deepseek-ai/DeepSeek-V3:1812",
       "issue:deepseek-ai/DeepSeek-V3:1813",
       "issue:deepseek-ai/DeepSeek-V3:1814",
@@ -3027,7 +2917,9 @@
       "issue:deepseek-ai/DeepSeek-V3:1817",
       "issue:deepseek-ai/DeepSeek-V3:1818",
       "issue:deepseek-ai/DeepSeek-V3:1820",
-      "issue:deepseek-ai/DeepSeek-V3:1821"
+      "issue:deepseek-ai/DeepSeek-V3:1821",
+      "issue:deepseek-ai/DeepSeek-V3:1822",
+      "issue:deepseek-ai/DeepSeek-V3:1823"
     ],
     "github:deepseek/deepseek-ai/DeepSeek-V3/releases": [
       "release:deepseek-ai/DeepSeek-V3:228293516"
@@ -3094,20 +2986,13 @@
       "repo:anthropics/anthropic-sdk-python"
     ],
     "github:anthropic/anthropics/anthropic-sdk-python/issues": [
-      "issue:anthropics/anthropic-sdk-python:1889",
-      "issue:anthropics/anthropic-sdk-python:1911",
-      "issue:anthropics/anthropic-sdk-python:1928",
       "issue:anthropics/anthropic-sdk-python:1960",
-      "issue:anthropics/anthropic-sdk-python:1975",
-      "issue:anthropics/anthropic-sdk-python:2018",
       "issue:anthropics/anthropic-sdk-python:2026",
-      "issue:anthropics/anthropic-sdk-python:2027",
-      "issue:anthropics/anthropic-sdk-python:2126",
-      "issue:anthropics/anthropic-sdk-python:2142",
       "issue:anthropics/anthropic-sdk-python:2143",
       "issue:anthropics/anthropic-sdk-python:2144",
       "issue:anthropics/anthropic-sdk-python:2146",
-      "issue:anthropics/anthropic-sdk-python:2148"
+      "issue:anthropics/anthropic-sdk-python:2148",
+      "issue:anthropics/anthropic-sdk-python:2154"
     ],
     "github:anthropic/anthropics/anthropic-sdk-python/releases": [
       "release:anthropics/anthropic-sdk-python:420098160",
@@ -3138,14 +3023,12 @@
       "issue:XHToken/Spark-X2.6:13",
       "issue:XHToken/Spark-X2.6:14",
       "issue:XHToken/Spark-X2.6:16",
+      "issue:XHToken/Spark-X2.6:17",
       "issue:XHToken/Spark-X2.6:18",
       "issue:XHToken/Spark-X2.6:19",
       "issue:XHToken/Spark-X2.6:2",
       "issue:XHToken/Spark-X2.6:20",
-      "issue:XHToken/Spark-X2.6:22",
       "issue:XHToken/Spark-X2.6:23",
-      "issue:XHToken/Spark-X2.6:24",
-      "issue:XHToken/Spark-X2.6:25",
       "issue:XHToken/Spark-X2.6:26",
       "issue:XHToken/Spark-X2.6:27",
       "issue:XHToken/Spark-X2.6:28",
@@ -3153,6 +3036,8 @@
       "issue:XHToken/Spark-X2.6:32",
       "issue:XHToken/Spark-X2.6:34",
       "issue:XHToken/Spark-X2.6:36",
+      "issue:XHToken/Spark-X2.6:37",
+      "issue:XHToken/Spark-X2.6:38",
       "issue:XHToken/Spark-X2.6:5",
       "issue:XHToken/Spark-X2.6:6"
     ],
@@ -3161,6 +3046,7 @@
       "repo:iflytek/astron-agent"
     ],
     "github:iflytek/iflytek/astron-agent/issues": [
+      "issue:iflytek/astron-agent:1820",
       "issue:iflytek/astron-agent:1899",
       "issue:iflytek/astron-agent:1904",
       "issue:iflytek/astron-agent:1908"
