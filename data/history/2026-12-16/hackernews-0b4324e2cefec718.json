@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-16",
+  "source": "hackernews",
+  "scope": "hackernews:iflytek/iFlytek",
+  "collected_at": "2026-12-16T11:48:25Z",
+  "status": {
+    "source": "hackernews",
+    "platform": "Hacker News / Algolia",
+    "dataset": "community",
+    "scope": "iflytek/iFlytek",
+    "company_id": "iflytek",
+    "source_url": "https://hn.algolia.com/api/v1/search?query=iFlytek",
+    "attempted_at": "2026-12-16T11:48:25Z",
+    "last_success_at": "2026-12-16T11:48:25Z",
+    "status": "ok",
+    "count": 0,
+    "error": null
+  },
+  "records": []
+}

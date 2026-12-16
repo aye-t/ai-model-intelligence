@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-16",
+  "source": "github",
+  "scope": "github:anthropic/anthropics/anthropic-sdk-python/issues",
+  "collected_at": "2026-12-16T11:48:42Z",
+  "status": {
+    "source": "github",
+    "platform": "GitHub",
+    "dataset": "events",
+    "scope": "anthropic/anthropics/anthropic-sdk-python/issues",
+    "company_id": "anthropic",
+    "source_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/issues",
+    "attempted_at": "2026-12-16T11:48:42Z",
+    "last_success_at": "2026-12-16T11:48:42Z",
+    "status": "ok",
+    "count": 5,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "issue:anthropics/anthropic-sdk-python:2088",
+      "kind": "issue",
+      "number": 2088,
+      "published_at": "2026-11-27T13:04:24Z",
+      "state": "closed",
+      "comments": 1,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/issues/2088",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-16T11:48:42Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/issues"
+      ]
+    },
+    {
+      "id": "issue:anthropics/anthropic-sdk-python:2104",
+      "kind": "issue",
+      "number": 2104,
+      "published_at": "2026-12-02T09:23:29Z",
+      "state": "closed",
+      "comments": 1,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/issues/2104",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-16T11:48:42Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/issues"
+      ]
+    },
+    {
+      "id": "issue:anthropics/anthropic-sdk-python:2154",
+      "kind": "issue",
+      "number": 2154,
+      "published_at": "2026-12-14T08:54:04Z",
+      "state": "open",
+      "comments": 3,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/issues/2154",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-16T11:48:42Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/issues"
+      ]
+    },
+    {
+      "id": "issue:anthropics/anthropic-sdk-python:2156",
+      "kind": "issue",
+      "number": 2156,
+      "published_at": "2026-12-15T05:20:27Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/issues/2156",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-16T11:48:42Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/issues"
+      ]
+    },
+    {
+      "id": "issue:anthropics/anthropic-sdk-python:2158",
+      "kind": "issue",
+      "number": 2158,
+      "published_at": "2026-12-16T02:35:06Z",
+      "state": "open",
+      "comments": 1,
+      "company_id": "anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "platform": "GitHub",
+      "source_url": "https://github.com/anthropics/anthropic-sdk-python/issues/2158",
+      "api_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-16T11:48:42Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:anthropic/anthropics/anthropic-sdk-python/issues"
+      ]
+    }
+  ]
+}
