@@ -1,0 +1,382 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-20",
+  "source": "github",
+  "scope": "github:iflytek/XHToken/Spark-X2.6/issues",
+  "collected_at": "2026-12-20T05:16:30Z",
+  "status": {
+    "source": "github",
+    "platform": "GitHub",
+    "dataset": "events",
+    "scope": "iflytek/XHToken/Spark-X2.6/issues",
+    "company_id": "iflytek",
+    "source_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues",
+    "attempted_at": "2026-12-20T05:16:30Z",
+    "last_success_at": "2026-12-20T05:16:30Z",
+    "status": "ok",
+    "count": 20,
+    "error": null
+  },
+  "records": [
+    {
+      "id": "issue:XHToken/Spark-X2.6:13",
+      "kind": "issue",
+      "number": 13,
+      "published_at": "2026-10-01T13:58:56Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "iflytek",
+      "repo": "XHToken/Spark-X2.6",
+      "platform": "GitHub",
+      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/13",
+      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-20T05:16:30Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/XHToken/Spark-X2.6/issues"
+      ]
+    },
+    {
+      "id": "issue:XHToken/Spark-X2.6:14",
+      "kind": "issue",
+      "number": 14,
+      "published_at": "2026-10-03T11:37:02Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "iflytek",
+      "repo": "XHToken/Spark-X2.6",
+      "platform": "GitHub",
+      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/14",
+      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-20T05:16:30Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/XHToken/Spark-X2.6/issues"
+      ]
+    },
+    {
+      "id": "issue:XHToken/Spark-X2.6:16",
+      "kind": "issue",
+      "number": 16,
+      "published_at": "2026-10-23T03:43:51Z",
+      "state": "closed",
+      "comments": 22,
+      "company_id": "iflytek",
+      "repo": "XHToken/Spark-X2.6",
+      "platform": "GitHub",
+      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/16",
+      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-20T05:16:30Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/XHToken/Spark-X2.6/issues"
+      ]
+    },
+    {
+      "id": "issue:XHToken/Spark-X2.6:17",
+      "kind": "issue",
+      "number": 17,
+      "published_at": "2026-10-29T05:28:32Z",
+      "state": "open",
+      "comments": 6,
+      "company_id": "iflytek",
+      "repo": "XHToken/Spark-X2.6",
+      "platform": "GitHub",
+      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/17",
+      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-20T05:16:30Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/XHToken/Spark-X2.6/issues"
+      ]
+    },
+    {
+      "id": "issue:XHToken/Spark-X2.6:18",
+      "kind": "issue",
+      "number": 18,
+      "published_at": "2026-10-29T05:28:43Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "iflytek",
+      "repo": "XHToken/Spark-X2.6",
+      "platform": "GitHub",
+      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/18",
+      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-20T05:16:30Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/XHToken/Spark-X2.6/issues"
+      ]
+    },
+    {
+      "id": "issue:XHToken/Spark-X2.6:19",
+      "kind": "issue",
+      "number": 19,
+      "published_at": "2026-10-29T05:28:54Z",
+      "state": "open",
+      "comments": 7,
+      "company_id": "iflytek",
+      "repo": "XHToken/Spark-X2.6",
+      "platform": "GitHub",
+      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/19",
+      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-20T05:16:30Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/XHToken/Spark-X2.6/issues"
+      ]
+    },
+    {
+      "id": "issue:XHToken/Spark-X2.6:20",
+      "kind": "issue",
+      "number": 20,
+      "published_at": "2026-10-29T05:29:05Z",
+      "state": "open",
+      "comments": 4,
+      "company_id": "iflytek",
+      "repo": "XHToken/Spark-X2.6",
+      "platform": "GitHub",
+      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/20",
+      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-20T05:16:30Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/XHToken/Spark-X2.6/issues"
+      ]
+    },
+    {
+      "id": "issue:XHToken/Spark-X2.6:23",
+      "kind": "issue",
+      "number": 23,
+      "published_at": "2026-10-29T05:29:38Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "iflytek",
+      "repo": "XHToken/Spark-X2.6",
+      "platform": "GitHub",
+      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/23",
+      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-20T05:16:30Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/XHToken/Spark-X2.6/issues"
+      ]
+    },
+    {
+      "id": "issue:XHToken/Spark-X2.6:28",
+      "kind": "issue",
+      "number": 28,
+      "published_at": "2026-11-01T13:41:25Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "iflytek",
+      "repo": "XHToken/Spark-X2.6",
+      "platform": "GitHub",
+      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/28",
+      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-20T05:16:30Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/XHToken/Spark-X2.6/issues"
+      ]
+    },
+    {
+      "id": "issue:XHToken/Spark-X2.6:31",
+      "kind": "issue",
+      "number": 31,
+      "published_at": "2026-11-05T13:56:26Z",
+      "state": "open",
+      "comments": 5,
+      "company_id": "iflytek",
+      "repo": "XHToken/Spark-X2.6",
+      "platform": "GitHub",
+      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/31",
+      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-20T05:16:30Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/XHToken/Spark-X2.6/issues"
+      ]
+    },
+    {
+      "id": "issue:XHToken/Spark-X2.6:32",
+      "kind": "issue",
+      "number": 32,
+      "published_at": "2026-11-22T13:17:16Z",
+      "state": "closed",
+      "comments": 33,
+      "company_id": "iflytek",
+      "repo": "XHToken/Spark-X2.6",
+      "platform": "GitHub",
+      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/32",
+      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-20T05:16:30Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/XHToken/Spark-X2.6/issues"
+      ]
+    },
+    {
+      "id": "issue:XHToken/Spark-X2.6:34",
+      "kind": "issue",
+      "number": 34,
+      "published_at": "2026-12-02T07:14:20Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "iflytek",
+      "repo": "XHToken/Spark-X2.6",
+      "platform": "GitHub",
+      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/34",
+      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-20T05:16:30Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/XHToken/Spark-X2.6/issues"
+      ]
+    },
+    {
+      "id": "issue:XHToken/Spark-X2.6:36",
+      "kind": "issue",
+      "number": 36,
+      "published_at": "2026-12-07T11:11:55Z",
+      "state": "open",
+      "comments": 2,
+      "company_id": "iflytek",
+      "repo": "XHToken/Spark-X2.6",
+      "platform": "GitHub",
+      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/36",
+      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-20T05:16:30Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/XHToken/Spark-X2.6/issues"
+      ]
+    },
+    {
+      "id": "issue:XHToken/Spark-X2.6:37",
+      "kind": "issue",
+      "number": 37,
+      "published_at": "2026-12-13T13:43:11Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "iflytek",
+      "repo": "XHToken/Spark-X2.6",
+      "platform": "GitHub",
+      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/37",
+      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-20T05:16:30Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/XHToken/Spark-X2.6/issues"
+      ]
+    },
+    {
+      "id": "issue:XHToken/Spark-X2.6:38",
+      "kind": "issue",
+      "number": 38,
+      "published_at": "2026-12-14T09:04:25Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "iflytek",
+      "repo": "XHToken/Spark-X2.6",
+      "platform": "GitHub",
+      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/38",
+      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-20T05:16:30Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/XHToken/Spark-X2.6/issues"
+      ]
+    },
+    {
+      "id": "issue:XHToken/Spark-X2.6:39",
+      "kind": "issue",
+      "number": 39,
+      "published_at": "2026-12-15T09:54:13Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "iflytek",
+      "repo": "XHToken/Spark-X2.6",
+      "platform": "GitHub",
+      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/39",
+      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-20T05:16:30Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/XHToken/Spark-X2.6/issues"
+      ]
+    },
+    {
+      "id": "issue:XHToken/Spark-X2.6:40",
+      "kind": "issue",
+      "number": 40,
+      "published_at": "2026-12-19T12:10:32Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "iflytek",
+      "repo": "XHToken/Spark-X2.6",
+      "platform": "GitHub",
+      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/40",
+      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-20T05:16:30Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/XHToken/Spark-X2.6/issues"
+      ]
+    },
+    {
+      "id": "issue:XHToken/Spark-X2.6:41",
+      "kind": "issue",
+      "number": 41,
+      "published_at": "2026-12-20T02:19:37Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "iflytek",
+      "repo": "XHToken/Spark-X2.6",
+      "platform": "GitHub",
+      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/41",
+      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-20T05:16:30Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/XHToken/Spark-X2.6/issues"
+      ]
+    },
+    {
+      "id": "issue:XHToken/Spark-X2.6:42",
+      "kind": "issue",
+      "number": 42,
+      "published_at": "2026-12-20T03:06:58Z",
+      "state": "open",
+      "comments": 0,
+      "company_id": "iflytek",
+      "repo": "XHToken/Spark-X2.6",
+      "platform": "GitHub",
+      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/42",
+      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-20T05:16:30Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/XHToken/Spark-X2.6/issues"
+      ]
+    },
+    {
+      "id": "issue:XHToken/Spark-X2.6:6",
+      "kind": "issue",
+      "number": 6,
+      "published_at": "2026-09-05T10:29:59Z",
+      "state": "open",
+      "comments": 6,
+      "company_id": "iflytek",
+      "repo": "XHToken/Spark-X2.6",
+      "platform": "GitHub",
+      "source_url": "https://github.com/XHToken/Spark-X2.6/issues/6",
+      "api_url": "https://api.github.com/repos/XHToken/Spark-X2.6/issues?per_page=20&state=all&sort=updated",
+      "collected_at": "2026-12-20T05:16:30Z",
+      "methodology": "按更新时间抓取首 20 条记录，排除 PR。编号、状态、时间及评论数来自公开 Issue。",
+      "scopes": [
+        "github:iflytek/XHToken/Spark-X2.6/issues"
+      ]
+    }
+  ]
+}

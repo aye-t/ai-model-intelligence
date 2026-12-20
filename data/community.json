@@ -10,8 +10,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=46363592",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122016%2Ccreated_at_i%3C%3D1797658016",
-      "collected_at": "2026-12-19T05:26:56Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M2"
@@ -26,8 +26,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=46388213",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122016%2Ccreated_at_i%3C%3D1797658016",
-      "collected_at": "2026-12-19T05:26:56Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M2"
@@ -42,8 +42,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=46392146",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122016%2Ccreated_at_i%3C%3D1797658016",
-      "collected_at": "2026-12-19T05:26:56Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M2"
@@ -58,8 +58,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=46531280",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -74,8 +74,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=46545620",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -92,8 +92,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=46549778",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122016%2Ccreated_at_i%3C%3D1797658016",
-      "collected_at": "2026-12-19T05:26:56Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M2"
@@ -108,8 +108,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=46549823",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -124,8 +124,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=46593022",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -142,8 +142,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=46651574",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122016%2Ccreated_at_i%3C%3D1797658016",
-      "collected_at": "2026-12-19T05:26:56Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M2"
@@ -158,27 +158,11 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=46700049",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/GPT-OSS"
-      ]
-    },
-    {
-      "id": "46700594",
-      "kind": "hn_story",
-      "published_at": "2026-01-21T02:54:32Z",
-      "points": 639,
-      "comments": 376,
-      "topics": [],
-      "platform": "Hacker News / Algolia",
-      "source_url": "https://news.ycombinator.com/item?id=46700594",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
-      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
-      "scopes": [
-        "hackernews:anthropic/Anthropic"
       ]
     },
     {
@@ -190,8 +174,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=46712678",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -206,8 +190,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=46725300",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -222,8 +206,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=46770221",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -238,8 +222,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=46782482",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/GPT-OSS"
@@ -254,8 +238,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=46810282",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -270,8 +254,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=46812173",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -288,8 +272,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=46932204",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122016%2Ccreated_at_i%3C%3D1797658016",
-      "collected_at": "2026-12-19T05:26:56Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M2"
@@ -304,8 +288,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=46971287",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/GPT-OSS"
@@ -320,8 +304,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=46974878",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122016%2Ccreated_at_i%3C%3D1797658016",
-      "collected_at": "2026-12-19T05:26:56Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M2"
@@ -336,8 +320,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=46978710",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -352,8 +336,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=46985151",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -368,8 +352,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=46990403",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122016%2Ccreated_at_i%3C%3D1797658016",
-      "collected_at": "2026-12-19T05:26:56Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M2"
@@ -384,8 +368,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=46991154",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122016%2Ccreated_at_i%3C%3D1797658016",
-      "collected_at": "2026-12-19T05:26:56Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M2"
@@ -402,8 +386,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=46993924",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122016%2Ccreated_at_i%3C%3D1797658016",
-      "collected_at": "2026-12-19T05:26:56Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M2"
@@ -418,8 +402,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47003749",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122016%2Ccreated_at_i%3C%3D1797658016",
-      "collected_at": "2026-12-19T05:26:56Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M2"
@@ -434,8 +418,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47008560",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/OpenAI"
@@ -450,8 +434,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47012230",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122016%2Ccreated_at_i%3C%3D1797658016",
-      "collected_at": "2026-12-19T05:26:56Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M2"
@@ -466,8 +450,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47028013",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/OpenAI"
@@ -482,8 +466,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47069299",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic"
@@ -498,8 +482,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47076053",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122016%2Ccreated_at_i%3C%3D1797658016",
-      "collected_at": "2026-12-19T05:26:56Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M2"
@@ -514,8 +498,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47080874",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/GPT-OSS"
@@ -530,8 +514,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47096970",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122016%2Ccreated_at_i%3C%3D1797658016",
-      "collected_at": "2026-12-19T05:26:56Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M2"
@@ -546,8 +530,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47106686",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -564,8 +548,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47110508",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/GPT-OSS"
@@ -580,8 +564,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47140632",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/OpenAI"
@@ -596,8 +580,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47145963",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic"
@@ -612,8 +596,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47147853",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/GPT-OSS"
@@ -628,8 +612,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47169757",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -644,8 +628,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47186677",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic"
@@ -662,8 +646,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47189650",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/OpenAI"
@@ -678,8 +662,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47190997",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -694,8 +678,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47193478",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/OpenAI"
@@ -710,8 +694,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47200420",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic"
@@ -726,8 +710,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47221952",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122016%2Ccreated_at_i%3C%3D1797658016",
-      "collected_at": "2026-12-19T05:26:56Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M2"
@@ -742,8 +726,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47249343",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207791%2Ccreated_at_i%3C%3D1797743791",
+      "collected_at": "2026-12-20T05:16:31Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:qwen/Qwen"
@@ -758,8 +742,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47255662",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/OpenAI"
@@ -774,8 +758,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47282777",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -790,8 +774,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47372273",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122016%2Ccreated_at_i%3C%3D1797658016",
-      "collected_at": "2026-12-19T05:26:56Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M2"
@@ -806,8 +790,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47425518",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122016%2Ccreated_at_i%3C%3D1797658016",
-      "collected_at": "2026-12-19T05:26:56Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M2"
@@ -822,8 +806,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47438723",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/OpenAI"
@@ -838,8 +822,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47444812",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -854,8 +838,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47495527",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -870,8 +854,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47566865",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -886,8 +870,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47584540",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -902,8 +886,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47586778",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -918,8 +902,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47597085",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -934,8 +918,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47633396",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic",
@@ -951,8 +935,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47660925",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -967,8 +951,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47735348",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122016%2Ccreated_at_i%3C%3D1797658016",
-      "collected_at": "2026-12-19T05:26:56Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M2"
@@ -985,8 +969,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47737928",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122016%2Ccreated_at_i%3C%3D1797658016",
-      "collected_at": "2026-12-19T05:26:56Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M2"
@@ -1001,8 +985,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47768133",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -1017,8 +1001,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47785397",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -1033,8 +1017,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47817620",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122016%2Ccreated_at_i%3C%3D1797658016",
-      "collected_at": "2026-12-19T05:26:56Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M2"
@@ -1049,8 +1033,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47852835",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -1065,8 +1049,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47854477",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic",
@@ -1084,8 +1068,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47878905",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -1100,8 +1084,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47884971",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -1116,8 +1100,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47892074",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic"
@@ -1132,8 +1116,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47903126",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -1148,8 +1132,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47921248",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/OpenAI"
@@ -1164,8 +1148,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47942437",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -1180,8 +1164,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47963204",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -1196,8 +1180,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=47977026",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -1212,8 +1196,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48002136",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code",
@@ -1231,8 +1215,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48050751",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -1247,8 +1231,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48071262",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -1263,8 +1247,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48140529",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -1279,8 +1263,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48163392",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -1295,8 +1279,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48182754",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/OpenAI"
@@ -1311,8 +1295,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48194352",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic"
@@ -1329,8 +1313,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48203249",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122016%2Ccreated_at_i%3C%3D1797658016",
-      "collected_at": "2026-12-19T05:26:56Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M2"
@@ -1345,8 +1329,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48212493",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/OpenAI"
@@ -1363,8 +1347,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48237663",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -1381,8 +1365,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48256953",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -1397,8 +1381,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48296794",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic",
@@ -1414,8 +1398,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48316462",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M3"
@@ -1430,8 +1414,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48349487",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -1446,8 +1430,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48351941",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M3"
@@ -1464,8 +1448,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48352600",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M3"
@@ -1480,8 +1464,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48353426",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M3"
@@ -1496,8 +1480,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48353665",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M3"
@@ -1512,8 +1496,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48355745",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M3"
@@ -1528,8 +1512,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48364055",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic",
@@ -1545,8 +1529,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48380387",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M3"
@@ -1561,8 +1545,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48421442",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic",
@@ -1578,8 +1562,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48440448",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -1594,8 +1578,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48479066",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M3"
@@ -1610,8 +1594,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48488434",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M3"
@@ -1626,8 +1610,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48507278",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -1642,8 +1626,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48519092",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic"
@@ -1658,8 +1642,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48565498",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -1676,8 +1660,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48580209",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207791%2Ccreated_at_i%3C%3D1797743791",
+      "collected_at": "2026-12-20T05:16:31Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:qwen/Qwen"
@@ -1692,8 +1676,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48581458",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -1708,8 +1692,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48600531",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M3"
@@ -1724,8 +1708,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48663324",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/OpenAI"
@@ -1740,8 +1724,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48664814",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic"
@@ -1758,8 +1742,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48721903",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207791%2Ccreated_at_i%3C%3D1797743791",
+      "collected_at": "2026-12-20T05:16:31Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:qwen/Qwen"
@@ -1774,8 +1758,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48734373",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -1790,8 +1774,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48849059",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -1806,8 +1790,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48865019",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/OpenAI"
@@ -1822,8 +1806,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48883275",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -1838,8 +1822,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48889637",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic"
@@ -1854,8 +1838,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48894306",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M3"
@@ -1870,8 +1854,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48966120",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207791%2Ccreated_at_i%3C%3D1797743791",
+      "collected_at": "2026-12-20T05:16:31Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:qwen/Qwen"
@@ -1886,8 +1870,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48966569",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -1902,8 +1886,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48987489",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M3"
@@ -1918,8 +1902,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48989701",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207791%2Ccreated_at_i%3C%3D1797743791",
+      "collected_at": "2026-12-20T05:16:31Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:qwen/Qwen"
@@ -1934,8 +1918,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48996571",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -1950,8 +1934,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=48997548",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/OpenAI"
@@ -1966,8 +1950,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49010345",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -1982,8 +1966,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49015639",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/OpenAI"
@@ -2000,8 +1984,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49021044",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/GPT-OSS"
@@ -2018,8 +2002,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49113599",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/GPT-OSS"
@@ -2034,8 +2018,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49119559",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -2053,8 +2037,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49120299",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -2069,8 +2053,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49166386",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -2085,8 +2069,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49178733",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122016%2Ccreated_at_i%3C%3D1797658016",
-      "collected_at": "2026-12-19T05:26:56Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M2&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M2"
@@ -2101,8 +2085,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49214008",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -2117,8 +2101,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49226502",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/GPT-OSS"
@@ -2133,8 +2117,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49274600",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -2149,8 +2133,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49281916",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -2165,8 +2149,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49285244",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -2181,8 +2165,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49299605",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207791%2Ccreated_at_i%3C%3D1797743791",
+      "collected_at": "2026-12-20T05:16:31Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:qwen/Qwen"
@@ -2197,8 +2181,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49324087",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic"
@@ -2213,8 +2197,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49324985",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207791%2Ccreated_at_i%3C%3D1797743791",
+      "collected_at": "2026-12-20T05:16:31Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:qwen/Qwen"
@@ -2229,8 +2213,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49386163",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -2245,8 +2229,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49404524",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M3"
@@ -2261,24 +2245,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49411102",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
-      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
-      "scopes": [
-        "hackernews:anthropic/Anthropic"
-      ]
-    },
-    {
-      "id": "49473522",
-      "kind": "hn_story",
-      "published_at": "2026-08-28T02:03:38Z",
-      "points": 650,
-      "comments": 437,
-      "topics": [],
-      "platform": "Hacker News / Algolia",
-      "source_url": "https://news.ycombinator.com/item?id=49473522",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic"
@@ -2293,8 +2261,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49504625",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -2309,8 +2277,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49523381",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/GPT-OSS"
@@ -2325,8 +2293,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49527396",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -2343,8 +2311,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49550614",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -2359,8 +2327,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49554520",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207791%2Ccreated_at_i%3C%3D1797743791",
+      "collected_at": "2026-12-20T05:16:31Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:qwen/Qwen"
@@ -2375,8 +2343,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49563355",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/OpenAI"
@@ -2391,8 +2359,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49614720",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -2407,8 +2375,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49619227",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic"
@@ -2423,8 +2391,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49624603",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -2439,8 +2407,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49639090",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -2455,8 +2423,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49639408",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/OpenAI"
@@ -2471,8 +2439,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49666735",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/OpenAI"
@@ -2487,8 +2455,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49704132",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic",
@@ -2504,8 +2472,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49760187",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -2520,8 +2488,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49775499",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207791%2Ccreated_at_i%3C%3D1797743791",
+      "collected_at": "2026-12-20T05:16:31Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:qwen/Qwen"
@@ -2536,8 +2504,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49776729",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -2552,8 +2520,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49801324",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/OpenAI"
@@ -2568,8 +2536,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49849985",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/OpenAI"
@@ -2584,8 +2552,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49863864",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/OpenAI"
@@ -2600,8 +2568,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49872222",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M3"
@@ -2616,8 +2584,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49927747",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -2632,8 +2600,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49929489",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -2648,8 +2616,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49953495",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207791%2Ccreated_at_i%3C%3D1797743791",
+      "collected_at": "2026-12-20T05:16:31Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:qwen/Qwen"
@@ -2664,8 +2632,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49961057",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic"
@@ -2680,8 +2648,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=49971846",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -2696,8 +2664,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50000488",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -2712,8 +2680,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50041727",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=GPT-OSS&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/GPT-OSS"
@@ -2728,8 +2696,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50073633",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic"
@@ -2744,8 +2712,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50078141",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/OpenAI"
@@ -2760,8 +2728,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50129045",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -2776,8 +2744,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50129121",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -2792,8 +2760,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50138531",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -2808,8 +2776,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50151561",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M3"
@@ -2826,8 +2794,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50151573",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M3"
@@ -2845,8 +2813,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50151576",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M3"
@@ -2864,8 +2832,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50153196",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M3"
@@ -2883,8 +2851,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50153612",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M3"
@@ -2902,8 +2870,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50153725",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M3"
@@ -2921,8 +2889,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50153759",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M3"
@@ -2937,8 +2905,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50154244",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -2953,8 +2921,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50154540",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M3"
@@ -2969,8 +2937,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50154561",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M3"
@@ -2987,8 +2955,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50163277",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -3003,8 +2971,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50200997",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/OpenAI"
@@ -3019,8 +2987,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50207405",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -3035,8 +3003,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50210960",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=XHToken&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122014%2Ccreated_at_i%3C%3D1797658014",
-      "collected_at": "2026-12-19T05:26:54Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=XHToken&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207789%2Ccreated_at_i%3C%3D1797743789",
+      "collected_at": "2026-12-20T05:16:29Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:iflytek/Spark-X2.6",
@@ -3052,8 +3020,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50242939",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic"
@@ -3068,8 +3036,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50300683",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -3084,8 +3052,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50302334",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -3100,8 +3068,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50314699",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=ChatGPT&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207793%2Ccreated_at_i%3C%3D1797743793",
+      "collected_at": "2026-12-20T05:16:33Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/ChatGPT"
@@ -3116,8 +3084,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50340081",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=MiniMax+M3&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:minimax/MiniMax M3"
@@ -3132,8 +3100,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50341174",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207791%2Ccreated_at_i%3C%3D1797743791",
+      "collected_at": "2026-12-20T05:16:31Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:qwen/Qwen"
@@ -3148,8 +3116,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50351111",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207791%2Ccreated_at_i%3C%3D1797743791",
+      "collected_at": "2026-12-20T05:16:31Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:qwen/Qwen"
@@ -3164,8 +3132,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50355251",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207791%2Ccreated_at_i%3C%3D1797743791",
+      "collected_at": "2026-12-20T05:16:31Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:qwen/Qwen"
@@ -3180,8 +3148,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50385272",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -3196,8 +3164,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50407882",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -3212,8 +3180,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50411961",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -3228,8 +3196,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50415628",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -3244,8 +3212,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50465829",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic"
@@ -3260,8 +3228,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50562754",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic"
@@ -3276,8 +3244,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50597612",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic"
@@ -3294,8 +3262,8 @@
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50603845",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207791%2Ccreated_at_i%3C%3D1797743791",
+      "collected_at": "2026-12-20T05:16:31Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:qwen/Qwen"
@@ -3310,8 +3278,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50676390",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122019%2Ccreated_at_i%3C%3D1797658019",
-      "collected_at": "2026-12-19T05:26:59Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Claude+Code&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Claude Code"
@@ -3326,8 +3294,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50691466",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic"
@@ -3342,8 +3310,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50707834",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic"
@@ -3358,8 +3326,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50735572",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic",
@@ -3375,8 +3343,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50751970",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -3391,8 +3359,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50768834",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/OpenAI"
@@ -3407,8 +3375,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50775641",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122018%2Ccreated_at_i%3C%3D1797658018",
-      "collected_at": "2026-12-19T05:26:58Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:anthropic/Anthropic",
@@ -3424,8 +3392,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50836838",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -3440,8 +3408,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50837516",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Qwen&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207791%2Ccreated_at_i%3C%3D1797743791",
+      "collected_at": "2026-12-20T05:16:31Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:qwen/Qwen"
@@ -3456,8 +3424,8 @@
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50842707",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -3468,12 +3436,12 @@
       "kind": "hn_story",
       "published_at": "2026-12-14T12:40:17Z",
       "points": 2372,
-      "comments": 1014,
+      "comments": 1015,
       "topics": [],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50889013",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122015%2Ccreated_at_i%3C%3D1797658015",
-      "collected_at": "2026-12-19T05:26:55Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=DeepSeek&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207790%2Ccreated_at_i%3C%3D1797743790",
+      "collected_at": "2026-12-20T05:16:30Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:deepseek/DeepSeek"
@@ -3483,18 +3451,50 @@
       "id": "50920909",
       "kind": "hn_story",
       "published_at": "2026-12-16T15:19:06Z",
-      "points": 607,
+      "points": 609,
       "comments": 158,
       "topics": [
         "access"
       ],
       "platform": "Hacker News / Algolia",
       "source_url": "https://news.ycombinator.com/item?id=50920909",
-      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766122017%2Ccreated_at_i%3C%3D1797658017",
-      "collected_at": "2026-12-19T05:26:57Z",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207792%2Ccreated_at_i%3C%3D1797743792",
+      "collected_at": "2026-12-20T05:16:32Z",
       "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
       "scopes": [
         "hackernews:openai/OpenAI"
+      ]
+    },
+    {
+      "id": "50953345",
+      "kind": "hn_story",
+      "published_at": "2026-12-18T16:15:01Z",
+      "points": 799,
+      "comments": 448,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50953345",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
+      ]
+    },
+    {
+      "id": "50965083",
+      "kind": "hn_story",
+      "published_at": "2026-12-19T14:06:24Z",
+      "points": 2210,
+      "comments": 760,
+      "topics": [],
+      "platform": "Hacker News / Algolia",
+      "source_url": "https://news.ycombinator.com/item?id=50965083",
+      "api_url": "https://hn.algolia.com/api/v1/search?query=Anthropic&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E%3D1766207794%2Ccreated_at_i%3C%3D1797743794",
+      "collected_at": "2026-12-20T05:16:34Z",
+      "methodology": "最近 365 天，每关键词最多 30 条相关度排序的 story，要求标题出现完整关键词。分类源自标题匹配，积分及评论数为采集时点。",
+      "scopes": [
+        "hackernews:anthropic/Anthropic"
       ]
     }
   ],
@@ -3681,7 +3681,6 @@
       "50041727"
     ],
     "hackernews:anthropic/Anthropic": [
-      "46700594",
       "47069299",
       "47145963",
       "47186677",
@@ -3698,7 +3697,6 @@
       "48889637",
       "49324087",
       "49411102",
-      "49473522",
       "49619227",
       "49704132",
       "49961057",
@@ -3710,7 +3708,9 @@
       "50691466",
       "50707834",
       "50735572",
-      "50775641"
+      "50775641",
+      "50953345",
+      "50965083"
     ],
     "hackernews:anthropic/Claude Code": [
       "46545620",
