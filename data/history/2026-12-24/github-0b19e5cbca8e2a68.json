@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "utc_date": "2026-12-24",
+  "source": "github",
+  "scope": "github:minimax/MiniMax-AI/MiniMax-M2/releases",
+  "collected_at": "2026-12-24T06:22:32Z",
+  "status": {
+    "source": "github",
+    "platform": "GitHub",
+    "dataset": "events",
+    "scope": "minimax/MiniMax-AI/MiniMax-M2/releases",
+    "company_id": "minimax",
+    "source_url": "https://api.github.com/repos/MiniMax-AI/MiniMax-M2/releases",
+    "attempted_at": "2026-12-24T06:22:32Z",
+    "last_success_at": "2026-12-24T06:22:32Z",
+    "status": "ok",
+    "count": 0,
+    "error": null
+  },
+  "records": []
+}
