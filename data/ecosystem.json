@@ -6,8 +6,8 @@
       "kind": "hf_model",
       "company_id": "minimax",
       "account": "MiniMaxAI",
-      "downloads_30d": 6874340,
-      "likes": 7692,
+      "downloads_30d": 6825261,
+      "likes": 7704,
       "tags": [
         "minimax-h3",
         "diffusers",
@@ -38,7 +38,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-H3",
       "api_url": "https://huggingface.co/api/models?author=MiniMaxAI&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:minimax/MiniMaxAI"
@@ -49,8 +49,8 @@
       "kind": "hf_model",
       "company_id": "minimax",
       "account": "MiniMaxAI",
-      "downloads_30d": 1015641,
-      "likes": 1694,
+      "downloads_30d": 1043023,
+      "likes": 1698,
       "tags": [
         "minimax-h3",
         "diffusers",
@@ -69,7 +69,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image",
       "api_url": "https://huggingface.co/api/models?author=MiniMaxAI&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:minimax/MiniMaxAI"
@@ -80,7 +80,7 @@
       "kind": "hf_model",
       "company_id": "minimax",
       "account": "MiniMaxAI",
-      "downloads_30d": 5004,
+      "downloads_30d": 4948,
       "likes": 107,
       "tags": [
         "transformers",
@@ -107,7 +107,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image-PE",
       "api_url": "https://huggingface.co/api/models?author=MiniMaxAI&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:minimax/MiniMaxAI"
@@ -118,7 +118,7 @@
       "kind": "hf_model",
       "company_id": "minimax",
       "account": "MiniMaxAI",
-      "downloads_30d": 65329,
+      "downloads_30d": 64439,
       "likes": 184,
       "tags": [
         "transformers",
@@ -137,7 +137,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-M1-40k",
       "api_url": "https://huggingface.co/api/models?author=MiniMaxAI&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:minimax/MiniMaxAI"
@@ -148,7 +148,7 @@
       "kind": "hf_model",
       "company_id": "minimax",
       "account": "MiniMaxAI",
-      "downloads_30d": 900,
+      "downloads_30d": 907,
       "likes": 12,
       "tags": [
         "transformers",
@@ -166,7 +166,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-M1-40k-hf",
       "api_url": "https://huggingface.co/api/models?author=MiniMaxAI&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:minimax/MiniMaxAI"
@@ -177,7 +177,7 @@
       "kind": "hf_model",
       "company_id": "minimax",
       "account": "MiniMaxAI",
-      "downloads_30d": 2531,
+      "downloads_30d": 2546,
       "likes": 682,
       "tags": [
         "transformers",
@@ -195,7 +195,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-M1-80k",
       "api_url": "https://huggingface.co/api/models?author=MiniMaxAI&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:minimax/MiniMaxAI"
@@ -206,7 +206,7 @@
       "kind": "hf_model",
       "company_id": "minimax",
       "account": "MiniMaxAI",
-      "downloads_30d": 883,
+      "downloads_30d": 889,
       "likes": 8,
       "tags": [
         "transformers",
@@ -224,7 +224,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-M1-80k-hf",
       "api_url": "https://huggingface.co/api/models?author=MiniMaxAI&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:minimax/MiniMaxAI"
@@ -235,7 +235,7 @@
       "kind": "hf_model",
       "company_id": "minimax",
       "account": "MiniMaxAI",
-      "downloads_30d": 92601,
+      "downloads_30d": 91291,
       "likes": 1502,
       "tags": [
         "transformers",
@@ -259,7 +259,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-M2",
       "api_url": "https://huggingface.co/api/models?author=MiniMaxAI&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:minimax/MiniMaxAI"
@@ -270,7 +270,7 @@
       "kind": "hf_model",
       "company_id": "minimax",
       "account": "MiniMaxAI",
-      "downloads_30d": 11318,
+      "downloads_30d": 11473,
       "likes": 1259,
       "tags": [
         "transformers",
@@ -291,7 +291,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.1",
       "api_url": "https://huggingface.co/api/models?author=MiniMaxAI&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:minimax/MiniMaxAI"
@@ -302,7 +302,7 @@
       "kind": "hf_model",
       "company_id": "minimax",
       "account": "MiniMaxAI",
-      "downloads_30d": 115889,
+      "downloads_30d": 115782,
       "likes": 1393,
       "tags": [
         "transformers",
@@ -322,7 +322,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.5",
       "api_url": "https://huggingface.co/api/models?author=MiniMaxAI&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:minimax/MiniMaxAI"
@@ -333,7 +333,7 @@
       "kind": "hf_model",
       "company_id": "minimax",
       "account": "MiniMaxAI",
-      "downloads_30d": 81244,
+      "downloads_30d": 79240,
       "likes": 1250,
       "tags": [
         "transformers",
@@ -353,7 +353,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.7",
       "api_url": "https://huggingface.co/api/models?author=MiniMaxAI&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:minimax/MiniMaxAI"
@@ -364,8 +364,8 @@
       "kind": "hf_model",
       "company_id": "minimax",
       "account": "MiniMaxAI",
-      "downloads_30d": 163048,
-      "likes": 1334,
+      "downloads_30d": 112132,
+      "likes": 1336,
       "tags": [
         "transformers",
         "safetensors",
@@ -388,7 +388,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-M3",
       "api_url": "https://huggingface.co/api/models?author=MiniMaxAI&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:minimax/MiniMaxAI"
@@ -399,8 +399,8 @@
       "kind": "hf_model",
       "company_id": "minimax",
       "account": "MiniMaxAI",
-      "downloads_30d": 28745,
-      "likes": 66,
+      "downloads_30d": 27825,
+      "likes": 67,
       "tags": [
         "transformers",
         "safetensors",
@@ -425,7 +425,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-M3-MXFP8",
       "api_url": "https://huggingface.co/api/models?author=MiniMaxAI&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:minimax/MiniMaxAI"
@@ -436,8 +436,8 @@
       "kind": "hf_model",
       "company_id": "minimax",
       "account": "MiniMaxAI",
-      "downloads_30d": 64704,
-      "likes": 598,
+      "downloads_30d": 64135,
+      "likes": 601,
       "tags": [
         "transformers",
         "safetensors",
@@ -462,7 +462,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
       "api_url": "https://huggingface.co/api/models?author=MiniMaxAI&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:minimax/MiniMaxAI"
@@ -473,8 +473,8 @@
       "kind": "hf_model",
       "company_id": "minimax",
       "account": "MiniMaxAI",
-      "downloads_30d": 5864,
-      "likes": 1570,
+      "downloads_30d": 5795,
+      "likes": 1571,
       "tags": [
         "diffusers",
         "safetensors",
@@ -490,7 +490,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-Music3",
       "api_url": "https://huggingface.co/api/models?author=MiniMaxAI&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:minimax/MiniMaxAI"
@@ -501,7 +501,7 @@
       "kind": "hf_model",
       "company_id": "minimax",
       "account": "MiniMaxAI",
-      "downloads_30d": 3699,
+      "downloads_30d": 3736,
       "likes": 653,
       "tags": [
         "safetensors",
@@ -517,7 +517,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-Text-01",
       "api_url": "https://huggingface.co/api/models?author=MiniMaxAI&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:minimax/MiniMaxAI"
@@ -528,7 +528,7 @@
       "kind": "hf_model",
       "company_id": "minimax",
       "account": "MiniMaxAI",
-      "downloads_30d": 3034,
+      "downloads_30d": 3015,
       "likes": 10,
       "tags": [
         "transformers",
@@ -546,7 +546,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-Text-01-hf",
       "api_url": "https://huggingface.co/api/models?author=MiniMaxAI&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:minimax/MiniMaxAI"
@@ -557,7 +557,7 @@
       "kind": "hf_model",
       "company_id": "minimax",
       "account": "MiniMaxAI",
-      "downloads_30d": 4842,
+      "downloads_30d": 4837,
       "likes": 288,
       "tags": [
         "safetensors",
@@ -572,7 +572,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-VL-01",
       "api_url": "https://huggingface.co/api/models?author=MiniMaxAI&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:minimax/MiniMaxAI"
@@ -583,7 +583,7 @@
       "kind": "hf_model",
       "company_id": "minimax",
       "account": "MiniMaxAI",
-      "downloads_30d": 1025,
+      "downloads_30d": 1031,
       "likes": 17,
       "tags": [
         "transformers",
@@ -606,7 +606,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/MiniMaxAI/SynLogic-32B",
       "api_url": "https://huggingface.co/api/models?author=MiniMaxAI&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:minimax/MiniMaxAI"
@@ -617,7 +617,7 @@
       "kind": "hf_model",
       "company_id": "minimax",
       "account": "MiniMaxAI",
-      "downloads_30d": 2186,
+      "downloads_30d": 2154,
       "likes": 29,
       "tags": [
         "transformers",
@@ -640,7 +640,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/MiniMaxAI/SynLogic-7B",
       "api_url": "https://huggingface.co/api/models?author=MiniMaxAI&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:minimax/MiniMaxAI"
@@ -651,7 +651,7 @@
       "kind": "hf_model",
       "company_id": "minimax",
       "account": "MiniMaxAI",
-      "downloads_30d": 726,
+      "downloads_30d": 744,
       "likes": 21,
       "tags": [
         "transformers",
@@ -674,7 +674,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/MiniMaxAI/SynLogic-Mix-3-32B",
       "api_url": "https://huggingface.co/api/models?author=MiniMaxAI&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:minimax/MiniMaxAI"
@@ -685,7 +685,7 @@
       "kind": "hf_model",
       "company_id": "minimax",
       "account": "MiniMaxAI",
-      "downloads_30d": 1258,
+      "downloads_30d": 1267,
       "likes": 20,
       "tags": [
         "transformers",
@@ -702,7 +702,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/MiniMaxAI/VTP-Base-f16d64",
       "api_url": "https://huggingface.co/api/models?author=MiniMaxAI&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:minimax/MiniMaxAI"
@@ -713,7 +713,7 @@
       "kind": "hf_model",
       "company_id": "minimax",
       "account": "MiniMaxAI",
-      "downloads_30d": 3711,
+      "downloads_30d": 3743,
       "likes": 22,
       "tags": [
         "transformers",
@@ -730,7 +730,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/MiniMaxAI/VTP-Large-f16d64",
       "api_url": "https://huggingface.co/api/models?author=MiniMaxAI&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:minimax/MiniMaxAI"
@@ -741,7 +741,7 @@
       "kind": "hf_model",
       "company_id": "minimax",
       "account": "MiniMaxAI",
-      "downloads_30d": 1288,
+      "downloads_30d": 1307,
       "likes": 14,
       "tags": [
         "transformers",
@@ -758,7 +758,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/MiniMaxAI/VTP-Small-f16d64",
       "api_url": "https://huggingface.co/api/models?author=MiniMaxAI&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:minimax/MiniMaxAI"
@@ -769,7 +769,7 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 1163484,
+      "downloads_30d": 1137817,
       "likes": 492,
       "tags": [
         "transformers",
@@ -789,7 +789,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen2.5-0.5B",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -800,8 +800,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 3602241,
-      "likes": 801,
+      "downloads_30d": 3586856,
+      "likes": 803,
       "tags": [
         "transformers",
         "safetensors",
@@ -822,7 +822,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -833,8 +833,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 3124924,
-      "likes": 923,
+      "downloads_30d": 3093200,
+      "likes": 926,
       "tags": [
         "transformers",
         "safetensors",
@@ -855,7 +855,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -866,8 +866,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 1429950,
-      "likes": 241,
+      "downloads_30d": 1449558,
+      "likes": 245,
       "tags": [
         "gguf",
         "chat",
@@ -885,7 +885,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -896,8 +896,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 2155014,
-      "likes": 630,
+      "downloads_30d": 2143253,
+      "likes": 631,
       "tags": [
         "transformers",
         "safetensors",
@@ -918,7 +918,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -929,8 +929,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 4694348,
-      "likes": 1627,
+      "downloads_30d": 4743345,
+      "likes": 1628,
       "tags": [
         "transformers",
         "safetensors",
@@ -954,7 +954,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -965,8 +965,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 2004757,
-      "likes": 750,
+      "downloads_30d": 1994528,
+      "likes": 752,
       "tags": [
         "transformers",
         "safetensors",
@@ -987,7 +987,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -998,8 +998,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 2410768,
-      "likes": 1762,
+      "downloads_30d": 2314316,
+      "likes": 1763,
       "tags": [
         "transformers",
         "safetensors",
@@ -1021,7 +1021,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1032,8 +1032,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 9898888,
-      "likes": 1892,
+      "downloads_30d": 9776503,
+      "likes": 1894,
       "tags": [
         "transformers",
         "safetensors",
@@ -1054,7 +1054,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3-0.6B",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1065,8 +1065,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 1752061,
-      "likes": 647,
+      "downloads_30d": 1760916,
+      "likes": 649,
       "tags": [
         "transformers",
         "safetensors",
@@ -1086,7 +1086,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3-1.7B",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1097,7 +1097,7 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 11137894,
+      "downloads_30d": 11014343,
       "likes": 590,
       "tags": [
         "transformers",
@@ -1120,7 +1120,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3-14B",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1131,7 +1131,7 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 1640853,
+      "downloads_30d": 1675071,
       "likes": 78,
       "tags": [
         "transformers",
@@ -1154,7 +1154,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3-14B-AWQ",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1165,7 +1165,7 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 1508933,
+      "downloads_30d": 1510866,
       "likes": 54,
       "tags": [
         "transformers",
@@ -1187,7 +1187,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3-14B-FP8",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1198,7 +1198,7 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 1470984,
+      "downloads_30d": 1453859,
       "likes": 139,
       "tags": [
         "transformers",
@@ -1219,7 +1219,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1230,8 +1230,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 3906017,
-      "likes": 771,
+      "downloads_30d": 3842792,
+      "likes": 772,
       "tags": [
         "transformers",
         "safetensors",
@@ -1252,7 +1252,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3-32B",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1263,8 +1263,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 3127134,
-      "likes": 790,
+      "downloads_30d": 3123868,
+      "likes": 791,
       "tags": [
         "transformers",
         "safetensors",
@@ -1285,7 +1285,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3-4B",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1296,8 +1296,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 1536059,
-      "likes": 256,
+      "downloads_30d": 1550687,
+      "likes": 259,
       "tags": [
         "gguf",
         "text-generation",
@@ -1314,7 +1314,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3-4B-GGUF",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1325,8 +1325,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 7663953,
-      "likes": 1115,
+      "downloads_30d": 7597287,
+      "likes": 1116,
       "tags": [
         "transformers",
         "safetensors",
@@ -1346,7 +1346,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1357,7 +1357,7 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 1581841,
+      "downloads_30d": 1548995,
       "likes": 88,
       "tags": [
         "transformers",
@@ -1378,7 +1378,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507-FP8",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1389,8 +1389,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 4671433,
-      "likes": 1589,
+      "downloads_30d": 4615077,
+      "likes": 1591,
       "tags": [
         "transformers",
         "safetensors",
@@ -1412,7 +1412,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3-8B",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1423,8 +1423,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 1228420,
-      "likes": 452,
+      "downloads_30d": 1258434,
+      "likes": 454,
       "tags": [
         "gguf",
         "text-generation",
@@ -1441,7 +1441,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3-8B-GGUF",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1452,8 +1452,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 1810610,
-      "likes": 1293,
+      "downloads_30d": 1756276,
+      "likes": 1294,
       "tags": [
         "safetensors",
         "qwen3_asr",
@@ -1468,7 +1468,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1479,8 +1479,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 1480373,
-      "likes": 1387,
+      "downloads_30d": 1465097,
+      "likes": 1388,
       "tags": [
         "transformers",
         "safetensors",
@@ -1498,7 +1498,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1509,8 +1509,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 4469764,
-      "likes": 1328,
+      "downloads_30d": 4429116,
+      "likes": 1331,
       "tags": [
         "sentence-transformers",
         "safetensors",
@@ -1533,7 +1533,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1544,7 +1544,7 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 1659569,
+      "downloads_30d": 1643678,
       "likes": 357,
       "tags": [
         "sentence-transformers",
@@ -1566,7 +1566,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3-Embedding-4B",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1577,7 +1577,7 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 1537706,
+      "downloads_30d": 1459694,
       "likes": 883,
       "tags": [
         "sentence-transformers",
@@ -1600,7 +1600,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1611,7 +1611,7 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 1936196,
+      "downloads_30d": 1943394,
       "likes": 198,
       "tags": [
         "transformers",
@@ -1632,7 +1632,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3-Reranker-4B",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1643,8 +1643,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 4530089,
-      "likes": 659,
+      "downloads_30d": 4572788,
+      "likes": 661,
       "tags": [
         "safetensors",
         "qwen3_tts",
@@ -1657,7 +1657,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1668,8 +1668,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 1396763,
-      "likes": 2355,
+      "downloads_30d": 1405780,
+      "likes": 2357,
       "tags": [
         "safetensors",
         "qwen3_tts",
@@ -1683,7 +1683,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1694,7 +1694,7 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 2556044,
+      "downloads_30d": 2488130,
       "likes": 1261,
       "tags": [
         "transformers",
@@ -1717,7 +1717,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1728,8 +1728,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 3172499,
-      "likes": 249,
+      "downloads_30d": 3149717,
+      "likes": 250,
       "tags": [
         "transformers",
         "gguf",
@@ -1749,7 +1749,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1760,8 +1760,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 1693788,
-      "likes": 904,
+      "downloads_30d": 1679265,
+      "likes": 907,
       "tags": [
         "transformers",
         "safetensors",
@@ -1781,7 +1781,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3.5-0.8B",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1792,7 +1792,7 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 1417873,
+      "downloads_30d": 1420187,
       "likes": 1097,
       "tags": [
         "transformers",
@@ -1810,7 +1810,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3.5-27B",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1821,8 +1821,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 2182961,
-      "likes": 538,
+      "downloads_30d": 2273472,
+      "likes": 540,
       "tags": [
         "transformers",
         "safetensors",
@@ -1842,7 +1842,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3.5-2B",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1853,8 +1853,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 3461979,
-      "likes": 1416,
+      "downloads_30d": 3440660,
+      "likes": 1421,
       "tags": [
         "transformers",
         "safetensors",
@@ -1874,7 +1874,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3.5-4B",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1885,8 +1885,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 3077556,
-      "likes": 2584,
+      "downloads_30d": 3024923,
+      "likes": 2589,
       "tags": [
         "transformers",
         "safetensors",
@@ -1906,7 +1906,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3.5-9B",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1917,7 +1917,7 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 3147388,
+      "downloads_30d": 3102690,
       "likes": 3263,
       "tags": [
         "transformers",
@@ -1936,7 +1936,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1947,7 +1947,7 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 1854076,
+      "downloads_30d": 1818662,
       "likes": 426,
       "tags": [
         "transformers",
@@ -1966,7 +1966,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B-FP8",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -1977,8 +1977,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 3235641,
-      "likes": 21619,
+      "downloads_30d": 3196974,
+      "likes": 21629,
       "tags": [
         "transformers",
         "safetensors",
@@ -1996,7 +1996,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3.8-27B",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -2007,8 +2007,8 @@
       "kind": "hf_model",
       "company_id": "qwen",
       "account": "Qwen",
-      "downloads_30d": 2769787,
-      "likes": 975,
+      "downloads_30d": 2724391,
+      "likes": 976,
       "tags": [
         "transformers",
         "safetensors",
@@ -2026,7 +2026,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/Qwen/Qwen3.8-27B-FP8",
       "api_url": "https://huggingface.co/api/models?author=Qwen&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:19Z",
+      "collected_at": "2026-12-26T06:11:23Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:qwen/Qwen"
@@ -2037,7 +2037,7 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 1434,
+      "downloads_30d": 1444,
       "likes": 160,
       "tags": [
         "transformers",
@@ -2057,7 +2057,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.5-1.7B",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2068,7 +2068,7 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 196,
+      "downloads_30d": 197,
       "likes": 32,
       "tags": [
         "transformers",
@@ -2088,7 +2088,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.5-1.7B-Base",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2099,7 +2099,7 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 78,
+      "downloads_30d": 83,
       "likes": 12,
       "tags": [
         "transformers",
@@ -2120,7 +2120,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.5-1.7B-FP8",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2131,8 +2131,8 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 296713,
-      "likes": 67,
+      "downloads_30d": 298713,
+      "likes": 68,
       "tags": [
         "gguf",
         "llama.cpp",
@@ -2155,7 +2155,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.5-1.7B-GGUF",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2166,7 +2166,7 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 82,
+      "downloads_30d": 86,
       "likes": 14,
       "tags": [
         "transformers",
@@ -2188,7 +2188,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.5-1.7B-INT8",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2199,7 +2199,7 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 5748,
+      "downloads_30d": 5650,
       "likes": 1349,
       "tags": [
         "transformers",
@@ -2220,7 +2220,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.5-4B",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2231,7 +2231,7 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 454,
+      "downloads_30d": 455,
       "likes": 35,
       "tags": [
         "transformers",
@@ -2251,7 +2251,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.5-4B-Base",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2262,7 +2262,7 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 57,
+      "downloads_30d": 61,
       "likes": 22,
       "tags": [
         "transformers",
@@ -2283,7 +2283,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.5-4B-FP8",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2294,7 +2294,7 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 338561,
+      "downloads_30d": 340242,
       "likes": 292,
       "tags": [
         "gguf",
@@ -2318,7 +2318,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.5-4B-GGUF",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2329,7 +2329,7 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 45,
+      "downloads_30d": 51,
       "likes": 14,
       "tags": [
         "transformers",
@@ -2351,7 +2351,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.5-4B-INT8",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2362,8 +2362,8 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 3671,
-      "likes": 94,
+      "downloads_30d": 3544,
+      "likes": 95,
       "tags": [
         "transformers",
         "safetensors",
@@ -2384,7 +2384,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.6-1.7B",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2395,7 +2395,7 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 354,
+      "downloads_30d": 348,
       "likes": 15,
       "tags": [
         "transformers",
@@ -2415,7 +2415,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.6-1.7B-Base",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2426,7 +2426,7 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 964,
+      "downloads_30d": 986,
       "likes": 12,
       "tags": [
         "gguf",
@@ -2450,7 +2450,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.6-1.7B-DSpark-GGUF",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2461,7 +2461,7 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 84,
+      "downloads_30d": 86,
       "likes": 8,
       "tags": [
         "transformers",
@@ -2484,7 +2484,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.6-1.7B-FP8",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2495,7 +2495,7 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 32656,
+      "downloads_30d": 32555,
       "likes": 71,
       "tags": [
         "transformers",
@@ -2516,7 +2516,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.6-1.7B-GGUF",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2527,7 +2527,7 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 114,
+      "downloads_30d": 115,
       "likes": 7,
       "tags": [
         "transformers",
@@ -2550,7 +2550,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.6-1.7B-INT4",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2561,7 +2561,7 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 95,
+      "downloads_30d": 98,
       "likes": 8,
       "tags": [
         "transformers",
@@ -2585,7 +2585,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.6-1.7B-INT8",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2596,8 +2596,8 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 80,
-      "likes": 6,
+      "downloads_30d": 90,
+      "likes": 7,
       "tags": [
         "safetensors",
         "gguf",
@@ -2615,7 +2615,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.6-1.7B-deidentification",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2626,7 +2626,7 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 13995,
+      "downloads_30d": 13179,
       "likes": 1064,
       "tags": [
         "transformers",
@@ -2648,7 +2648,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.6-4B",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2659,7 +2659,7 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 1019,
+      "downloads_30d": 1028,
       "likes": 52,
       "tags": [
         "transformers",
@@ -2679,7 +2679,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.6-4B-Base",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2690,7 +2690,7 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 490,
+      "downloads_30d": 502,
       "likes": 4,
       "tags": [
         "transformers",
@@ -2714,7 +2714,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.6-4B-DSpark",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2725,7 +2725,7 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 5552,
+      "downloads_30d": 5644,
       "likes": 31,
       "tags": [
         "gguf",
@@ -2749,7 +2749,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.6-4B-DSpark-GGUF",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2760,7 +2760,7 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 399,
+      "downloads_30d": 390,
       "likes": 42,
       "tags": [
         "transformers",
@@ -2783,7 +2783,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.6-4B-FP8",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2794,7 +2794,7 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 1112222,
+      "downloads_30d": 1115240,
       "likes": 351,
       "tags": [
         "transformers",
@@ -2815,7 +2815,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.6-4B-GGUF",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2826,7 +2826,7 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 127,
+      "downloads_30d": 128,
       "likes": 20,
       "tags": [
         "transformers",
@@ -2849,7 +2849,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.6-4B-INT4",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2860,7 +2860,7 @@
       "kind": "hf_model",
       "company_id": "iflytek",
       "account": "XHToken",
-      "downloads_30d": 253,
+      "downloads_30d": 250,
       "likes": 23,
       "tags": [
         "transformers",
@@ -2884,7 +2884,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/XHToken/Spark-X2.6-4B-INT8",
       "api_url": "https://huggingface.co/api/models?author=XHToken&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:iflytek/XHToken"
@@ -2895,7 +2895,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 66890,
+      "downloads_30d": 65988,
       "likes": 692,
       "tags": [
         "transformers",
@@ -2915,7 +2915,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -2926,7 +2926,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 2137107,
+      "downloads_30d": 2141002,
       "likes": 3354,
       "tags": [
         "transformers",
@@ -2949,7 +2949,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-OCR",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -2960,7 +2960,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 99297,
+      "downloads_30d": 95325,
       "likes": 1143,
       "tags": [
         "transformers",
@@ -2983,7 +2983,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-OCR-2",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -2994,8 +2994,8 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 2384084,
-      "likes": 13738,
+      "downloads_30d": 2406721,
+      "likes": 13740,
       "tags": [
         "transformers",
         "safetensors",
@@ -3016,7 +3016,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3027,7 +3027,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 109727,
+      "downloads_30d": 107742,
       "likes": 2463,
       "tags": [
         "transformers",
@@ -3049,7 +3049,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-0528",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3060,7 +3060,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 207044,
+      "downloads_30d": 186289,
       "likes": 1105,
       "tags": [
         "transformers",
@@ -3078,7 +3078,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3089,7 +3089,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 14534,
+      "downloads_30d": 14311,
       "likes": 816,
       "tags": [
         "transformers",
@@ -3108,7 +3108,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-70B",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3119,8 +3119,8 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 65439,
-      "likes": 892,
+      "downloads_30d": 66652,
+      "likes": 893,
       "tags": [
         "transformers",
         "safetensors",
@@ -3138,7 +3138,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3149,7 +3149,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 533809,
+      "downloads_30d": 528810,
       "likes": 1643,
       "tags": [
         "transformers",
@@ -3168,7 +3168,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3179,8 +3179,8 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 46456,
-      "likes": 729,
+      "downloads_30d": 45955,
+      "likes": 730,
       "tags": [
         "transformers",
         "safetensors",
@@ -3198,7 +3198,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3209,8 +3209,8 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 777061,
-      "likes": 1659,
+      "downloads_30d": 755156,
+      "likes": 1660,
       "tags": [
         "transformers",
         "safetensors",
@@ -3228,7 +3228,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3239,7 +3239,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 257173,
+      "downloads_30d": 255779,
       "likes": 940,
       "tags": [
         "transformers",
@@ -3258,7 +3258,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3269,7 +3269,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 28203,
+      "downloads_30d": 27972,
       "likes": 461,
       "tags": [
         "transformers",
@@ -3290,7 +3290,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V2-Chat",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3301,7 +3301,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 96122,
+      "downloads_30d": 94326,
       "likes": 192,
       "tags": [
         "transformers",
@@ -3320,7 +3320,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3331,7 +3331,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 148880,
+      "downloads_30d": 152073,
       "likes": 146,
       "tags": [
         "transformers",
@@ -3350,7 +3350,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3361,7 +3361,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 1090317,
+      "downloads_30d": 1072338,
       "likes": 4090,
       "tags": [
         "transformers",
@@ -3381,7 +3381,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V3",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3392,8 +3392,8 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 71567,
-      "likes": 3151,
+      "downloads_30d": 71062,
+      "likes": 3152,
       "tags": [
         "transformers",
         "safetensors",
@@ -3413,7 +3413,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V3-0324",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3424,7 +3424,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 452444,
+      "downloads_30d": 447106,
       "likes": 837,
       "tags": [
         "transformers",
@@ -3448,7 +3448,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.1",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3459,7 +3459,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 13913303,
+      "downloads_30d": 13714879,
       "likes": 1543,
       "tags": [
         "transformers",
@@ -3479,7 +3479,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3490,7 +3490,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 104838,
+      "downloads_30d": 105588,
       "likes": 1002,
       "tags": [
         "transformers",
@@ -3510,7 +3510,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3521,8 +3521,8 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 499451,
-      "likes": 2373,
+      "downloads_30d": 488550,
+      "likes": 2375,
       "tags": [
         "transformers",
         "safetensors",
@@ -3541,7 +3541,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3552,7 +3552,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 639763,
+      "downloads_30d": 622751,
       "likes": 3943,
       "tags": [
         "transformers",
@@ -3573,7 +3573,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3584,8 +3584,8 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 8454,
-      "likes": 398,
+      "downloads_30d": 8426,
+      "likes": 399,
       "tags": [
         "safetensors",
         "deepseek_v4",
@@ -3596,7 +3596,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Base",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3607,7 +3607,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 98304,
+      "downloads_30d": 95275,
       "likes": 283,
       "tags": [
         "transformers",
@@ -3625,7 +3625,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-DSpark",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3636,8 +3636,8 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 39998,
-      "likes": 906,
+      "downloads_30d": 39502,
+      "likes": 907,
       "tags": [
         "transformers",
         "safetensors",
@@ -3655,7 +3655,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3666,7 +3666,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 156379,
+      "downloads_30d": 158541,
       "likes": 5666,
       "tags": [
         "transformers",
@@ -3686,7 +3686,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3697,8 +3697,8 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 38001,
-      "likes": 876,
+      "downloads_30d": 36979,
+      "likes": 877,
       "tags": [
         "transformers",
         "safetensors",
@@ -3716,7 +3716,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3727,8 +3727,8 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 817393,
-      "likes": 5233,
+      "downloads_30d": 826898,
+      "likes": 5238,
       "tags": [
         "transformers",
         "safetensors",
@@ -3749,7 +3749,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3760,8 +3760,8 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 420084,
-      "likes": 6101,
+      "downloads_30d": 413538,
+      "likes": 6102,
       "tags": [
         "transformers",
         "safetensors",
@@ -3782,7 +3782,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3793,8 +3793,8 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 195267,
-      "likes": 5034,
+      "downloads_30d": 210061,
+      "likes": 5120,
       "tags": [
         "transformers",
         "safetensors",
@@ -3814,7 +3814,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3825,7 +3825,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 12929,
+      "downloads_30d": 12607,
       "likes": 118,
       "tags": [
         "transformers",
@@ -3841,7 +3841,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/deepseek-coder-1.3b-base",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3852,8 +3852,8 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 36546,
-      "likes": 199,
+      "downloads_30d": 35693,
+      "likes": 200,
       "tags": [
         "transformers",
         "pytorch",
@@ -3870,7 +3870,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/deepseek-coder-1.3b-instruct",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3881,7 +3881,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 18794,
+      "downloads_30d": 17748,
       "likes": 129,
       "tags": [
         "transformers",
@@ -3898,7 +3898,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/deepseek-coder-6.7b-base",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3909,7 +3909,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 22680,
+      "downloads_30d": 22784,
       "likes": 526,
       "tags": [
         "transformers",
@@ -3927,7 +3927,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/deepseek-coder-6.7b-instruct",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3938,7 +3938,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 10382,
+      "downloads_30d": 10302,
       "likes": 134,
       "tags": [
         "transformers",
@@ -3954,7 +3954,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/deepseek-llm-67b-base",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3965,7 +3965,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 27291,
+      "downloads_30d": 26758,
       "likes": 155,
       "tags": [
         "transformers",
@@ -3981,7 +3981,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/deepseek-llm-7b-base",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -3992,7 +3992,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 16084,
+      "downloads_30d": 16135,
       "likes": 233,
       "tags": [
         "transformers",
@@ -4009,7 +4009,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/deepseek-llm-7b-chat",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -4020,7 +4020,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 10615,
+      "downloads_30d": 10506,
       "likes": 162,
       "tags": [
         "transformers",
@@ -4037,7 +4037,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/deepseek-moe-16b-chat",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -4048,7 +4048,7 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 31895,
+      "downloads_30d": 31785,
       "likes": 255,
       "tags": [
         "transformers",
@@ -4064,7 +4064,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/deepseek-vl2-tiny",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -4075,8 +4075,8 @@
       "kind": "hf_model",
       "company_id": "deepseek",
       "account": "deepseek-ai",
-      "downloads_30d": 9536,
-      "likes": 93,
+      "downloads_30d": 9857,
+      "likes": 95,
       "tags": [
         "safetensors",
         "qwen3",
@@ -4086,7 +4086,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/deepseek-ai/dspark_qwen3_4b_block7",
       "api_url": "https://huggingface.co/api/models?author=deepseek-ai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:18Z",
+      "collected_at": "2026-12-26T06:11:22Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:deepseek/deepseek-ai"
@@ -4097,7 +4097,7 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 3244,
+      "downloads_30d": 3237,
       "likes": 208,
       "tags": [
         "transformers",
@@ -4112,7 +4112,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/circuit-sparsity",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -4123,7 +4123,7 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 1421989,
+      "downloads_30d": 1426103,
       "likes": 168,
       "tags": [
         "transformers",
@@ -4141,7 +4141,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/clip-vit-base-patch16",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -4152,8 +4152,8 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 14604462,
-      "likes": 1064,
+      "downloads_30d": 14450909,
+      "likes": 1065,
       "tags": [
         "transformers",
         "pytorch",
@@ -4171,7 +4171,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/clip-vit-base-patch32",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -4182,8 +4182,8 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 4606291,
-      "likes": 2060,
+      "downloads_30d": 4593045,
+      "likes": 2061,
       "tags": [
         "transformers",
         "pytorch",
@@ -4202,7 +4202,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/clip-vit-large-patch14",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -4213,7 +4213,7 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 461629,
+      "downloads_30d": 456745,
       "likes": 309,
       "tags": [
         "transformers",
@@ -4229,7 +4229,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/clip-vit-large-patch14-336",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -4253,7 +4253,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/consistency-decoder",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -4261,6 +4261,66 @@
     },
     {
       "id": "openai/diffusers-cd_bedroom256_l2",
+      "kind": "hf_model",
+      "company_id": "openai",
+      "account": "openai",
+      "downloads_30d": 39,
+      "likes": 2,
+      "tags": [
+        "diffusers",
+        "generative model",
+        "unconditional image generation",
+        "consistency-model",
+        "arxiv:2303.01469",
+        "arxiv:2206.00364",
+        "arxiv:1506.03365",
+        "arxiv:1512.00567",
+        "license:mit",
+        "diffusers:ConsistencyModelPipeline",
+        "region:us"
+      ],
+      "pipeline_tag": null,
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/openai/diffusers-cd_bedroom256_l2",
+      "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-26T06:11:24Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:openai/openai"
+      ]
+    },
+    {
+      "id": "openai/diffusers-cd_bedroom256_lpips",
+      "kind": "hf_model",
+      "company_id": "openai",
+      "account": "openai",
+      "downloads_30d": 43,
+      "likes": 3,
+      "tags": [
+        "diffusers",
+        "generative model",
+        "unconditional image generation",
+        "consistency-model",
+        "arxiv:2303.01469",
+        "arxiv:2206.00364",
+        "arxiv:1506.03365",
+        "arxiv:1512.00567",
+        "license:mit",
+        "diffusers:ConsistencyModelPipeline",
+        "region:us"
+      ],
+      "pipeline_tag": null,
+      "platform": "Hugging Face",
+      "source_url": "https://huggingface.co/openai/diffusers-cd_bedroom256_lpips",
+      "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
+      "collected_at": "2026-12-26T06:11:24Z",
+      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
+      "scopes": [
+        "huggingface:openai/openai"
+      ]
+    },
+    {
+      "id": "openai/diffusers-cd_cat256_l2",
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
@@ -4281,69 +4341,9 @@
       ],
       "pipeline_tag": null,
       "platform": "Hugging Face",
-      "source_url": "https://huggingface.co/openai/diffusers-cd_bedroom256_l2",
-      "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
-      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
-      "scopes": [
-        "huggingface:openai/openai"
-      ]
-    },
-    {
-      "id": "openai/diffusers-cd_bedroom256_lpips",
-      "kind": "hf_model",
-      "company_id": "openai",
-      "account": "openai",
-      "downloads_30d": 45,
-      "likes": 3,
-      "tags": [
-        "diffusers",
-        "generative model",
-        "unconditional image generation",
-        "consistency-model",
-        "arxiv:2303.01469",
-        "arxiv:2206.00364",
-        "arxiv:1506.03365",
-        "arxiv:1512.00567",
-        "license:mit",
-        "diffusers:ConsistencyModelPipeline",
-        "region:us"
-      ],
-      "pipeline_tag": null,
-      "platform": "Hugging Face",
-      "source_url": "https://huggingface.co/openai/diffusers-cd_bedroom256_lpips",
-      "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
-      "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
-      "scopes": [
-        "huggingface:openai/openai"
-      ]
-    },
-    {
-      "id": "openai/diffusers-cd_cat256_l2",
-      "kind": "hf_model",
-      "company_id": "openai",
-      "account": "openai",
-      "downloads_30d": 42,
-      "likes": 2,
-      "tags": [
-        "diffusers",
-        "generative model",
-        "unconditional image generation",
-        "consistency-model",
-        "arxiv:2303.01469",
-        "arxiv:2206.00364",
-        "arxiv:1506.03365",
-        "arxiv:1512.00567",
-        "license:mit",
-        "diffusers:ConsistencyModelPipeline",
-        "region:us"
-      ],
-      "pipeline_tag": null,
-      "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/diffusers-cd_cat256_l2",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -4354,7 +4354,7 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 43,
+      "downloads_30d": 41,
       "likes": 4,
       "tags": [
         "diffusers",
@@ -4373,7 +4373,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/diffusers-cd_cat256_lpips",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -4384,7 +4384,7 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 111,
+      "downloads_30d": 103,
       "likes": 6,
       "tags": [
         "diffusers",
@@ -4404,7 +4404,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/diffusers-cd_imagenet64_l2",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -4415,7 +4415,7 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 55,
+      "downloads_30d": 54,
       "likes": 2,
       "tags": [
         "diffusers",
@@ -4435,7 +4435,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/diffusers-cd_imagenet64_lpips",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -4446,7 +4446,7 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 43,
+      "downloads_30d": 41,
       "likes": 3,
       "tags": [
         "diffusers",
@@ -4464,7 +4464,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/diffusers-ct_bedroom256",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -4475,7 +4475,7 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 36,
+      "downloads_30d": 34,
       "likes": 3,
       "tags": [
         "diffusers",
@@ -4493,7 +4493,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/diffusers-ct_cat256",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -4504,7 +4504,7 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 75,
+      "downloads_30d": 71,
       "likes": 6,
       "tags": [
         "diffusers",
@@ -4523,7 +4523,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/diffusers-ct_imagenet64",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -4534,8 +4534,8 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 1503493,
-      "likes": 5546,
+      "downloads_30d": 1457397,
+      "likes": 5548,
       "tags": [
         "transformers",
         "safetensors",
@@ -4557,7 +4557,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/gpt-oss-120b",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -4568,8 +4568,8 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 4883590,
-      "likes": 5370,
+      "downloads_30d": 4817723,
+      "likes": 5375,
       "tags": [
         "transformers",
         "safetensors",
@@ -4591,7 +4591,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/gpt-oss-20b",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -4602,7 +4602,7 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 21231,
+      "downloads_30d": 20818,
       "likes": 121,
       "tags": [
         "transformers",
@@ -4624,7 +4624,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/gpt-oss-safeguard-120b",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -4635,7 +4635,7 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 48440,
+      "downloads_30d": 47450,
       "likes": 287,
       "tags": [
         "transformers",
@@ -4657,7 +4657,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/gpt-oss-safeguard-20b",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -4668,7 +4668,7 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 566,
+      "downloads_30d": 558,
       "likes": 41,
       "tags": [
         "transformers",
@@ -4684,7 +4684,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/imagegpt-large",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -4695,7 +4695,7 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 542,
+      "downloads_30d": 533,
       "likes": 10,
       "tags": [
         "transformers",
@@ -4711,7 +4711,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/imagegpt-medium",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -4722,7 +4722,7 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 2721,
+      "downloads_30d": 2697,
       "likes": 34,
       "tags": [
         "transformers",
@@ -4738,7 +4738,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/imagegpt-small",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -4749,7 +4749,7 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 363,
+      "downloads_30d": 361,
       "likes": 20,
       "tags": [
         "transformers",
@@ -4763,7 +4763,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/jukebox-1b-lyrics",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -4774,7 +4774,7 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 369,
+      "downloads_30d": 372,
       "likes": 42,
       "tags": [
         "transformers",
@@ -4788,7 +4788,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/jukebox-5b-lyrics",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -4799,8 +4799,8 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 138328,
-      "likes": 1863,
+      "downloads_30d": 136065,
+      "likes": 1864,
       "tags": [
         "transformers",
         "onnx",
@@ -4817,7 +4817,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/privacy-filter",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -4828,7 +4828,7 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 3789,
+      "downloads_30d": 3684,
       "likes": 292,
       "tags": [
         "diffusers",
@@ -4844,7 +4844,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/shap-e",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -4855,7 +4855,7 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 2080,
+      "downloads_30d": 2059,
       "likes": 59,
       "tags": [
         "diffusers",
@@ -4871,7 +4871,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/shap-e-img2img",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -4882,8 +4882,8 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 4835274,
-      "likes": 312,
+      "downloads_30d": 4859149,
+      "likes": 314,
       "tags": [
         "transformers",
         "pytorch",
@@ -5004,7 +5004,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/whisper-base",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -5015,7 +5015,7 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 208465,
+      "downloads_30d": 217995,
       "likes": 46,
       "tags": [
         "transformers",
@@ -5039,7 +5039,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/whisper-base.en",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -5050,7 +5050,7 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 8617,
+      "downloads_30d": 8623,
       "likes": 557,
       "tags": [
         "transformers",
@@ -5174,7 +5174,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/whisper-large",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -5185,8 +5185,8 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 78480,
-      "likes": 1822,
+      "downloads_30d": 78917,
+      "likes": 1823,
       "tags": [
         "transformers",
         "pytorch",
@@ -5307,7 +5307,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/whisper-large-v2",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -5318,8 +5318,8 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 3036228,
-      "likes": 6586,
+      "downloads_30d": 3013127,
+      "likes": 6588,
       "tags": [
         "transformers",
         "pytorch",
@@ -5439,7 +5439,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/whisper-large-v3",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -5450,8 +5450,8 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 4537016,
-      "likes": 3563,
+      "downloads_30d": 4639828,
+      "likes": 3569,
       "tags": [
         "transformers",
         "safetensors",
@@ -5571,7 +5571,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/whisper-large-v3-turbo",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -5582,8 +5582,8 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 228776,
-      "likes": 312,
+      "downloads_30d": 228994,
+      "likes": 313,
       "tags": [
         "transformers",
         "pytorch",
@@ -5704,7 +5704,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/whisper-medium",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -5715,7 +5715,7 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 42371,
+      "downloads_30d": 44636,
       "likes": 61,
       "tags": [
         "transformers",
@@ -5739,7 +5739,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/whisper-medium.en",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -5750,7 +5750,7 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 5844153,
+      "downloads_30d": 6250520,
       "likes": 653,
       "tags": [
         "transformers",
@@ -5873,7 +5873,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/whisper-small",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -5884,7 +5884,7 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 291530,
+      "downloads_30d": 305158,
       "likes": 64,
       "tags": [
         "transformers",
@@ -5908,7 +5908,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/whisper-small.en",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -5919,8 +5919,8 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 1016205,
-      "likes": 465,
+      "downloads_30d": 970638,
+      "likes": 467,
       "tags": [
         "transformers",
         "pytorch",
@@ -6041,7 +6041,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/whisper-tiny",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
@@ -6052,7 +6052,7 @@
       "kind": "hf_model",
       "company_id": "openai",
       "account": "openai",
-      "downloads_30d": 201580,
+      "downloads_30d": 203980,
       "likes": 128,
       "tags": [
         "transformers",
@@ -6076,7 +6076,7 @@
       "platform": "Hugging Face",
       "source_url": "https://huggingface.co/openai/whisper-tiny.en",
       "api_url": "https://huggingface.co/api/models?author=openai&limit=40&sort=downloads&direction=-1",
-      "collected_at": "2026-12-25T06:24:20Z",
+      "collected_at": "2026-12-26T06:11:24Z",
       "methodology": "账号下按 downloads 排序最多 40 个公开模型仓库。下载为近 30 天统计，点赞为当前累计数。",
       "scopes": [
         "huggingface:openai/openai"
